@@ -1,0 +1,17 @@
+{
+  "name": "suppose-clay-engine",
+  "private": true,
+  "type": "module",
+  "description": "Clay-look vertical video engine for the Suppose channel (React + SVG -> librsvg -> ffmpeg)",
+  "scripts": {
+    "narrate": "tsx tools/narrate.ts",
+    "render": "tsx tools/render.ts"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "sharp": "0.35.4",
+    "tsx": "4.23.12",
+    "typescript": "6.0.3"
+  }
+}
