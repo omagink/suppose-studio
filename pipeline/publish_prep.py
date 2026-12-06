@@ -29,14 +29,22 @@ def main():
     g("add", dst)
     g("commit", "-qm", f"Publish {name}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
     g("-c", "push.negotiate=true", "push", "-q", "origin", "HEAD")
-    url = f"https://raw.githubusercontent.com/{REPO}/main/published/{name}"
+    # Prefer GitHub Pages (serves Content-Type video/mp4, which Instagram likes);
+    # fall back to raw.githubusercontent.com (application/octet-stream).
+    owner, repo = REPO.split("/")
+    pages = f"https://{owner}.github.io/{repo}/published/{name}"
+    raw = f"https://raw.githubusercontent.com/{REPO}/main/published/{name}"
     size = os.path.getsize(dst)
-    for _ in range(12):
-        r = subprocess.run(["curl", "-sIL", url], capture_output=True, text=True).stdout.lower()
-        if " 200" in r and f"content-length: {size}" in r:
-            print(url); return
+    for attempt in range(18):
+        for url in (pages, raw):
+            r = subprocess.run(["curl", "-sIL", url], capture_output=True, text=True).stdout.lower()
+            ok = " 200" in r.split("\n\n")[-1] or "http/2 200" in r
+            if ok and str(size) in r:
+                if url == raw and attempt < 9:
+                    continue  # give Pages ~90 s to deploy before settling for raw
+                print(url); return
         time.sleep(10)
-    sys.exit("pushed, but the public URL is not serving the file yet: retry before posting")
+    sys.exit("pushed, but no public URL is serving the file yet: retry before posting")
 
 
 if __name__ == "__main__":
