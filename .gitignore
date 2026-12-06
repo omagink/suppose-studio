@@ -1,0 +1,3 @@
+episodes/**/*.wav
+__pycache__/
+*.pyc

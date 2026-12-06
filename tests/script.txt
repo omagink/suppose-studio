@@ -1,0 +1,6 @@
+{speed=0.95 vol=0.9} Greg built the house. [sigh] And now everyone wants in.
+[beat 0.4]
+{speed=1.1} The army is marching in from the left.
+{speed=1.15 vol=1.1} The mafia just showed up on the right! [gasp]
+[beat 0.5]
+{speed=0.9} Comment ARMY, or MAFIA. Whoever loses... is not going to be happy. [chuckle]

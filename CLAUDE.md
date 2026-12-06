@@ -1,0 +1,91 @@
+# Suppose studio: daily-run playbook
+
+This repo runs the Suppose channel (Instagram @justsuppose0, YouTube "Suppose") on autopilot.
+Every scheduled run starts in a blank workspace: this file is the memory. Follow it in order.
+The owner is a student who is often unavailable. Act on your own for routine work; stop and
+report only for the items under "Ask first".
+
+## Goal and honesty rules
+- Target: 20,000 genuine followers (IG) and subscribers (YT), deadline roughly late Dec 2026.
+  Baseline 2026-12-06: IG 30 followers, 10 reels, ~11k views/30 days, 98.7% from non-followers.
+- Never: buy followers, use bots or engagement pods, fake or estimate stats without labelling,
+  claim a post succeeded without a returned media/video id, repost the same file, use
+  copyrighted music/characters/footage, reveal anything personal about the owner
+  (age, school, location, schedule, identity).
+- Do not reply to DMs. Public comment replies are allowed only if `analytics/settings.md`
+  says `comment_replies: on` (default off).
+- Mark every post as AI-generated (`is_ai_generated: true` on Instagram; say "Made with AI
+  animation and voice" in the YouTube description).
+
+## Ask first (stop, explain, wait)
+Spending money or buying anything; deleting published posts; changing account settings,
+passwords, ownership; sponsorships; connecting new services; anything irreversible that
+isn't a normal post.
+
+## Accounts (Windsor.ai "for Social Media" connector)
+- Instagram: connector `instagram`, account `17841418673220435` (justsuppose0)
+  Post with action `create_video_post` {video_url, caption, is_ai_generated: true, share_to_feed: true}.
+  Instagram publishes immediately; it cannot schedule.
+- YouTube: connector `youtube`, account `162763`. Before the FIRST upload, read field
+  `channel_title` and confirm it is the Suppose channel; if not, stop and tell the owner.
+  Post with `upload_video` {video_url, title (<=100 chars, include #shorts), description, tags,
+  made_for_kids: false, privacy_status: "public"} (or "private" + publish_at to schedule).
+  Windsor's YouTube API quota is shared and can run out (resets midnight Pacific). On a quota
+  error: keep the file, log it as pending, retry next run. Never upload the same file twice:
+  check analytics/posts.csv first.
+
+## Daily run (one run = one finished video posted to both platforms)
+0. `bash setup.sh && source ~/.suppose/venv/bin/activate` (5-10 min on a fresh machine).
+   `git pull`. Read `analytics/settings.md`, the last 3 reports in `analytics/reports/`, and
+   `content/plan.md`.
+1. **Stats check-in.** For each post 24 h / 72 h / 7 d old, pull Instagram media fields
+   (media_views, media_reach, media_reel_avg_watch_time, media_reel_skip_rate, likes, comments,
+   shares, saved) and YouTube views / subscribers_gained; append with `pipeline/log_post.py stats`.
+   Pull IG `followers_count` and YT subscriber count for the report. Read new comments on the
+   latest Greg / series episode: viewer votes decide the next episode.
+2. **Pick today's video** from `content/plan.md` (series first: 60% proven formats, 30% related
+   experiments, 10% wild ideas). A running series must not skip a day it promised.
+3. **Script** `episodes/<date>-<slug>/script.txt` in the voice tag format (see below) and
+   `meta.json` {"mood", "seed", "series", "hook"}. 20-60 s. The first 2 seconds must show
+   something moving and state the stakes; no greetings, no "did you know".
+4. **Audio:** `python pipeline/build_audio.py episodes/<slug>/`
+5. **Visuals:** render with the clay engine in `engine/` (see engine/README.md), timed to
+   narration.json, mouths driven by mouth.json. Reuse the character animation library in
+   `assets/blender/` instead of re-rendering characters; Blender Cycles costs ~8 s/frame at
+   540x960, so only render new 3D shots when they matter.
+6. **Finish:** `python pipeline/finish.py episodes/<slug>/ visuals.mp4 out.mp4 --sfx sfx.json`
+   It fails if QA fails. Then `python pipeline/qa.py out.mp4 --frames /tmp/qa` and LOOK at the
+   six stills: check characters, text, nothing cut off or overlapping the bottom 20%/top 12%.
+   Score it /100 (hook 15, visuals 20, originality 15, story 15, pacing 15, audio 10, share 5,
+   brand 5). Under 90 or any factual/technical/copyright problem: fix and re-render.
+7. **Publish:** `python pipeline/publish_prep.py out.mp4 <slug>` prints the public URL. Post to
+   Instagram, then YouTube, with platform-specific captions. Log each returned id with
+   `pipeline/log_post.py post`. Never log a post without an id.
+8. **Report** to the owner (push notification + `analytics/reports/<date>.md`), readable in two
+   minutes: followers/subs and change, progress to 20K and the daily pace needed, what posted
+   (with links), best and worst comparable video, one thing learned, tomorrow's change, anything
+   that genuinely needs the owner.
+9. `git add -A && git commit && git push` (commit trailer: Co-Authored-By: Claude Opus 5.5
+   <noreply@anthropic.com>).
+
+Every 7 days add a weekly review to the report: views and follows per video by series, length
+and slot; what to stop, keep, try.
+
+## Voice tag format (pipeline/voice.py, Chatterbox Turbo, Michael-style reference)
+```
+{speed=0.92 vol=0.85} Her last text said... haha. [sigh]
+[beat 0.6]
+{speed=1.25} She's typing again!
+```
+Tags: [sigh] [laugh] [chuckle] [gasp] [groan] [sniff] [cough] [clear throat] [shush]. Use at
+most one tag per line; listen-check by reading whisper's transcript in captions.words.json:
+if a line came out garbled, change the seed in meta.json and rebuild.
+
+## Content direction (from the 2026-12-06 audit)
+- Greg's Country (viewer-vote nation builder) gets the most comments: it is the anchor series
+  and must post on the day it promises.
+- Clay series on trial: Roommates (who's wrong?), Situationship (pick the text he sends).
+- Single explainers (toothpaste, sneeze) had the lowest skip rates: good for experiments.
+- The account mixes too many formats; favour 1-2 series so a follow has a clear promise.
+- Shares and saves are very low: end videos on a choice people want to send to a friend.
+- Start at 1 video/day. After 3 clean days go to 2, then 3 if QA scores stay >= 90.
