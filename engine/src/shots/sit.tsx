@@ -9,8 +9,8 @@ import { Guy, ClayDefs, G, Blob, RBox, Shd, dk, lite, mix } from './clay';
 import type { GuyP } from './clay';
 import { CPill, CBtn, Tag, way, lerp, ease } from './clay2';
 
-const sm = (f: number, a: number, b: number) => ease(clamp((f - a) / Math.max(1, b - a)));
-const eo = (t: number) => 1 - Math.pow(1 - clamp(t), 3);
+export const sm = (f: number, a: number, b: number) => ease(clamp((f - a) / Math.max(1, b - a)));
+export const eo = (t: number) => 1 - Math.pow(1 - clamp(t), 3);
 const PF = "'Inter', 'DejaVu Sans', sans-serif";
 const INKD = '#2c1838';
 const BLUE = '#0a84ff';
@@ -203,14 +203,14 @@ export const Phone: React.FC<PhoneP> = ({ f, x = PH.x, y = PH.y, s = PH.s, mode 
 };
 
 /* ================================================================== props */
-const PhoneBack: React.FC<{ lit?: number }> = ({ lit = 1 }) => (
+export const PhoneBack: React.FC<{ lit?: number }> = ({ lit = 1 }) => (
   <g transform="translate(30 -6)">
     <rect x={-40} y={-66} width={80} height={130} rx={16} fill={G('#2e2e36')} />
     <rect x={-30} y={-56} width={30} height={30} rx={8} fill="#1a1a20" /><circle cx={-22} cy={-48} r={6} fill="#3a3a50" /><circle cx={-8} cy={-34} r={6} fill="#3a3a50" />
     {lit > 0 && <rect x={-44} y={-70} width={88} height={6} rx={3} fill="#bfe2ff" opacity={0.7 * lit} />}
   </g>
 );
-const IceCoffee: React.FC = () => (
+export const IceCoffee: React.FC = () => (
   <g transform="translate(0 -30)">
     <path d="M -26 -50 L 26 -50 L 20 40 Q 0 46 -20 40 Z" fill="#dff2ff" opacity={0.55} />
     <path d="M -24 -24 L 24 -24 L 20 38 Q 0 44 -20 38 Z" fill={G('#a86a3c')} />
@@ -221,7 +221,7 @@ const IceCoffee: React.FC = () => (
 );
 
 /* ================================================================== sets (world 1080x1920) */
-type JP = Partial<GuyP>;
+export type JP = Partial<GuyP>;
 const JORDAN_PHONE = (f: number, j: JP, buzz = 0) => ({ hl: [-30 + (j.dy ?? 0) * 0, -118] as [number, number], hr: [30, -118] as [number, number], hands: ['fist', 'fist'] as any, hold: <g transform={`translate(${buzz ? Math.sin(f * 2.4) * 5 * buzz : 0} 0)`}><PhoneBack lit={1} /></g> });
 export const Bedroom: React.FC<{ f: number; day?: number; clock?: string; j?: JP; buzz?: number; cob?: number; flash?: number; dark?: number }> = ({ f, day = 0, clock = '2:14', j = {}, buzz = 0, cob = 0, flash = 0, dark = 1 }) => {
   const wallT = mix('#272c5c', '#a9c4f0', day), wallB = mix('#1a1d44', '#7f9fd8', day);
@@ -345,7 +345,7 @@ export const Lounge: React.FC<{ f: number; dre?: JP; kiki?: JP; third?: number; 
     {third > 0 && <Guy who="newb" x={lerp(1300, 990, eo(third))} y={1540} s={1.3} f={f} seed={10} walk={third < 1} face={{ mouth: 'grin', brow: 0.4 }} />}
   </g>
 );
-const CalFlip: React.FC<{ f: number; idx: number; since: number }> = ({ f, idx, since }) => {
+export const CalFlip: React.FC<{ f: number; idx: number; since: number }> = ({ f, idx, since }) => {
   const days = ['TUE', 'WED', 'THU', 'FRI'], p = sm(f, since, since + 6);
   return (
     <g>
@@ -370,7 +370,7 @@ const CalFlip: React.FC<{ f: number; idx: number; since: number }> = ({ f, idx, 
 };
 
 /* ================================================================== UI */
-const SitHud: React.FC<{ f: number; conf: number; friends: number; hotC?: number; hotF?: number }> = ({ f, conf, friends, hotC = -99, hotF = -99 }) => {
+export const SitHud: React.FC<{ f: number; conf: number; friends: number; hotC?: number; hotF?: number }> = ({ f, conf, friends, hotC = -99, hotF = -99 }) => {
   const b = (h: number) => 1 + 0.12 * Math.exp(-Math.max(0, f - h) / 6) * (f >= h ? 1 : 0);
   return (
     <g>
@@ -390,7 +390,7 @@ const SitHud: React.FC<{ f: number; conf: number; friends: number; hotC?: number
     </g>
   );
 };
-const Stamp: React.FC<{ f: number; at: number; until?: number; text: string; col: string; y?: number; rot?: number; size?: number }> = ({ f, at, until = 1e9, text, col, y = 820, rot = -8, size = 120 }) => {
+export const Stamp: React.FC<{ f: number; at: number; until?: number; text: string; col: string; y?: number; rot?: number; size?: number }> = ({ f, at, until = 1e9, text, col, y = 820, rot = -8, size = 120 }) => {
   if (f < at || f >= until) return null;
   const t = clamp((f - at) / 6), sc = lerp(2.2, 1, eo(t)), w = text.length * size * 0.47 + 90;
   return (
@@ -401,7 +401,7 @@ const Stamp: React.FC<{ f: number; at: number; until?: number; text: string; col
     </g>
   );
 };
-const Say: React.FC<{ f: number; at: number; until?: number; x: number; y: number; text: string; col?: string; tail?: number; size?: number }> = ({ f, at, until = 1e9, x, y, text, col = '#ffffff', tail = 0, size = 38 }) => {
+export const Say: React.FC<{ f: number; at: number; until?: number; x: number; y: number; text: string; col?: string; tail?: number; size?: number }> = ({ f, at, until = 1e9, x, y, text, col = '#ffffff', tail = 0, size = 38 }) => {
   if (f < at || f >= until) return null;
   const lines = wrap(text, 16), w = Math.max(...lines.map((l) => l.length)) * size * 0.62 + 60, h = lines.length * size * 1.2 + 40;
   const p = Math.min(pop(f, at), 1.06);
@@ -414,12 +414,12 @@ const Say: React.FC<{ f: number; at: number; until?: number; x: number; y: numbe
     </g>
   );
 };
-const Chip: React.FC<{ f: number; at: number; until?: number; text: string; y?: number; col?: string; tc?: string; size?: number }> = ({ f, at, until = 1e9, text, y = 470, col = '#141420', tc = '#fff', size = 54 }) => {
+export const Chip: React.FC<{ f: number; at: number; until?: number; text: string; y?: number; col?: string; tc?: string; size?: number }> = ({ f, at, until = 1e9, text, y = 470, col = '#141420', tc = '#fff', size = 54 }) => {
   if (f < at || f >= until) return null;
   const w = text.length * size * 0.62 + 90, p = Math.min(pop(f, at), 1.06);
   return <g transform={`translate(540 ${y}) scale(${p})`}><rect x={-w / 2} y={-size * 0.95} width={w} height={size * 1.75} rx={size * 0.87} fill={col} opacity={0.9} /><text y={size * 0.36} textAnchor="middle" fontFamily={FONT_HEAD} fontWeight={800} fontSize={size} fill={tc} letterSpacing={2}>{text}</text></g>;
 };
-const Comment: React.FC<{ f: number; at: number; y: number; name: string; text: string; col: string; from?: number }> = ({ f, at, y, name, text, col, from = 1 }) => {
+export const Comment: React.FC<{ f: number; at: number; y: number; name: string; text: string; col: string; from?: number }> = ({ f, at, y, name, text, col, from = 1 }) => {
   if (f < at) return null;
   const p = eo((f - at) / 9);
   return (
@@ -431,7 +431,7 @@ const Comment: React.FC<{ f: number; at: number; y: number; name: string; text: 
     </g>
   );
 };
-const OptBar: React.FC<{ f: number; at: number; y: number; n: string; label: string; col: string }> = ({ f, at, y, n, label, col }) => {
+export const OptBar: React.FC<{ f: number; at: number; y: number; n: string; label: string; col: string }> = ({ f, at, y, n, label, col }) => {
   if (f < at) return null;
   const p = Math.min(pop(f, at), 1.05) * (1 + 0.04 * Math.sin((f - at) * 0.2));
   return (
@@ -446,8 +446,8 @@ const OptBar: React.FC<{ f: number; at: number; y: number; n: string; label: str
 };
 
 /* ================================================================== shot engine: segments with their own camera + hard cuts */
-type Seg = { at: number; cam: number[][]; draw: (lf: number) => React.ReactNode; ui?: (lf: number) => React.ReactNode; roll?: number };
-const Shot: React.FC<{ f: number; segs: Seg[]; punches?: number[]; ui?: React.ReactNode; conf: number; friends: number; hotC?: number; hotF?: number; vig?: number }> = ({ f, segs, punches = [], ui, conf, friends, hotC, hotF, vig = 0.45 }) => {
+export type Seg = { at: number; cam: number[][]; draw: (lf: number) => React.ReactNode; ui?: (lf: number) => React.ReactNode; roll?: number };
+export const Shot: React.FC<{ f: number; segs: Seg[]; punches?: number[]; ui?: React.ReactNode; conf: number; friends: number; hotC?: number; hotF?: number; vig?: number }> = ({ f, segs, punches = [], ui, conf, friends, hotC, hotF, vig = 0.45 }) => {
   let i = 0; for (let k = 0; k < segs.length; k++) if (f >= segs[k].at) i = k;
   const sg = segs[i], lf = f - sg.at;
   let [x, y, z] = way(lf, sg.cam);
@@ -472,20 +472,20 @@ const Shot: React.FC<{ f: number; segs: Seg[]; punches?: number[]; ui?: React.Re
     </>
   );
 };
-const even = (n: number) => Math.max(0, Math.round(n));
+export const even = (n: number) => Math.max(0, Math.round(n));
 
 /* ================================================================== threads */
-const T1: Msg[] = [
+export const T1: Msg[] = [
   { stamp: 'Tue 9:38 PM' },
   { me: true, t: 'ok real talk. i had the best time saturday' },
   { me: true, t: 'like genuinely one of the best nights i have had in a while' },
   { me: true, t: 'anyway no pressure lol' },
   { t: 'haha' },
 ];
-const T2: Msg[] = [...T1, { stamp: 'Today 2:14 AM' }, { t: 'hey stranger' }];
-const T3: Msg[] = [...T2, { typing: true }];
+export const T2: Msg[] = [...T1, { stamp: 'Today 2:14 AM' }, { t: 'hey stranger' }];
+export const T3: Msg[] = [...T2, { typing: true }];
 const LONG = 'omg hey!! i was literally just thinking about you. how have you been? i have been good. like really good. not waiting on my phone or anything lol';
-const typed = (txt: string, lf: number, a: number, b: number) => txt.slice(0, Math.floor(txt.length * clamp((lf - a) / Math.max(1, b - a))));
+export const typed = (txt: string, lf: number, a: number, b: number) => txt.slice(0, Math.floor(txt.length * clamp((lf - a) / Math.max(1, b - a))));
 const keyOf = (s: string) => { const c = s.slice(-1).toLowerCase(); return /[a-z ]/.test(c) ? c : undefined; };
 
 /* ================================================================== 1. HOOK */

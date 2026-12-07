@@ -11,13 +11,13 @@ import { Guy, ClayDefs, G, Blob, Limb, Shd, dk, lite } from './clay';
 import type { Face } from './clay';
 import { Apartment, Sticky, Pizza, Crumbs, PizzaBox, CPill, ClayHud, CBtn, Tag, Coin, RentJar, way, lerp, ease, DishPile } from './clay2';
 
-const sm = (f: number, a: number, b: number) => ease(clamp((f - a) / Math.max(1, b - a)));
-const INKD = '#2c1838';
-const keysOf = (d: number, pts: number[][], punches: { at: number; amt: number }[] = [], roll = 0) =>
+export const sm = (f: number, a: number, b: number) => ease(clamp((f - a) / Math.max(1, b - a)));
+export const INKD = '#2c1838';
+export const keysOf = (d: number, pts: number[][], punches: { at: number; amt: number }[] = [], roll = 0) =>
   mkKeys(d, (g) => { const [x, y, z] = way(g, pts); return { x, y, z, r: Math.sin(g * 0.02) * roll }; }, punches);
 
 /** shared frame: camera world + screen UI */
-const Frame: React.FC<{ f: number; keys: ReturnType<typeof keysOf>; world: React.ReactNode; ui?: React.ReactNode; room?: number; rent?: number; hotRoom?: number; hotRent?: number; vig?: number }> = ({ f, keys, world, ui, room = 4, rent = 0, hotRoom, hotRent, vig = 0.4 }) => (
+export const Frame: React.FC<{ f: number; keys: ReturnType<typeof keysOf>; world: React.ReactNode; ui?: React.ReactNode; room?: number; rent?: number; hotRoom?: number; hotRent?: number; vig?: number }> = ({ f, keys, world, ui, room = 4, rent = 0, hotRoom, hotRent, vig = 0.4 }) => (
   <>
     <Camera keys={keys}>{world}</Camera>
     <Vig a={vig} />
@@ -28,7 +28,7 @@ const Frame: React.FC<{ f: number; keys: ReturnType<typeof keysOf>; world: React
 );
 
 /* spots (world) */
-const SP = { dev: 560, kayla: 790, mason: 1020, tori: 330, row: 1450 };
+export const SP = { dev: 560, kayla: 790, mason: 1020, tori: 330, row: 1450 };
 
 /* ================================================================== 1. HOOK */
 const SHADOW_HAND = '#262c4a';
@@ -78,14 +78,14 @@ export const RmHook: React.FC<ShotProps> = ({ d, cfg }) => {
 };
 
 /* ================================================================== helpers for the remaining shots */
-const Suitcase: React.FC = () => (
+export const Suitcase: React.FC = () => (
   <g transform="translate(0 30)"><rect x={-34} y={-6} width={68} height={52} rx={9} fill={G('#a8683a')} /><rect x={-12} y={-16} width={24} height={14} rx={6} fill="none" stroke="#6b3f20" strokeWidth={5} /><rect x={-34} y={14} width={68} height={6} fill="#6b3f20" opacity={0.4} /></g>
 );
-const Can: React.FC<{ x?: number; y?: number; s?: number }> = ({ x = 0, y = 0, s = 1 }) => (
+export const Can: React.FC<{ x?: number; y?: number; s?: number }> = ({ x = 0, y = 0, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-14} y={-46} width={28} height={50} rx={7} fill={G('#2fd0ff')} /><rect x={-14} y={-30} width={28} height={14} fill="#1a8fcf" /><path d="M -3 -26 L 5 -26 L 0 -18 Z" fill="#ffe14d" /><ellipse cx={0} cy={-46} rx={14} ry={4} fill="#c6d0e0" /></g>
 );
-const Remote: React.FC = () => <g transform="rotate(-70) translate(0 -8)"><rect x={-9} y={-30} width={18} height={60} rx={7} fill={G('#2e2e44')} /><circle cx={0} cy={-14} r={4} fill="#ff5a5a" /><circle cx={0} cy={0} r={4} fill="#5aa8ff" /></g>;
-const Bubble: React.FC<{ x: number; y: number; text: string; s?: number; col?: string }> = ({ x, y, text, s = 1, col = '#ffffff' }) => (
+export const Remote: React.FC = () => <g transform="rotate(-70) translate(0 -8)"><rect x={-9} y={-30} width={18} height={60} rx={7} fill={G('#2e2e44')} /><circle cx={0} cy={-14} r={4} fill="#ff5a5a" /><circle cx={0} cy={0} r={4} fill="#5aa8ff" /></g>;
+export const Bubble: React.FC<{ x: number; y: number; text: string; s?: number; col?: string }> = ({ x, y, text, s = 1, col = '#ffffff' }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <ellipse cx={0} cy={72} rx={90} ry={12} fill="url(#shadowG)" />
     <path d="M -20 36 L -34 62 L 8 40 Z" fill={G(col)} />
@@ -302,7 +302,7 @@ export const RmCamera: React.FC<ShotProps> = ({ d, cfg }) => {
 };
 
 /* ================================================================== 7. CTA: Mason or Kayla */
-const OptBar: React.FC<{ f: number; at: number; y: number; n: number; label: string; col: string; hot?: number }> = ({ f, at, y, n, label, col, hot = -999 }) => {
+export const OptBar: React.FC<{ f: number; at: number; y: number; n: number; label: string; col: string; hot?: number }> = ({ f, at, y, n, label, col, hot = -999 }) => {
   if (f < at) return null;
   const p = Math.min(pop(f, at), 1.05) * (1 + 0.05 * Math.sin((f - at) * 0.2) * (f > hot ? 1 : 0));
   return (

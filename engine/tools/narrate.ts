@@ -94,6 +94,20 @@ for (const b of cfg.beats) {
   };
   for (const an of anchors) { fill(wStart, an.i, tStart, Math.max(tStart + 0.05, an.a)); wStart = an.i + 1; tStart = an.b; }
   if (wStart < toks.length) fill(wStart, toks.length - 1, Math.min(tStart, audioDur - 0.05), audioDur);
+  // real word times from Whisper (written by pipeline/engine_voice.py) override the estimate
+  const wj = path.join(narrDir, `${b.id}.words.json`);
+  if (keep && fs.existsSync(wj)) {
+    const J = JSON.parse(fs.readFileSync(wj, 'utf8')) as { tokens: string[]; times: ([number, number] | null)[] };
+    if (J.tokens.length === toks.length) {
+      const T = J.times.map((x) => x ? [Math.min(x[0], audioDur), Math.min(x[1], audioDur)] as [number, number] : null);
+      for (let i = 0; i < toks.length; i++) if (!T[i]) { // interpolate gaps between known neighbours
+        let a = i - 1; while (a >= 0 && !T[a]) a--; let c = i + 1; while (c < toks.length && !T[c]) c++;
+        const t0 = a >= 0 ? T[a]![1] : 0, t1 = c < toks.length ? T[c]![0] : audioDur, n = c - a - 1, k = i - a - 1;
+        T[i] = [t0 + (t1 - t0) * k / n, t0 + (t1 - t0) * (k + 1) / n];
+      }
+      for (let i = 0; i < toks.length; i++) words[i] = { w: toks[i], t0: audioStart + T[i]![0], t1: audioStart + T[i]![1] };
+    } else console.warn(`  ${b.id}: words.json token count differs, using estimate`);
+  }
   allWords.push(...words);
   beats.push({ ...b, startFrame: cursor, durFrames, audioFile: path.relative(root, wav), audioStart, audioDur, words });
   cursor += durFrames;

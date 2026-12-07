@@ -21,6 +21,9 @@ import * as greg2 from './greg2';
 import * as greg5 from './greg5';
 import * as clay3 from './clay3';
 import * as sit from './sit';
+import * as sit2 from './sit2';
+import * as rm2 from './rm2';
+import * as greg6 from './greg6';
 
 const missing: React.FC<ShotProps> = () => null;
 
@@ -50,6 +53,9 @@ export const shots: Record<string, React.FC<ShotProps>> = {
   grD3Hook: greg5.GrD3Hook, grD3Reveal: greg5.GrD3Reveal, grD3Jobs: greg5.GrD3Jobs, grD3Problem: greg5.GrD3Problem, grD3Standoff: greg5.GrD3Standoff, grD3Cta: greg5.GrD3Cta,
   rmHook: clay3.RmHook, rmIntro: clay3.RmIntro, rmRules: clay3.RmRules, rmSearch: clay3.RmSearch, rmSuspects: clay3.RmSuspects, rmCamera: clay3.RmCamera, rmCta: clay3.RmCta,
   stHook: sit.StHook, stJordan: sit.StJordan, stMaya: sit.StMaya, stRules: sit.StRules, stTexts: sit.StTexts, stStakes: sit.StStakes, stChoice: sit.StChoice, stCta: sit.StCta,
+  s2Reveal: sit2.S2Reveal, s2Wait: sit2.S2Wait, s2Reply: sit2.S2Reply, s2Advice: sit2.S2Advice, s2Stakes: sit2.S2Stakes, s2Cta: sit2.S2Cta,
+  rm2Reveal: rm2.Rm2Reveal, rm2Twist: rm2.Rm2Twist, rm2Tori: rm2.Rm2Tori, rm2New: rm2.Rm2New, rm2Rent: rm2.Rm2Rent, rm2Cta: rm2.Rm2Cta,
+  gr4Hook: greg6.Gr4Hook, gr4Tank: greg6.Gr4Tank, gr4Hero: greg6.Gr4Hero, gr4Casino: greg6.Gr4Casino, gr4Cta: greg6.Gr4Cta,
   gtaEconomy: gta.GtaEconomy, gtaLobby: gta.GtaLobby, gtaMaint: gta.GtaMaint, gtaOutside: gta.GtaOutside,
   lieAnnoying: lies.LieAnnoying, lieLeft: lies.LieLeft, lieCta: lies.LieCta,
 };

@@ -9,18 +9,18 @@ import type { Pt } from './greg';
 import { Stage, Hud, T_CIT, T_TRE, Opt, Btn, Person, Heart, Chest, CH } from './greg2';
 import { Vig, Pill, Card } from './greg4';
 
-const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
-const ease = Easing.inOut;
-const REST_L: Pt = [-88, -132], REST_R: Pt = [88, -132];
-const DOOR = { x: 235, y: 1090 };
+export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+export const ease = Easing.inOut;
+export const REST_L: Pt = [-88, -132], REST_R: Pt = [88, -132];
+export const DOOR = { x: 235, y: 1090 };
 
 /* ------------------------------------------------------------------ figures (citizens with outfits, tools, walk cycle) */
-type Cz = { x: number; y: number; skin: number; hair: string; style: number; shirt: string; shirt2: string; pants: string; dress?: boolean; flip?: boolean };
+export type Cz = { x: number; y: number; skin: number; hair: string; style: number; shirt: string; shirt2: string; pants: string; dress?: boolean; flip?: boolean };
 const SK = ['#ffe2cc', '#f2b48c', '#c98458', '#8d5a3b', '#5e3b27'];
 const HAIR = ['#2b190e', '#120a06', '#d9a441', '#3a2416', '#0d0806', '#c0392b', '#1a1a2e', '#5a3318', '#8a8a96', '#e8d9a0'];
 const SHIRTS = [['#ff6f9c', '#d94a78'], ['#6ec6ff', '#3a92d6'], ['#b48cff', '#8a5fe0'], ['#ffb347', '#e8892a'], ['#5fd490', '#2f9e5f'], ['#ffd84d', '#d9a812'], ['#ff7e67', '#d8523d'], ['#7be3ff', '#3fb0d8'], ['#f5f5f5', '#cfd3e0'], ['#ff9fd0', '#d46aa6']];
 const PANTS = ['#3b4a86', '#2c3868', '#8a5a33', '#5a6384', '#3a3a4a', '#4a6a4a'];
-const mkCz = (i: number, o: Partial<Cz> = {}): Cz => {
+export const mkCz = (i: number, o: Partial<Cz> = {}): Cz => {
   const r = (k: number) => rnd(i * 13 + k), sh = SHIRTS[Math.floor(r(1) * SHIRTS.length)];
   return { x: 0, y: 0, skin: Math.floor(r(2) * 5), hair: HAIR[Math.floor(r(3) * HAIR.length)], style: Math.floor(r(4) * 5), shirt: sh[0], shirt2: sh[1], pants: PANTS[Math.floor(r(5) * PANTS.length)], dress: r(6) < 0.3, ...o };
 };
@@ -107,7 +107,7 @@ export const Fig: React.FC<FigP> = ({ c, x = c.x, y = c.y, f, s = 1, at = -9999,
 };
 
 /* ------------------------------------------------------------------ the house (builds up with dust) */
-const House3: React.FC<{ f: number; x: number; y: number; b?: number; lit?: number }> = ({ f, x, y, b = 1, lit = 0 }) => {
+export const House3: React.FC<{ f: number; x: number; y: number; b?: number; lit?: number }> = ({ f, x, y, b = 1, lit = 0 }) => {
   if (b <= 0) return null;
   const wallsP = ease(clamp(b / 0.55)), roofP = ease(clamp((b - 0.5) / 0.35)), detP = ease(clamp((b - 0.8) / 0.2));
   const settle = b >= 1 ? 1 : 1;
@@ -156,7 +156,7 @@ const House3: React.FC<{ f: number; x: number; y: number; b?: number; lit?: numb
   );
 };
 
-const Mailbox: React.FC<{ f: number; x: number; y: number; open: number }> = ({ f, x, y, open }) => (
+export const Mailbox: React.FC<{ f: number; x: number; y: number; open: number }> = ({ f, x, y, open }) => (
   <g transform={`translate(${x} ${y}) scale(0.9)`}>
     <ellipse cx={6} cy={4} rx={38} ry={10} fill="#1f6e3e" opacity={0.5} />
     <rect x={-6} y={-96} width={12} height={96} rx={4} fill="#8a5a33" />
@@ -169,7 +169,7 @@ const Mailbox: React.FC<{ f: number; x: number; y: number; open: number }> = ({ 
 );
 
 /* ------------------------------------------------------------------ the crowd (everyone is doing something) */
-type Mem = { extra?: boolean; i: number; kind: string; hx: number; hy: number; A: number; sp: number; ph: number; c: Cz; acc: string[]; sx: number; sy: number; d: number };
+export type Mem = { extra?: boolean; i: number; kind: string; hx: number; hy: number; A: number; sp: number; ph: number; c: Cz; acc: string[]; sx: number; sy: number; d: number };
 const SLOTS: [number, number][] = [];
 for (let k = 0; k < 6; k++) for (let j = 0; j < 8; j++) {
   const x = DOOR.x + (j - 3.5) * 50 + (k % 2 ? 25 : 0) + (rnd(k * 9 + j) - 0.5) * 10, y = 1160 + k * 23 + (rnd(k * 5 + j * 3) - 0.5) * 6;
@@ -236,7 +236,7 @@ const memState = (m: Mem, f: number, p0: number, push0 = 0, o: { mouth?: string 
   if (push > 0) { x = lerp(x, DOOR.x + (m.sx - DOOR.x) * 0.84, push); y -= push * 16; walk = push < 1 && push > 0.02 ? Math.sin(f * 0.5) > -0.2 : walk; }
   return { x, y, flip, walk, look, tool, mouth: o.mouth ?? (m.kind === 'talkA' || m.kind === 'talkB' ? 'grin' : 'smile'), s: sOf(y), m };
 };
-const CrowdLayer: React.FC<{ f: number; p: (m: Mem) => number; push?: number; mouth?: string; mark?: number; stare?: number }> = ({ f, p, push = 0, mouth, mark = 0 }) => {
+export const CrowdLayer: React.FC<{ f: number; p: (m: Mem) => number; push?: number; mouth?: string; mark?: number; stare?: number }> = ({ f, p, push = 0, mouth, mark = 0 }) => {
   const st = MEM.map((m) => memState(m, f, p(m), push, { mouth })).sort((a, b) => a.y - b.y);
   return (
     <g>
@@ -254,14 +254,14 @@ const CrowdLayer: React.FC<{ f: number; p: (m: Mem) => number; push?: number; mo
   );
 };
 
-type Way = number[];
-const way = (g: number, pts: Way[]): [number, number, number] => {
+export type Way = number[];
+export const way = (g: number, pts: Way[]): [number, number, number] => {
   if (g <= pts[0][0]) return [pts[0][1], pts[0][2], pts[0][3]];
   for (let i = 1; i < pts.length; i++) if (g <= pts[i][0]) { const a = pts[i - 1], b = pts[i], t = ease(clamp((g - a[0]) / Math.max(1, b[0] - a[0]))); return [lerp(a[1], b[1], t), lerp(a[2], b[2], t), lerp(a[3], b[3], t)]; }
   const l = pts[pts.length - 1]; return [l[1], l[2], l[3]];
 };
-const hudT = (v: string, t: string) => [T_CIT(0, v), T_TRE(0, t)];
-const TREAS = '$58';
+export const hudT = (v: string, t: string) => [T_CIT(0, v), T_TRE(0, t)];
+export const TREAS = '$58';
 
 /* ------------------------------------------------------------------ beat 1: hook */
 export const GrD3Hook: React.FC<ShotProps> = ({ d, cfg }) => {
@@ -414,13 +414,13 @@ export const GrD3Problem: React.FC<ShotProps> = ({ d, cfg }) => {
 };
 
 /* ------------------------------------------------------------------ beat 5: army vs mafia at the door */
-const SQ_L = [[0, 0], [-62, 10], [-118, -4], [-34, 36], [-90, 42], [-142, 22]];
-const SQ_R = [[0, 0], [62, 10], [118, -4], [34, 36], [90, 42], [142, 22]];
-const FIN_L = { x: 150, y: 1318 }, FIN_R = { x: 325, y: 1318 };
-const ARMY: Cz[] = SQ_L.map((_, i) => mkCz(200 + i, { skin: [3, 1, 2, 0, 4, 1][i], style: [3, 3, 3, 3, 3, 3][i], shirt: '#5b8a3a', shirt2: '#3f6a26', pants: '#3f5a2a', dress: false }));
-const MOB: Cz[] = SQ_R.map((_, i) => mkCz(300 + i, { skin: [0, 2, 1, 3, 0, 2][i], hair: ['#d9a441', '#0d0806', '#2b190e', '#0d0806', '#8a8a96', '#1a1a2e'][i], style: [0, 1, 0, 1, 0, 1][i], shirt: '#23232e', shirt2: '#14141c', pants: '#15151d', dress: false }));
-const SQ_S = 1.08;
-const standoff = (f: number, wArmy: number, wRight: number, wBoth: number, ang: number) => {
+export const SQ_L = [[0, 0], [-62, 10], [-118, -4], [-34, 36], [-90, 42], [-142, 22]];
+export const SQ_R = [[0, 0], [62, 10], [118, -4], [34, 36], [90, 42], [142, 22]];
+export const FIN_L = { x: 150, y: 1318 }, FIN_R = { x: 325, y: 1318 };
+export const ARMY: Cz[] = SQ_L.map((_, i) => mkCz(200 + i, { skin: [3, 1, 2, 0, 4, 1][i], style: [3, 3, 3, 3, 3, 3][i], shirt: '#5b8a3a', shirt2: '#3f6a26', pants: '#3f5a2a', dress: false }));
+export const MOB: Cz[] = SQ_R.map((_, i) => mkCz(300 + i, { skin: [0, 2, 1, 3, 0, 2][i], hair: ['#d9a441', '#0d0806', '#2b190e', '#0d0806', '#8a8a96', '#1a1a2e'][i], style: [0, 1, 0, 1, 0, 1][i], shirt: '#23232e', shirt2: '#14141c', pants: '#15151d', dress: false }));
+export const SQ_S = 1.08;
+export const standoff = (f: number, wArmy: number, wRight: number, wBoth: number, ang: number) => {
   const tA = ease(clamp((f - wArmy) / 62)), tM = ease(clamp((f - wRight) / Math.max(30, wBoth - wRight - 6)));
   const army = SQ_L.map(([ox, oy], i) => ({ x: lerp(FIN_L.x + ox - 460, FIN_L.x + ox, tA), y: FIN_L.y + oy, walk: tA < 1 && f >= wArmy, c: ARMY[i], i }));
   const mob = SQ_R.map(([ox, oy], i) => ({ x: lerp(FIN_R.x + ox + 760, FIN_R.x + ox, tM), y: FIN_R.y + oy, walk: tM < 1 && f >= wRight, c: MOB[i], i }));

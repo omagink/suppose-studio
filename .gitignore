@@ -1,3 +1,6 @@
 episodes/**/*.wav
 __pycache__/
 *.pyc
+engine/node_modules/
+engine/build/
+engine/output/
