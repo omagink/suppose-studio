@@ -3,7 +3,7 @@
 ## Posting order (one per day at ~18:30 ET unless settings.md says more)
 | Date | Video | Source | Status |
 |---|---|---|---|
-| 2026-12-06 | Situationship Day 1 | owner render | posted IG 17998855547844606; YouTube pending (quota) |
+| 2026-12-06 | Situationship Day 1 | owner render | posted IG 17998855547844606; YouTube MavSSHpXWpM (12-07) |
 | 2026-12-07 | Greg's Country Day 4 (army moved in, Ethan the superhero, mafia casino; vote 1 HERO / 2 TAX) | engine topic `greg4` | built, render in ready/greg-day4/ |
 | 2026-12-08 | Situationship Day 2 (coffee invite; vote A flowers / B late and chill) | `sit2a` or `sit2b` reveal + `sit2` body | count Day 1 comments (A "Hey! I missed you" / B "Who's this?"), splice winner |
 | 2026-12-09 | Roommates Day 2 (second name on the box, Kaden moves in; vote TORI / KADEN) | `rm2k` or `rm2m` reveal + `rm2` body | count Day 1 comments (KAYLA / MASON; Kayla led 2-0 on 12-06), splice winner |

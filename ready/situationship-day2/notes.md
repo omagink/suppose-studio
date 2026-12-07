@@ -1,5 +1,5 @@
 # Situationship Day 2 - "the coffee invite"
-Post on 2026-12-08 (~24 h after Day 1 closed). Count comments on Day 1 (IG media 17998855547844606, and YouTube once uploaded):
+Post on 2026-12-08 (~24 h after Day 1 closed). Count comments on Day 1 (IG media 17998855547844606, and YouTube MavSSHpXWpM):
 A = "Hey! I missed you", B = "Who's this?" (one vote per username, case-insensitive; tie -> A).
 - A wins -> A-hey-i-missed-you.mp4
 - B wins -> B-whos-this.mp4
