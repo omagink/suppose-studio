@@ -25,6 +25,7 @@ import * as sit2 from './sit2';
 import * as rm2 from './rm2';
 import * as greg6 from './greg6';
 import * as rmtypes from './rmtypes';
+import * as sittypes from './sittypes';
 
 const missing: React.FC<ShotProps> = () => null;
 
@@ -58,6 +59,7 @@ export const shots: Record<string, React.FC<ShotProps>> = {
   rm2Reveal: rm2.Rm2Reveal, rm2Twist: rm2.Rm2Twist, rm2Tori: rm2.Rm2Tori, rm2New: rm2.Rm2New, rm2Rent: rm2.Rm2Rent, rm2Cta: rm2.Rm2Cta,
   gr4Hook: greg6.Gr4Hook, gr4Tank: greg6.Gr4Tank, gr4Hero: greg6.Gr4Hero, gr4Casino: greg6.Gr4Casino, gr4Cta: greg6.Gr4Cta,
   rtOpen: rmtypes.RtOpen, rtDev: rmtypes.RtDev, rtMason: rmtypes.RtMason, rtKayla: rmtypes.RtKayla, rtTori: rmtypes.RtTori, rtCta: rmtypes.RtCta,
+  tyOpen: sittypes.TyOpen, ty1: sittypes.Ty1, ty2: sittypes.Ty2, ty3: sittypes.Ty3, ty4: sittypes.Ty4, tyCta: sittypes.TyCta,
   gtaEconomy: gta.GtaEconomy, gtaLobby: gta.GtaLobby, gtaMaint: gta.GtaMaint, gtaOutside: gta.GtaOutside,
   lieAnnoying: lies.LieAnnoying, lieLeft: lies.LieLeft, lieCta: lies.LieCta,
 };

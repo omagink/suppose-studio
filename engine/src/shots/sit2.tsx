@@ -94,9 +94,9 @@ export const S2Reply: React.FC<ShotProps> = ({ d, cfg }) => {
       draw: (lf) => { const up = lf >= wBuzz - 2; return <Bedroom f={f} buzz={up ? 1 : 0} flash={up ? Math.exp(-(lf - wBuzz) / 8) * 0.8 : 0} j={{ face: up ? { eyes: 'wide', mouth: 'gasp', brow: 1, sweat: 1 } : { eyes: 'closed', mouth: 'flat', tilt: 8 }, dy: up ? -12 : 0 }} />; } },
     { at: even(wMaya), cam: [[0, 540, 760, 1.3], [wOk - wMaya, 540, 730, 1.5]],
       draw: (lf) => <Phone f={f} mode="lock" time="4:52" shake={lf < 14 ? 4 : 0} notif={{ name: 'Maya', body: 'ok that made me laugh', p: sm(lf, 2, 10) }} /> },
-    { at: even(wOk), cam: [[0, first[0] - 40, first[1] + 40, 2.0], [wWant - wOk, first[0] - 40, first[1] + 50, 2.2]],
+    { at: even(wOk), cam: [[0, 470, first[1] + 40, 1.4], [wWant - wOk, 470, first[1] + 50, 1.5]],
       draw: () => <Phone f={f} msgs={BODY.slice(0, 2)} popLast={0} time="4:52" /> },
-    { at: even(wWant), cam: [[0, last[0] - 30, last[1], 2.1], [wTom - wWant, last[0] - 20, last[1], 2.6], [d - wWant, last[0] - 10, last[1], 3.1]], roll: 1.5,
+    { at: even(wWant), cam: [[0, 470, last[1], 1.5], [wTom - wWant, 460, last[1], 1.75], [d - wWant, 450, last[1], 1.95]], roll: 1.5,
       draw: () => <Phone f={f} msgs={BODY} popLast={0} time="4:53" /> },
   ];
   return <Shot f={f} segs={segs} punches={[wBuzz, wMaya, wCoffee, wTom]} conf={CONF} friends={FR}
