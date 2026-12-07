@@ -49,10 +49,16 @@ isn't a normal post.
    `meta.json` {"mood", "seed", "series", "hook"}. 20-60 s. The first 2 seconds must show
    something moving and state the stakes; no greetings, no "did you know".
 4. **Audio:** `python pipeline/build_audio.py episodes/<slug>/`
-5. **Visuals:** render with the clay engine in `engine/` (see engine/README.md), timed to
-   narration.json, mouths driven by mouth.json. Reuse the character animation library in
-   `assets/blender/` instead of re-rendering characters; Blender Cycles costs ~8 s/frame at
-   540x960, so only render new 3D shots when they matter.
+5. **Visuals:** render with the clay engine in `engine/` (follow engine/README.md exactly).
+   Narration for the engine: write one wav per beat into
+   `engine/assets/audio/narration/<topic>/<beat-id>.wav` with
+   `pipeline/voice.py beat.txt beat.wav --ref assets/voice/owner_will_ref.wav` (the owner's
+   series voice, cloned), then `REFINE=1 npx tsx tools/narrate.ts <topic> --keep`.
+   The engine does its own captions, SFX and mix (tools/synth_audio.py, mix_audio.py), so for
+   engine episodes skip finish.py and only run qa.py. Check `--sheet` stills before every full
+   render. Blender (assets/blender/) is for occasional premium 3D inserts only: Cycles costs
+   ~8 s/frame at 540x960.
+   Keep files under 50 MB (re-encode with -crf 23 if needed).
 6. **Finish:** `python pipeline/finish.py episodes/<slug>/ visuals.mp4 out.mp4 --sfx sfx.json`
    It fails if QA fails. Then `python pipeline/qa.py out.mp4 --frames /tmp/qa` and LOOK at the
    six stills: check characters, text, nothing cut off or overlapping the bottom 20%/top 12%.
@@ -60,7 +66,10 @@ isn't a normal post.
    brand 5). Under 90 or any factual/technical/copyright problem: fix and re-render.
 7. **Publish:** `python pipeline/publish_prep.py out.mp4 <slug>` prints the public URL. Post to
    Instagram, then YouTube, with platform-specific captions. Log each returned id with
-   `pipeline/log_post.py post`. Never log a post without an id.
+   `pipeline/log_post.py post`. A row with media_id `pending` means that platform still needs
+   the upload (usually YouTube quota): do those first in every run, then replace the row's id.
+   If GitHub Pages is not live, publish_prep falls back to the raw.githubusercontent URL;
+   Instagram accepted that URL on 2026-12-06.
 8. **Report** to the owner (push notification + `analytics/reports/<date>.md`), readable in two
    minutes: followers/subs and change, progress to 20K and the daily pace needed, what posted
    (with links), best and worst comparable video, one thing learned, tomorrow's change, anything
@@ -70,6 +79,14 @@ isn't a normal post.
 
 Every 7 days add a weekly review to the report: views and follows per video by series, length
 and slot; what to stop, keep, try.
+
+## Vote-driven series (Greg, Roommates, Situationship)
+Part N+1 depends on the comments on part N, so build it in two layers: one shared body that
+does not depend on the vote, plus a short 4-8 s reveal opening for EACH option. When the vote
+closes (about 24 h after posting), count comments (case-insensitive; one vote per username;
+ties go to the funnier option), splice the winning reveal onto the body, and post. Store
+ready parts in `ready/<series>-dayN/` with a `notes.md` saying which file is which.
+Post each series in order, never skipping a day you promised in the caption.
 
 ## Voice tag format (pipeline/voice.py, Chatterbox Turbo, Michael-style reference)
 ```
