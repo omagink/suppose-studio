@@ -3,7 +3,7 @@ Post on 2026-12-08 (~24 h after Day 1 closed). Count comments on Day 1 (IG media
 A = "Hey! I missed you", B = "Who's this?" (one vote per username, case-insensitive; tie -> A).
 - A wins -> A-hey-i-missed-you.mp4
 - B wins -> B-whos-this.mp4
-(If engine/output/final/sit2.mp4 was re-rendered with the camera fix, re-splice: python pipeline/splice.py out.mp4 engine/output/final/sit2a.mp4 engine/output/final/sit2.mp4)
+(Body re-rendered on 2026-12-06 with the camera fix; both files are final.)
 
 IG caption:
 He sent it. She read it. Then... "want to get coffee tomorrow?"
