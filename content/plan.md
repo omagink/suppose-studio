@@ -4,15 +4,21 @@
 | Date | Video | Source | Status |
 |---|---|---|---|
 | 2026-12-06 | Situationship Day 1 | owner render | posted IG 17998855547844606; YouTube MavSSHpXWpM (12-07) |
-| 2026-12-07 | Greg's Country Day 4 | ready/greg-day4 | POSTED IG 18102288329466757 at 09:30 ET; YouTube pending (upload capacity) |
-| 2026-12-08 | Situationship Day 2 (coffee invite; vote A flowers / B late and chill) | `sit2a` or `sit2b` reveal + `sit2` body | count Day 1 comments (A "Hey! I missed you" / B "Who's this?"), splice winner |
-| 2026-12-09 | Roommates Day 2 (second name on the box, Kaden moves in; vote TORI / KADEN) | `rm2k` or `rm2m` reveal + `rm2` body | count Day 1 comments (KAYLA / MASON; Kayla led 2-0 on 12-06), splice winner |
+| 2026-12-07 | Greg's Country Day 4 | ready/greg-day4 | posted IG 18102288329466757 (09:24 ET); YouTube hFk0gfxKShU (16:40 ET) |
+| 2026-12-08 | Situationship Day 2 (coffee invite; vote A flowers / B late and chill) | ready/situationship-day2/B-whos-this.mp4 | B won 6-1 (counted 12-07 16:45 ET); recount before posting |
+| 2026-12-09 | Roommates Day 2 (second name on the box, Kaden moves in; vote TORI / KADEN) | ready/roommates-day2/K-kayla-does-dishes.mp4 | KAYLA won 6-1 (counted 12-07) |
 | 2026-12-10 | Roommates one-shot: every roommate when rent is due (share bait) | engine topic `rmtypes` | built |
-| 2026-12-11+ | Greg Day 5, Situationship Day 3 (the date), Roommates Day 3 (the truth) | build from Day N votes | to make |
+| 2026-12-11 | Greg Day 5 (reveal + "now hiring" + villain; vote 1 JAIL / 2 VILLAIN FOR MAYOR) | ready/greg-day5: splice `greg5a` (1 won) or `greg5b` (2 won) + `greg5` body | built 12-07; Day 4 vote: 2 TAX leads 2-0 (IG) at 16:45 ET. Consider moving Greg up (anchor series; YouTube views fall in gaps) |
+| 2026-12-12+ | Situationship Day 3 (the date), Roommates Day 3 (the truth), texter-types one-shot | build from Day 2 votes | to make |
 
 Splice: `python pipeline/splice.py out.mp4 engine/output/final/<reveal>.mp4 engine/output/final/<body>.mp4`, then `qa.py`.
 If a ready/ mp4 is missing (session ended before render), re-render: `cd engine && npm install && npx tsx tools/render.ts <topic> --out output/final/<topic>.mp4`
 (narration wavs and timelines are rebuilt by `REFINE=1 npx tsx tools/narrate.ts <topic> --keep`, synth_audio, music, mix as in engine/README.md).
+
+## Votes counted 2026-12-07 16:45 ET (IG + YouTube, one per username)
+- Situationship Day 1: B "Who's this?" 6 (YT mysticmakesthings, AnnieSoraya, HoneyIsabel, IMNEWGUY-V, raniaalshammari2621; IG cryinginfunds) vs A 1 (IG ebr52306). -> B-whos-this.mp4
+- Roommates Day 1: KAYLA 6 (IG cuti3_sky, leela_drawingandsinging; YT xiaoyu4183, alexandracoindet3490, CrimsonKlepto, Colorpinkhearts) vs MASON 1 (YT gabrielarodriguez1166). -> K-kayla-does-dishes.mp4
+- Greg Day 4 (open until ~12-08 09:30 ET): 2 TAX 2 (IG aspikodude25913, forever_jaden23) vs 1 HERO 0. New job asks: villain (btcc_fan2), supervillain (forever_jaden23 named a copyrighted character: use generic villain only), celebrity (aspikodude25913).
 
 ## Votes counted 2026-12-07 09:30 ET (IG + YouTube)
 - Greg Day 3: ARMY 4 (ethanjurje, RedlarpTracy, IMNEWGUY-V, IronFalconWTM) vs MAFIA 1 (MaddoxStoll). Confirmed.

@@ -1,4 +1,5 @@
 # Greg's Country Day 4 - "the army moved in"
+**POSTED 2026-12-07: IG 18102288329466757, YouTube hFk0gfxKShU. Do not post again.**
 Post FIRST (2026-12-07): Greg's vote is closed (ARMY won) and the series is overdue. File: greg-day4.mp4
 Features viewer ethanjurje as the town superhero (he asked on Day 3). Vote: 1 send the hero / 2 tax the casino.
 

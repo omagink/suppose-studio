@@ -10,10 +10,10 @@ import { Stage, Hud, Opt, Btn, Person, Heart, Chest, CH } from './greg2';
 import { Vig, Pill, Card } from './greg4';
 import { Fig, House3, CrowdLayer, hudT, way, DOOR, ARMY, MOB, SQ_L, SQ_R, SQ_S, mkCz, lerp, ease, REST_L, REST_R } from './greg5';
 
-const CIT = '172', TRE = '$238';
+export const CIT = '172', TRE = '$238';
 const ARMY_IN = { x: 150, y: 1318 };
-const CASINO = { x: LAKE.x + 40, y: LAKE.y - 70 };
-const HERO = mkCz(777, { skin: 2, hair: '#120a06', style: 3, shirt: '#2a7fff', shirt2: '#1d5ed0', pants: '#1d2a6e', dress: false });
+export const CASINO = { x: LAKE.x + 40, y: LAKE.y - 70 };
+export const HERO = mkCz(777, { skin: 2, hair: '#120a06', style: 3, shirt: '#2a7fff', shirt2: '#1d5ed0', pants: '#1d2a6e', dress: false });
 
 /* the army squad marching into the house (p: 0 outside -> 1 inside) */
 const ArmyIn: React.FC<{ f: number; p: number }> = ({ f, p }) => (
@@ -25,7 +25,7 @@ const ArmyIn: React.FC<{ f: number; p: number }> = ({ f, p }) => (
 );
 
 /* a clay-ish tank parked by the house */
-const Tank: React.FC<{ f: number; x: number; y: number; s?: number; at: number }> = ({ f, x, y, s = 1, at }) => {
+export const Tank: React.FC<{ f: number; x: number; y: number; s?: number; at: number }> = ({ f, x, y, s = 1, at }) => {
   if (f < at) return null;
   const p = Math.min(pop(f, at), 1.08), rx = lerp(-300, 0, ease(clamp((f - at) / 20)));
   return (
@@ -42,7 +42,7 @@ const Tank: React.FC<{ f: number; x: number; y: number; s?: number; at: number }
 };
 
 /* the hero: a citizen with a cape */
-const Hero: React.FC<{ f: number; x: number; y: number; at: number; s?: number; fly?: number }> = ({ f, x, y, at, s = 1.15, fly = 0 }) => {
+export const Hero: React.FC<{ f: number; x: number; y: number; at: number; s?: number; fly?: number }> = ({ f, x, y, at, s = 1.15, fly = 0 }) => {
   if (f < at) return null;
   const flap = Math.sin(f * 0.4) * 10;
   return (
@@ -55,7 +55,7 @@ const Hero: React.FC<{ f: number; x: number; y: number; at: number; s?: number; 
 };
 
 /* casino across the lake */
-const Casino: React.FC<{ f: number; b: number }> = ({ f, b }) => {
+export const Casino: React.FC<{ f: number; b: number }> = ({ f, b }) => {
   if (b <= 0) return null;
   const p = ease(clamp(b)), blink = (i: number) => (Math.floor(f / 4 + i) % 3 === 0 ? '#fff6a8' : '#ffb800');
   return (
@@ -71,7 +71,7 @@ const Casino: React.FC<{ f: number; b: number }> = ({ f, b }) => {
     </g>
   );
 };
-const MobAtCasino: React.FC<{ f: number; p: number }> = ({ f, p }) => (
+export const MobAtCasino: React.FC<{ f: number; p: number }> = ({ f, p }) => (
   <g>{SQ_R.slice(0, 4).map(([ox, oy], i) => {
     const t = clamp(p * 1.4 - i * 0.1);
     const x = lerp(CASINO.x + 260 + ox, CASINO.x - 60 + i * 44, ease(t)), y = CASINO.y + 30 + (i % 2) * 14;
