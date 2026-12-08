@@ -17,11 +17,11 @@ const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const n1 = (t: number, s = 0) => Math.sin(t * 1.7 + s) * 0.6 + Math.sin(t * 3.1 + s * 2) * 0.3 + Math.sin(t * 7.3 + s) * 0.1;
 
 /* ---------- toon material + outline ---------- */
-const grad = (() => {
+export const grad = (() => {
   const d = new Uint8Array([40, 110, 255]);
   const t = new THREE.DataTexture(d, 3, 1, THREE.RedFormat); t.minFilter = THREE.NearestFilter; t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t;
 })();
-const Toon: React.FC<{ pos: [number, number, number]; size: [number, number, number]; color: string; emissive?: string; ei?: number; rot?: [number, number, number]; outline?: number }> =
+export const Toon: React.FC<{ pos: [number, number, number]; size: [number, number, number]; color: string; emissive?: string; ei?: number; rot?: [number, number, number]; outline?: number }> =
   ({ pos, size, color, emissive, ei = 0, rot = [0, 0, 0], outline = 0.035 }) => (
   <group position={pos} rotation={rot}>
     <mesh><boxGeometry args={size} /><meshToonMaterial color={color} gradientMap={grad} emissive={emissive ?? '#000'} emissiveIntensity={ei} /></mesh>
@@ -38,7 +38,7 @@ const lightOn = (i: number, f: number) => {
 };
 
 /* ---------- the figure ---------- */
-const Figure: React.FC<{ z: number; x?: number; vis: number; f: number }> = ({ z, x = 0.15, vis, f }) => {
+export const Figure: React.FC<{ z: number; x?: number; vis: number; f: number }> = ({ z, x = 0.15, vis, f }) => {
   if (vis <= 0) return null;
   const C = '#050507', sway = Math.sin(f * 0.07) * 0.03;
   const twitch = (Math.sin(f * 12.9898) * 43758.5453) % 1 > 0.82 ? 0.35 : 0;   // sudden head snaps

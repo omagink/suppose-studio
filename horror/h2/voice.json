@@ -1,0 +1,9 @@
+{
+ "ra": "{speed=1.08} You ran. Forty steps... and the exit is chained.",
+ "rb": "{speed=0.95 vol=0.85} You hid. It walked right past you... then stopped.",
+ "b1": "{speed=1.05} Then your phone buzzes again.",
+ "b2": "{speed=0.92 vol=0.9} Rule three. It follows the light.",
+ "b3": "{speed=1.0} Your screen is the only light in the building.",
+ "b4": "{speed=0.92 vol=0.85} And somewhere in the dark... it turns toward you.",
+ "b5": "{speed=1.05} One, throw the phone. Two, turn it off. Comment one or two."
+}
