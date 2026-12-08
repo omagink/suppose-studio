@@ -177,3 +177,17 @@ Retention checklist (first 3 seconds decide everything):
   share 5). Post only at >= 92 with hook >= 27/30. Write the score and the frame-by-frame notes into the
   episode/test notes.md.
 - Rewatch test: describe in one sentence why someone would watch to the end. If you can't, rewrite.
+
+## QUALITY UPGRADE (owner, 2026-12-08): the animation is not up to par - raise it for free
+The code-drawn SVG clay engine and toon Remotion scenes have hit their ceiling (horror openers lose ~50% in 3 s).
+Free path to a premium look (no paid tools without asking):
+- Real 3D assets instead of code-drawn shapes: CC0 packs only (Quaternius rigged + animated characters,
+  Kenney and Poly Pizza CC0 environments/props). Log every asset's source URL + licence in assets/LICENSES.md.
+- Render in Blender Cycles (bpy is installed; assets/blender/): soft area lights + rim light, real materials,
+  depth of field, smooth camera moves, denoiser on. ~8 s/frame at 540x960 on 2 CPUs: render overnight,
+  keep premium pieces 15-25 s, or render key shots in Cycles and composite them in Remotion with captions/UI.
+- Simpler formats that look clean with what we have (text-message stories, quiz/"myth or true", motion
+  graphics) are fine for daily tests; avoid busy cheap-looking clay/3D scenes.
+- Judge the premium look against the old one at 24 h (views + 3-second skip rate). If it wins, move the
+  winning series to the new pipeline.
+- Higgsfield (AI video) would be a bigger jump but costs money: only if the owner approves a plan.
