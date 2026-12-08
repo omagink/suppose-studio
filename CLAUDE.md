@@ -135,7 +135,10 @@ Remotion/three.js, Blender, fonts, packages). Never spend money or sign up for p
 - YouTube: Windsor allows 1 upload/day. Priority for that slot: the best performer of the last 48 h, else
   Greg. Every other YouTube-worthy video: log media_id "owner-manual-needed" and list it in the report
   with its file link + title so the owner can upload it from his phone.
-- TikTok: once connected (tiktok_organic_v2, action create_video_post), post EVERY video there too.
+- TikTok: connected (tiktok_organic, account _000ibFOLksYp1GSTrlhl9I-N7fTDniS4o5O) but AUTO-POSTING DOES NOT WORK:
+  TikTok only pulls videos from domains verified for Windsor's app and refused raw.githubusercontent.com
+  (tested 2026-12-07). Do not retry. List every new video in the report under "Post these to TikTok yourself"
+  (file link + ready-to-paste caption). TikTok stats/comments can still be read via tiktok_organic.
 
 ## Content direction (from the 2026-12-06 audit)
 - Greg's Country (viewer-vote nation builder) gets the most comments: it is the anchor series
