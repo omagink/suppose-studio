@@ -27,6 +27,7 @@ import * as greg6 from './greg6';
 import * as greg7 from './greg7';
 import * as rmtypes from './rmtypes';
 import * as sittypes from './sittypes';
+import * as myth from './myth';
 
 const missing: React.FC<ShotProps> = () => null;
 
@@ -64,5 +65,6 @@ export const shots: Record<string, React.FC<ShotProps>> = {
   rtOpen: rmtypes.RtOpen, rtDev: rmtypes.RtDev, rtMason: rmtypes.RtMason, rtKayla: rmtypes.RtKayla, rtTori: rmtypes.RtTori, rtCta: rmtypes.RtCta,
   tyOpen: sittypes.TyOpen, ty1: sittypes.Ty1, ty2: sittypes.Ty2, ty3: sittypes.Ty3, ty4: sittypes.Ty4, tyCta: sittypes.TyCta,
   gtaEconomy: gta.GtaEconomy, gtaLobby: gta.GtaLobby, gtaMaint: gta.GtaMaint, gtaOutside: gta.GtaOutside,
+  mtQ: myth.MtQ, mtT: myth.MtT, mtA: myth.MtA, mtN: myth.MtN,
   lieAnnoying: lies.LieAnnoying, lieLeft: lies.LieLeft, lieCta: lies.LieCta,
 };

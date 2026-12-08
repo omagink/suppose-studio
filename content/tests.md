@@ -8,9 +8,12 @@
 
 Overnight reads 2026-12-08 00:48 ET are in analytics/overnight/2026-12-08.md. The day runs fill in the final 24 h numbers.
 
+## 12-08 11:00 test-slot decision
+Pick a Door #1 was already built in ready/tests/ and meets the bar (92, hook 27/30; re-checked a 20-frame contact sheet this run: frame 1 mid-action, captions in the safe area, door-2 payoff lands; small blemish: the swinging bulb crosses the top header for ~0.5 s at 2 s). Rule: a built test that meets the bar gets posted, so it takes this slot. No format is in SCALE (best is ~1.5k). Next test built in this run: MYTH OR TRUE #1. Why: the explainers had our lowest skip rates, a quiz under 20 s should retain, and a MYTH/TRUE comment is a 1-or-2 choice that is cheap to repeat daily.
+
 ## Test queue (from content/research/2026-12-08.md)
 | Added | Format | Hook | Status |
 |---|---|---|---|
 | 12-08 | PICK A DOOR (POV choice horror, 18.7 s, horror/ `Doors`) | Door 3 bangs in frame 1: "Three doors. Only one gets you out." | BUILT: ready/tests/2026-12-08-pick-a-door (QA pass, self-score 92, not posted) |
-| 12-08 | MYTH OR TRUE? 3 SECONDS (clay quick quiz, 12-15 s) | "Cracking your knuckles gives you arthritis?" + 3 s countdown | idea; verify every fact against a source first |
+| 12-08 | MYTH OR TRUE? 3 SECONDS (clay quick quiz, 12-15 s) | #1: "Lightning never strikes the same place twice?" (bolt hits in frame 1) + 3 s countdown -> MYTH, skyscraper hit-counter payoff; ends on next question (goldfish 3-second memory) so viewers comment MYTH/TRUE | BUILDING 12-08 11:00 run -> ready/tests/2026-12-08-myth-or-true-1 (facts: NWS lightning-myths page says the Empire State Building is hit ~23x/yr, NOAA says ~25x/yr, so the video says "over twenty"; goldfish: Live Science quoting Culum Brown, memories last weeks to months) |
 | 12-08 | ONE OF THEM IS LYING (clay whodunit, 20-25 s) | "Someone broke it. One of them is lying." | idea |
