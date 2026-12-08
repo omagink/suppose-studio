@@ -15,6 +15,10 @@ Splice: `python pipeline/splice.py out.mp4 engine/output/final/<reveal>.mp4 engi
 If a ready/ mp4 is missing (session ended before render), re-render: `cd engine && npm install && npx tsx tools/render.ts <topic> --out output/final/<topic>.mp4`
 (narration wavs and timelines are rebuilt by `REFINE=1 npx tsx tools/narrate.ts <topic> --keep`, synth_audio, music, mix as in engine/README.md).
 
+## Proposed slots for 2026-12-08 (morning report 07:14 ET)
+12:30 Pick a Door #1 | 18:30 Greg Day 5 (2-tax-won after recount; uses the auto YouTube upload) | 21:30 Situationship Day 2 (B).
+Unknown Number Part 2 -> 12-09 21:30 after the body fix (scored 89). Roommates Day 2 -> 12-09.
+
 ## UNKNOWN NUMBER (horror, first person) - project in horror/
 - Part 1 posted IG 2026-12-07 21:30 ET (18056200643811257); YouTube pending. Vote 1 RUN / 2 HIDE.
 - Cadence: every other night at 21:30 ET (Part 2 on 12-09). ~1 h render per part.
