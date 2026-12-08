@@ -18,6 +18,13 @@ If a ready/ mp4 is missing (session ended before render), re-render: `cd engine 
 ## UNKNOWN NUMBER (horror, first person) - project in horror/
 - Part 1 posted IG 2026-12-07 21:30 ET (18056200643811257); YouTube pending. Vote 1 RUN / 2 HIDE.
 - Cadence: every other night at 21:30 ET (Part 2 on 12-09). ~1 h render per part.
+- Part 2 BUILT overnight 12-08: ready/unknown-number-part2/1-run-won.mp4 or 2-hide-won.mp4 (RUN led 3-1 at 00:48 ET; recount first). New vote 1 THROW THE PHONE / 2 TURN IT OFF.
+- YouTube Part 1 = 4Ksqg2qck2I (owner upload).
+
+## TEST BUILT (overnight 12-08)
+- PICK A DOOR #1: ready/tests/2026-12-08-pick-a-door/pick-a-door.mp4 (18.7 s POV choice horror, vote 1/2/3). Post in a test slot. See content/research/2026-12-08.md.
+
+## Greg Day 4 vote at 00:48 ET 12-08: tied 3-3 (1 HERO: YT Colorpinkhearts, xiaoyu4183, IMNEWGUY-V; 2 TAX: IG aspikodude25913, forever_jaden23, YT MaddoxStoll-w2q). Tie -> 2 (funnier) unless the recount changes it.
 
 ## Votes counted 2026-12-07 16:45 ET (IG + YouTube, one per username)
 - Situationship Day 1: B "Who's this?" 6 (YT mysticmakesthings, AnnieSoraya, HoneyIsabel, IMNEWGUY-V, raniaalshammari2621; IG cryinginfunds) vs A 1 (IG ebr52306). -> B-whos-this.mp4

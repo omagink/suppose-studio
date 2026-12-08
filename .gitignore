@@ -4,3 +4,5 @@ __pycache__/
 engine/node_modules/
 engine/build/
 engine/output/
+horror/node_modules/
+horror/out/
