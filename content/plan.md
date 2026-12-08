@@ -26,7 +26,8 @@ Unknown Number Part 2 -> 12-09 21:30 after the body fix (scored 89). Roommates D
 - YouTube Part 1 = 4Ksqg2qck2I (owner upload).
 
 ## TEST BUILT (overnight 12-08)
-- PICK A DOOR #1: ready/tests/2026-12-08-pick-a-door/pick-a-door.mp4 (18.7 s POV choice horror, vote 1/2/3). Post in a test slot. See content/research/2026-12-08.md.
+- PICK A DOOR #1: POSTED IG 2026-12-08 ~11:00 ET (18131869024856905), published/2026-12-08-pick-a-door.mp4; YouTube owner-manual-needed. Vote 1/2/3 closes ~12-09 11:00 ET; Day 2 = winning door reveal + new room (two-layer build).
+- MYTH OR TRUE #1 (lightning, score 93): ready/tests/2026-12-08-myth-or-true-1. Post in the 12-09 11:00 test slot; it promises "answer tomorrow" so #2 (goldfish = MYTH, sources in its notes.md) must post 12-10.
 
 ## Greg Day 4 vote at 00:48 ET 12-08: tied 3-3 (1 HERO: YT Colorpinkhearts, xiaoyu4183, IMNEWGUY-V; 2 TAX: IG aspikodude25913, forever_jaden23, YT MaddoxStoll-w2q). Tie -> 2 (funnier) unless the recount changes it.
 
