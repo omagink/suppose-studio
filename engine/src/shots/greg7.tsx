@@ -275,7 +275,7 @@ const Tent: React.FC<{ f: number; x: number; y: number; s?: number; col: string;
     </g>
   );
 };
-const TENTS: [number, number, string][] = [[430, 975, '#e8734a'], [560, 945, '#4aa3e8'], [655, 1005, '#e8c84a'], [960, 990, '#7bd389'], [505, 1040, '#c77be8'], [1000, 930, '#e84a6f'], [380, 930, '#4ae8c8'], [870, 1040, '#e8a54a']];
+const TENTS: [number, number, string][] = [[560, 945, '#4aa3e8'], [655, 1005, '#e8c84a'], [960, 990, '#7bd389'], [1000, 930, '#e84a6f'], [870, 1040, '#e8a54a'], [720, 940, '#c77be8'], [600, 1030, '#e8734a'], [1045, 1045, '#4ae8c8']];
 const Tents: React.FC<{ f: number; at: number }> = ({ f, at }) => <g>{TENTS.map(([x, y, c], k) => <Tent key={k} f={f} x={x} y={y} s={0.62} col={c} at={at + k * 3} k={k} />)}</g>;
 
 /* beat: the housing crisis (replaces the villain beat) */
@@ -329,8 +329,9 @@ export const Gr5CtaBuild: React.FC<ShotProps> = ({ d, cfg }) => {
     <>
       <Stage f={f} keys={keys} mood={mood} hl={hl} hr={hr}
         before={<Base f={f}><Tents f={f} at={-99} />
-          <g opacity={ghost(wOne, wTwo)}><Tower x={930} y={1010} s={0.9} /></g>
-          <g opacity={ghost(wTwo, wCom)}><MiniHouses x={880} y={930} /></g>
+          <g opacity={ghost(wOne, wTwo)}><Tower x={660} y={1020} s={1.35} /></g>
+          <g opacity={ghost(wOne, wTwo)}><Tower x={660} y={1020} s={1.35} /><rect x={570} y={600} width={180} height={430} fill="#5fb8ff" opacity={0.25} /></g>
+          <g opacity={ghost(wTwo, wCom)}><g transform="translate(640 960) scale(1.5)"><MiniHouses x={0} y={0} /></g></g>
         </Base>} after={<Hero f={f} x={470} y={1250} at={-99} />} />
       <Vig a={0.4} />
       <Hud f={f} tiles={hudT(CIT, TRE)} hot={{ cit: wFol }} plus={[{ k: 'cit', at: wFol + 2, text: '+1' }]} />
