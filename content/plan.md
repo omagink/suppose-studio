@@ -26,6 +26,12 @@ If a ready/ mp4 is missing (session ended before render), re-render: `cd engine 
 
 ## Greg Day 4 vote at 00:48 ET 12-08: tied 3-3 (1 HERO: YT Colorpinkhearts, xiaoyu4183, IMNEWGUY-V; 2 TAX: IG aspikodude25913, forever_jaden23, YT MaddoxStoll-w2q). Tie -> 2 (funnier) unless the recount changes it.
 
+## Votes counted 2026-12-08 03:30 ET (YouTube only, last 3 days, one per username; Windsor cached data, no video id in the comments table so episode is inferred from the comment text/date)
+- Greg Day 4 (1 HERO / 2 TAX), YouTube: 1 HERO 3 (Colorpinkhearts "1. Also day 3 of asking to be the lead hunter", xiaoyu4183 "1pls", IMNEWGUY-V "1 btw can i swim in the lake") vs 2 TAX 1 (MaddoxStoll-w2q). Add IG from the 00:48 tally (2 TAX: aspikodude25913, forever_jaden23) -> 3-3 tie overall; tie rule -> 2 TAX unless the IG recount changes it.
+- Unknown Number Part 1 (1 RUN / 2 HIDE), YouTube: 2 HIDE 1 (gboiyang4985 "Hide because you can run after") vs 1 RUN 0. Recount IG before posting Part 2 (RUN led 3-1 combined at 00:48 ET).
+- Situationship Day 1 and Roommates Day 1: no new YouTube votes since the 12-07 16:45 count (B and KAYLA stand).
+- New YouTube asks: restaurant for Council_ninja, lead hunter (Colorpinkhearts, day 3 of asking), swim in the lake (IMNEWGUY-V), mafia leader (MaddoxStoll-w2q, day 2 of asking), building designer (MimsiRein), builder (foxy1playsgames). gabrielarodriguez1166 noticed "Tori missing" (Roommates).
+
 ## Votes counted 2026-12-07 16:45 ET (IG + YouTube, one per username)
 - Situationship Day 1: B "Who's this?" 6 (YT mysticmakesthings, AnnieSoraya, HoneyIsabel, IMNEWGUY-V, raniaalshammari2621; IG cryinginfunds) vs A 1 (IG ebr52306). -> B-whos-this.mp4
 - Roommates Day 1: KAYLA 6 (IG cuti3_sky, leela_drawingandsinging; YT xiaoyu4183, alexandracoindet3490, CrimsonKlepto, Colorpinkhearts) vs MASON 1 (YT gabrielarodriguez1166). -> K-kayla-does-dishes.mp4
