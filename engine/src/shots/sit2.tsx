@@ -19,6 +19,8 @@ const thread = (opt: string, read: boolean): Msg[] => [...T2, { me: true, t: SEN
 const BODY: Msg[] = [{ stamp: 'Today 4:52 AM' }, { t: 'ok that made me laugh' }, { t: 'want to get coffee tomorrow?' }];
 const BODY_ME: Msg[] = [...BODY, { me: true, t: 'yes' }, { receipt: 'Delivered' }];
 
+const topFade = () => (<g><defs><linearGradient id="s2topfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity={1} /><stop offset="0.78" stopColor="#000" stopOpacity={0.96} /><stop offset="1" stopColor="#000" stopOpacity={0} /></linearGradient></defs>
+  <rect x={0} y={0} width={1080} height={700} fill="url(#s2topfade)" /></g>);
 /* ================================================================== REVEAL (A or B) */
 export const S2Reveal: React.FC<ShotProps> = ({ d, cfg }) => {
   const f = useCurrentFrame();
@@ -40,11 +42,13 @@ export const S2Reveal: React.FC<ShotProps> = ({ d, cfg }) => {
         </g>
       ) },
     { at: even(wSo), cam: [[0, ip[0] - 90, ip[1] - 20, 1.7], [wSent - wSo, ip[0] - 80, ip[1] - 20, 1.85]],
-      draw: (lf) => { const s = typed(SENT[opt], lf, 2, wSent - wSo - 4); return <Phone f={f} msgs={T2} kb input={s} send={lf > wSent - wSo - 6 ? 1 : 0} />; } },
-    { at: even(wSent), cam: [[0, lb[0] - 40, lb[1] + 20, 2.0], [wRead - wSent, lb[0] - 40, lb[1] + 30, 2.2]],
-      draw: (lf) => <Phone f={f} msgs={lf >= wRead - wSent ? post : pre} popLast={2} /> },
-    { at: even(wRead), cam: [[0, rc[0] - 120, rc[1] - 20, 2.6], [wThen - wRead, rc[0] - 120, rc[1] - 20, 2.9]], roll: -2,
-      draw: () => <Phone f={f} msgs={post} /> },
+      draw: (lf) => { const s = typed(SENT[opt], lf, 2, wSent - wSo - 4); return <Phone f={f} msgs={T2} kb input={s} send={lf > wSent - wSo - 6 ? 1 : 0} />; },
+      // 12-08 fix: the zoomed thread used to peek out under the HUD; fade the top of the frame to black
+      ui: topFade },
+    { at: even(wSent), cam: [[0, lb[0] + 30, lb[1] + 20, 2.0], [wRead - wSent, lb[0] + 30, lb[1] + 30, 2.2]],
+      draw: (lf) => <Phone f={f} msgs={lf >= wRead - wSent ? post : pre} popLast={2} />, ui: topFade },
+    { at: even(wRead), cam: [[0, lb[0] + 30, lb[1] + 40, 2.3], [wThen - wRead, lb[0] + 30, lb[1] + 45, 2.55]], roll: -2,
+      draw: () => <Phone f={f} msgs={post} />, ui: topFade },
     { at: even(wThen), cam: [[0, 600, 1130, 1.8], [d - wThen, 600, 1120, 2.3]],
       draw: (lf) => <Bedroom f={f} j={{ face: { eyes: lf > wNothing - wThen ? 'wide' : 'open', mouth: lf > wNothing - wThen ? 'wobble' : 'flat', brow: 0.9, sweat: sm(lf, 6, 30), look: [0, 8] } }} /> },
   ];
@@ -54,7 +58,7 @@ export const S2Reveal: React.FC<ShotProps> = ({ d, cfg }) => {
       <Chip f={f} at={wSo} until={wSent} text="SENDING..." y={470} col={opt === 'A' ? '#0a84ff' : '#ff4d6d'} />
       <Chip f={f} at={wDel} until={wRead} text="DELIVERED" y={470} />
       <Chip f={f} at={wRead} until={wThen} text="READ 2:31 AM" y={470} col="#ff4d6d" />
-      <Stamp f={f} at={wNothing} text="NOTHING." col="#e0306a" y={860} size={110} />
+      <Stamp f={f} at={wNothing} text="NOTHING." col="#e0306a" y={640} size={110} />
     </>} />;
 };
 
@@ -148,7 +152,7 @@ export const S2Stakes: React.FC<ShotProps> = ({ d, cfg }) => {
 /* ================================================================== 5. CTA */
 export const S2Cta: React.FC<ShotProps> = ({ d, cfg }) => {
   const f = useCurrentFrame();
-  const wWhat = wf(cfg, 'what'), wA = wf(cfg, 'A,'), wB = wf(cfg, 'B,'), wCom = wf(cfg, 'Comment'), wFol = wf(cfg, 'Follow'), wLike = wf(cfg, 'Like'), wDay = wf(cfg, 'Day'), wDate = wf(cfg, 'date.');
+  const wWhat = wf(cfg, 'what'), wA = wf(cfg, 'A,'), wB = wf(cfg, 'B,'), wCom = wf(cfg, 'Comment'), wFol = wf(cfg, 'Follow'), wLike = cfg.words.some((x) => /^like$/i.test(x.w.replace(/[^a-z]/gi, ''))) ? wf(cfg, 'Like') : 99999, wDay = wf(cfg, 'Day'), wDate = wf(cfg, 'date.');
   const segs: Seg[] = [
     { at: 0, cam: [[0, 600, 1130, 1.6], [wA, 600, 1110, 2.0]], draw: () => <Bedroom f={f} j={{ face: { eyes: 'open', mouth: 'wobble', brow: 0.8, look: [6, -6], sweat: 0.6 } }} /> },
     { at: even(wA), cam: [[0, 540, 1100, 1.05], [wB - wA, 540, 1100, 1.1]],
@@ -165,10 +169,33 @@ export const S2Cta: React.FC<ShotProps> = ({ d, cfg }) => {
     ui={<>
       <Chip f={f} at={0} text="COMMENT: A or B" y={470} col="#141420" size={54} />
       {showOpts && <><OptBar f={f} at={wA} y={600} n="A" label="Bring her flowers" col="#ffd1e0" /><OptBar f={f} at={wB} y={720} n="B" label="Show up late, act chill" col="#c8f5de" /></>}
-      <CBtn f={f} at={wFol} label="FOLLOW" sub="= 1 FRIEND" x={290} col="#2fa874" hot={wFol} />
+      <CBtn f={f} at={wFol} label="FOLLOW" sub="= 1 FRIEND" x={wLike > 9999 ? 540 : 290} col="#2fa874" hot={wFol} />
       <CBtn f={f} at={wLike} label="LIKE" sub="= CONFIDENCE" x={790} col="#ff6f95" heart hot={wLike} />
       <Stamp f={f} at={wDate} text="DAY 3: THE DATE" col="#e0306a" y={860} size={96} />
+      {cfg.props?.send && <Chip f={f} at={wDate + 12} text="TAG A FRIEND WHO'S ALWAYS LATE" y={1290} col="#ffd23f" tc="#2c1838" size={46} />}
     </>} />;
 };
 
 export { Comment };
+
+/* ================================================================== COLD OPEN (stakes-first re-cut, topic sit2x, 2026-12-08)
+   Frame 1: the lock screen is already flying at camera and buzzing, Maya's invite drops in.
+   "Two hours on read. Then she asked him out." -> Jordan jolts awake, stamp. */
+export const S2Cold: React.FC<ShotProps> = ({ d, cfg }) => {
+  const f = useCurrentFrame();
+  const wRead = wf(cfg, 'read.'), wThen = wf(cfg, 'Then'), wAsked = wf(cfg, 'asked'), wOut = wf(cfg, 'out.');
+  const segs: Seg[] = [
+    { at: 0, cam: [[0, 540, 800, 1.18], [10, 540, 775, 1.36], [wThen, 540, 765, 1.44], [wAsked - 2, 540, 740, 1.62]], roll: 2,
+      draw: (lf) => <Phone f={f} mode="lock" time="4:52" shake={lf < 22 || (lf > wThen - 4 && lf < wThen + 8) ? 6 : 1.5}
+        notif={{ name: 'Maya', body: 'want to get coffee tomorrow?', p: lf < 1 ? 0.85 : sm(lf, -6, 4) }} /> },
+    { at: even(wAsked), cam: [[0, 600, 1110, 1.6], [6, 600, 1110, 2.0], [d - wAsked, 600, 1100, 2.15]],
+      draw: (lf) => <Bedroom f={f} buzz={1} flash={Math.exp(-lf / 7) * 0.8}
+        j={{ face: { eyes: 'wide', mouth: 'gasp', brow: 1, sweat: 1 }, dy: -14 }} /> },
+  ];
+  return <Shot f={f} segs={segs} punches={[0, wRead, wAsked]} conf={CONF} friends={FR}
+    ui={<>
+      <Chip f={f} at={0} until={wThen} text="ON READ: 2 HOURS" y={470} col="#ff4d6d" />
+      <Chip f={f} at={wThen} until={wAsked} text="NEW MESSAGE" y={470} col="#0a84ff" />
+      <Stamp f={f} at={wOut} text="SHE ASKED HIM OUT?!" col="#e0306a" y={1230} size={92} />
+    </>} />;
+};
