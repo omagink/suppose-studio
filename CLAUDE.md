@@ -37,7 +37,7 @@ isn't a normal post.
   error: keep the file, log it as pending, retry next run. Never upload the same file twice:
   check analytics/posts.csv first.
 
-## Daily run (one run = one finished video posted to both platforms)
+## Daily run (each scheduled run owns one slot from analytics/settings.md and posts ONE video in it)
 0. `bash setup.sh && source ~/.suppose/venv/bin/activate` (5-10 min on a fresh machine).
    `git pull`. Read `analytics/settings.md`, the last 3 reports in `analytics/reports/`, and
    `content/plan.md`.
@@ -116,6 +116,26 @@ Season roadmap (adapt to votes, keep the order roughly):
 10. Weather disaster (storm/flood) tests what was built; elections; a national holiday; landmarks.
 Keep: citizens = real followers (IG + YT), treasury grows with likes, viewers' job requests become
 characters, end on a 1-or-2 vote + one cheap comment ask (flag colours, name the street, etc.).
+
+## TEST-AND-SCALE MODE (owner, 2026-12-07): find what blows up, then lock in
+The owner wants 3 posts/day and constant testing of new niches, styles and formats until something takes off.
+You are authorised to invent ideas yourself and to install any free tool the idea needs (3D renderers,
+Remotion/three.js, Blender, fonts, packages). Never spend money or sign up for paid services without asking.
+- Portfolio (keep 4-6 formats live): Greg's Country (proven) | Unknown Number horror POV (horror/) |
+  "In this town / in this country, ___" rule stories | Roommates / Situationship clay | share-bait one-shots |
+  fresh experiments (new niches, new visual styles, POV, satisfying, mystery, "what would you do").
+- Every format gets 2-3 shots before judging. Judge at 24 h on Instagram views (and YouTube when uploaded):
+  KILL: two posts under ~1,000 views in 24 h.  WATCH: 1k-10k.  SCALE: any post over ~10k views ->
+  make 2-3 follow-ups in that exact format immediately and give it a daily slot.
+- Log every test in content/tests.md: date, format, hook, 24 h views, likes, comments, shares, saves,
+  follows if known, verdict. Read it before choosing what to make.
+- Ideas you invent must still follow the honesty rules: original, no copyrighted characters, no fake facts.
+- Hook rule for every video: something moving + the stakes in the first 2 seconds; first-person "you" or a
+  strange rule tends to win; end on a 1-or-2 choice or a "send this to..." ask.
+- YouTube: Windsor allows 1 upload/day. Priority for that slot: the best performer of the last 48 h, else
+  Greg. Every other YouTube-worthy video: log media_id "owner-manual-needed" and list it in the report
+  with its file link + title so the owner can upload it from his phone.
+- TikTok: once connected (tiktok_organic_v2, action create_video_post), post EVERY video there too.
 
 ## Content direction (from the 2026-12-06 audit)
 - Greg's Country (viewer-vote nation builder) gets the most comments: it is the anchor series

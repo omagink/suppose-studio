@@ -1,5 +1,9 @@
 # Run settings (the owner can edit these)
-videos_per_day: 1
-posting_slots_et: 18:30, 12:30, 08:30   # used in this order as volume grows; tune from data
+videos_per_day: 3
+# Each scheduled run owns ONE slot and posts ONE video in it:
+#   12:30 ET  "test" slot   - new formats / niches / styles (the experiment lab)
+#   18:30 ET  "series" slot - Greg's Country first, then Roommates / Situationship in order
+#   21:30 ET  "night" slot  - Unknown Number (horror) every other night; other nights a night-friendly test
 comment_replies: off
-deadline: 2026-12-27   # owner said "2-3 weeks" on 2026-12-06; update when known
+deadline: 2026-12-27   # owner said "2-3 weeks" on 2026-12-06
+platforms: instagram, youtube, tiktok (tiktok once connected via tiktok_organic_v2)
