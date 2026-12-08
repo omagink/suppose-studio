@@ -15,6 +15,10 @@ Splice: `python pipeline/splice.py out.mp4 engine/output/final/<reveal>.mp4 engi
 If a ready/ mp4 is missing (session ended before render), re-render: `cd engine && npm install && npx tsx tools/render.ts <topic> --out output/final/<topic>.mp4`
 (narration wavs and timelines are rebuilt by `REFINE=1 npx tsx tools/narrate.ts <topic> --keep`, synth_audio, music, mix as in engine/README.md).
 
+## UNKNOWN NUMBER (horror, first person) - project in horror/
+- Part 1 posted IG 2026-12-07 21:30 ET (18056200643811257); YouTube pending. Vote 1 RUN / 2 HIDE.
+- Cadence: every other night at 21:30 ET (Part 2 on 12-09). ~1 h render per part.
+
 ## Votes counted 2026-12-07 16:45 ET (IG + YouTube, one per username)
 - Situationship Day 1: B "Who's this?" 6 (YT mysticmakesthings, AnnieSoraya, HoneyIsabel, IMNEWGUY-V, raniaalshammari2621; IG cryinginfunds) vs A 1 (IG ebr52306). -> B-whos-this.mp4
 - Roommates Day 1: KAYLA 6 (IG cuti3_sky, leela_drawingandsinging; YT xiaoyu4183, alexandracoindet3490, CrimsonKlepto, Colorpinkhearts) vs MASON 1 (YT gabrielarodriguez1166). -> K-kayla-does-dishes.mp4

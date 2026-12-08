@@ -30,6 +30,9 @@ isn't a normal post.
   `channel_title` and confirm it is the Suppose channel; if not, stop and tell the owner.
   Post with `upload_video` {video_url, title (<=100 chars, include #shorts), description, tags,
   made_for_kids: false, privacy_status: "public"} (or "private" + publish_at to schedule).
+  HARD LIMIT (Windsor trial plan): 1 YouTube upload per day, resets midnight Pacific (03:00 ET).
+  The 03:23 ET catch-up task uses it on the oldest pending upload; the daily run's YouTube upload will
+  usually be logged pending. Upgrading Windsor costs money: ask the owner first.
   Windsor's YouTube API quota is shared and can run out (resets midnight Pacific). On a quota
   error: keep the file, log it as pending, retry next run. Never upload the same file twice:
   check analytics/posts.csv first.
