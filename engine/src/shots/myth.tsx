@@ -79,6 +79,24 @@ const City: React.FC = () => (
   </g>
 );
 const TIERS: [number, number, number][] = [[380, 1160, GROUND], [290, 930, 1160], [200, 790, 930], [124, 710, 790]];
+/** the tower's clay face: looks up at the clouds, squeezes shut on a strike, then stares wide-eyed */
+const Face: React.FC<{ f: number; hit: number }> = ({ f, hit }) => {
+  const shut = hit > 0.25, blink = f % 75 < 3, wide = hit > 0 && !shut;
+  const look = Math.sin(f * 0.05) * 5;
+  return (
+    <g>
+      {[-46, 46].map((dx) => (
+        <g key={dx} transform={`translate(${540 + dx} 846)`}>
+          {shut || blink
+            ? <path d={dx < 0 ? 'M -24 -10 L 10 0 L -24 10' : 'M 24 -10 L -10 0 L 24 10'} stroke={INKD} strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" transform={blink && !shut ? 'scale(1 0.2)' : undefined} />
+            : <><ellipse rx={wide ? 30 : 26} ry={wide ? 34 : 29} fill="#fff" /><circle cx={look} cy={-10} r={wide ? 11 : 13} fill={INKD} /><circle cx={look + 4} cy={-15} r={4} fill="#fff" /></>}
+          <path d={`M -26 ${-44 - (shut ? 0 : 6)} q 26 ${shut ? 10 : -10} 52 0`} stroke={INKD} strokeWidth={8} fill="none" strokeLinecap="round" />
+        </g>
+      ))}
+      <ellipse cx={540} cy={900} rx={shut ? 26 : 16} ry={shut ? 8 : 14} fill={INKD} />
+    </g>
+  );
+};
 const Tower: React.FC<{ f: number; hit: number }> = ({ f, hit }) => (
   <g>
     <Shd x={540} y={GROUND + 6} w={300} />
@@ -87,7 +105,7 @@ const Tower: React.FC<{ f: number; hit: number }> = ({ f, hit }) => (
       return (
         <g key={i}>
           <RBox x={540 - w / 2} y={t} w={w} h={b - t + 4} r={12} c={i % 2 ? '#8089bd' : '#929bcc'} />
-          {Array.from({ length: rows }, (_, r) => Array.from({ length: cols }, (_, c) => {
+          {i === 2 ? <Face f={f} hit={hit} /> : Array.from({ length: rows }, (_, r) => Array.from({ length: cols }, (_, c) => {
             const on = rnd(i * 300 + r * 17 + c * 3) < 0.55;
             return <rect key={`${r}-${c}`} x={540 - (cols * 38) / 2 + 10 + c * 38} y={t + 24 + r * 50} width={18} height={28} rx={4} fill={on ? '#ffe27a' : '#3a3f70'} opacity={on ? 0.92 : 1} />;
           }))}
@@ -103,6 +121,8 @@ const Ground: React.FC = () => (
   <g>
     <rect x={-1600} y={GROUND} width={4300} height={1400} fill="#1b1a3d" />
     <rect x={-1600} y={GROUND} width={4300} height={14} fill="#2e2c5c" />
+    <rect x={-1600} y={GROUND + 70} width={4300} height={120} fill="#242347" />
+    {Array.from({ length: 14 }, (_, i) => <rect key={i} x={-1600 + i * 320} y={GROUND + 126} width={120} height={8} rx={4} fill="#f4e9b1" opacity={0.35} />)}
   </g>
 );
 const Rain: React.FC<{ f: number; a?: number }> = ({ f, a = 1 }) => (
@@ -113,6 +133,18 @@ const Rain: React.FC<{ f: number; a?: number }> = ({ f, a = 1 }) => (
     })}
   </g>
 );
+const Cars: React.FC<{ f: number }> = ({ f }) => (
+  <g>
+    {[0, 1, 2, 3].map((i) => {
+      const dir = i % 2 ? -1 : 1, x = ((i * 520 + f * (9 + i * 2) * dir) % 2600 + 2600) % 2600 - 760, y = GROUND + (dir > 0 ? 150 : 104);
+      return <g key={i} transform={`translate(${x} ${y})`}>
+        <RBox x={-70} y={-34} w={140} h={44} r={16} c={['#ff6b6b', '#4dabf7', '#ffd43b', '#69db7c'][i]} spec={false} />
+        <ellipse cx={dir * 90} cy={-8} rx={70} ry={12} fill="#fff3c4" opacity={0.35} filter="url(#softBlur)" />
+        <circle cx={dir * 66} cy={-10} r={7} fill="#fff6d6" /><circle cx={-dir * 66} cy={-10} r={6} fill="#ff4d4d" />
+      </g>;
+    })}
+  </g>
+);
 const Storm: React.FC<{ f: number; flash: number; hit: number; glow?: number; children?: React.ReactNode }> = ({ f, flash, hit, glow = 0, children }) => (
   <g>
     <Sky flash={flash} />
@@ -120,6 +152,7 @@ const Storm: React.FC<{ f: number; flash: number; hit: number; glow?: number; ch
     {children /* bolts start at the cloud base, drawn in front so they read */}
     <City />
     <Ground />
+    <Cars f={f} />
     <Tower f={f} hit={hit} />
   </g>
 );
@@ -286,14 +319,16 @@ const Room: React.FC<{ f: number }> = ({ f }) => (
 export const MtN: React.FC<ShotProps> = ({ d, cfg }) => {
   const f = useCurrentFrame();
   const wGold = wf(cfg, 'Goldfish'), wSec = wf(cfg, 'seconds.'), wCom = wf(cfg, 'Comment'), wAns = wf(cfg, 'Answer');
+  const wEnd = Math.round(cfg.words[cfg.words.length - 1].t1 * 30) - cfg.startFrame + 4;
   const cam = [[0, 540, 960, 1.45], [12, 540, 1000, 1.12], [d, 540, 1000, 1.2]];
   const bounce = f >= wSec ? Math.exp(-(f - wSec) / 8) : 0;
   return <Frame f={f} lf={f} cam={cam} shake={bounce * 0.3} rain={0}
     world={<Room f={f} />}
     ui={<>
       <Chip f={f} at={0} until={wGold} text="NEXT ONE" y={450} col="#141420" size={62} />
-      <Chip f={f} at={wGold} text="3-SECOND MEMORY?" y={450} col="#141420" size={60} />
-      {f >= wCom && <Chip f={f} at={wAns} text="ANSWER TOMORROW" y={556} col={MYTH} size={46} />}
+      <Chip f={f} at={wGold} until={wEnd} text="3-SECOND MEMORY?" y={450} col="#141420" size={60} />
+      {f >= wCom && <Chip f={f} at={wAns} until={wEnd} text="ANSWER TOMORROW" y={556} col={MYTH} size={46} />}
+      <Stamp f={f} at={wEnd} text="SEND TO A BELIEVER" col="#e0306a" y={520} size={74} rot={-5} />
       <QBtn f={f} at={wCom} x={250} y={1330} label="MYTH" col={MYTH} pulse={1} />
       <QBtn f={f} at={wCom + 4} x={830} y={1330} label="TRUE" col={TRUE} pulse={1} />
     </>} />;
