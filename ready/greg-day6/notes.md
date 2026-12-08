@@ -24,7 +24,7 @@ python pipeline/qa.py out.mp4 --frames /tmp/qa
 
 ## Ready now (no flag; valid if no colours were requested)
 - 1-tower-won.mp4 = greg6a + greg6w1, 31.2 s, QA PASS (-14.3 LUFS)
-- 2-houses-won.mp4 = greg6b + greg6w2 (see below for status)
+- 2-houses-won.mp4 = greg6b + greg6w2, 31.5 s, QA PASS (-14.4 LUFS)
 
 ## HUD
 Citizens 202 = IG 40 + YT 162 (read 12-08 13:10 ET). Treasury starts at $248 (Day 5), tower costs $200 -> $48, ten houses $100 -> $148.
