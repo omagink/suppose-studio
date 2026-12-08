@@ -15,6 +15,13 @@ Splice: `python pipeline/splice.py out.mp4 engine/output/final/<reveal>.mp4 engi
 If a ready/ mp4 is missing (session ended before render), re-render: `cd engine && npm install && npx tsx tools/render.ts <topic> --out output/final/<topic>.mp4`
 (narration wavs and timelines are rebuilt by `REFINE=1 npx tsx tools/narrate.ts <topic> --keep`, synth_audio, music, mix as in engine/README.md).
 
+## 2026-12-08 15:30 series run (update)
+- POSTED Greg's Country Day 5 (stakes-first re-cut, topic greg5x): IG 18045356327641600, YouTube 6cfs457nWo0 (the day's auto upload). Day 4 vote final 3-3 -> 2 TAX.
+  New vote: 1 APARTMENT TOWER / 2 TEN SMALL HOUSES + flag colours. Closes ~12-09 15:30 ET.
+- BUILT Greg Day 6 (ready/greg-day6, both variants, QA pass): the build + flag (colours from comments, see notes) + WATER crisis (vote 1 WELL / 2 WATER TOWER + name the street). Post 12-09 15:30.
+- Situationship D2 and Roommates D2 FAIL the hook rule as built ("You voted..." opens): re-cut stakes-first before posting (see their notes.md).
+- Series queue: 12-09 Greg D6 (15:30). Situationship D2 / Roommates D2 after re-cuts (night or following series slots).
+
 ## Proposed slots for 2026-12-08 (morning report 07:14 ET)
 12:30 Pick a Door #1 | 18:30 Greg Day 5 (2-tax-won after recount; uses the auto YouTube upload) | 21:30 Situationship Day 2 (B).
 Unknown Number Part 2 -> 12-09 21:30 after the body fix (scored 89). Roommates Day 2 -> 12-09.

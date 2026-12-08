@@ -7,6 +7,7 @@
 | 12-07 | night | Unknown Number P1 (horror POV, 3D toon) | every light went out | 1,323 @3h (skip 49%, avg 9.1 s/27 s) | 32 | 3 | 3 | 1 | WATCH; 1,361 @16h (stalled, skip 49.8%); YT 1,070; fix the slow open |
 
 | 12-08 | test 11:00 | Pick a Door #1 (POV choice horror, 18.7 s) | door 3 bangs in frame 1: "Three doors. Only one gets you out." | 671 @2h (skip 50.2%, avg 9.0 s / 18.7 s; 24 h read due 12-09 ~11:00 ET) | 5 | 0 | 0 | 1 | posted IG 18131869024856905 at ~11:00 ET; YouTube owner-manual-needed; TikTok manual |
+| 12-08 | series 15:30 | Greg D5 (stakes-first re-cut, 44 s) | "199 citizens. One house." crowd zoom-punch in frame 1 | (24 h read due 12-09 ~15:30 ET) | | | | | posted IG 18045356327641600 + YouTube 6cfs457nWo0; 2nd Greg strike would come from this read; TikTok manual |
 Overnight reads 2026-12-08 00:48 ET are in analytics/overnight/2026-12-08.md. The day runs fill in the final 24 h numbers.
 
 ## 12-08 11:00 test-slot decision
