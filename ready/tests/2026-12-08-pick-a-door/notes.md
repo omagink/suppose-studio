@@ -30,5 +30,13 @@ YouTube tags: pick a door, horror, pov, scary, choose your door, animation, shor
 TikTok caption (owner posts manually):
 Three doors. Only one gets you out 🚪 1 laughing, 2 silence, 3 knocking from the inside. Comment 1, 2 or 3 👀 did you see door 2? #pickadoor #horror #pov #scary #fyp
 
-## QA and score
-See the QA section appended after the final render.
+## QA and score (final render, 2026-12-08 ~05:00 ET)
+qa.py PASS: 18.7 s, 12.4 MB, -15.5 LUFS, peak -1.0 dBTP. I checked all 6 qa stills plus 14 evenly spaced frames, plus the last 30 frames.
+Self-assessed score: 92/100. Hook 27/30, visuals 18, story 14, pacing 14, audio 9, originality 5, share 5. Meets the posting bar (>= 92, hook >= 27), but only just.
+Frame notes:
+- 0-1 s: you stumble in, the camera shakes, door 3 jolts and BANGS (sound hit). The stakes line comes at 0.15 s: "Three doors. Only one gets you out."
+- 2.7-11.6 s: a whip pan to each door every ~3 s. Door 1 has warm flickering light and a muffled laugh. Door 2: the drone and bulb buzz cut to near silence, and its handle turns by itself (hidden clue). Door 3: three knocks, the door jolts, red light pulses.
+- 11.9 s: pull back to the wide shot, 10 s timer, ticks every second. 14-15.5 s: number badges 1/2/3 pop under the doors.
+- 16.9 s: the bulb cuts, every handle rattles, red wash. Door 2 creaks open with two glowing slit eyes in the gap (payoff for the clue).
+Known weaknesses: about a quarter of the wide frames is plain floor. Frame 1 is a wide view, not a close impact. The synthesized laugh is a TTS laugh, low-passed to sound like it's behind a door.
+Rendered twice: v1 scored 89 (no payoff, frame-1 white flash, more empty floor). Fixed: door-2 reveal, lower camera + tilt, no flash, bigger eyes.

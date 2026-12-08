@@ -11,6 +11,6 @@ Overnight reads 2026-12-08 00:48 ET are in analytics/overnight/2026-12-08.md. Th
 ## Test queue (from content/research/2026-12-08.md)
 | Added | Format | Hook | Status |
 |---|---|---|---|
-| 12-08 | PICK A DOOR (POV choice horror, 18.7 s, horror/ `Doors`) | Door 3 bangs in frame 1: "Three doors. Only one gets you out." | BUILT: ready/tests/2026-12-08-pick-a-door (not posted) |
+| 12-08 | PICK A DOOR (POV choice horror, 18.7 s, horror/ `Doors`) | Door 3 bangs in frame 1: "Three doors. Only one gets you out." | BUILT: ready/tests/2026-12-08-pick-a-door (QA pass, self-score 92, not posted) |
 | 12-08 | MYTH OR TRUE? 3 SECONDS (clay quick quiz, 12-15 s) | "Cracking your knuckles gives you arthritis?" + 3 s countdown | idea; verify every fact against a source first |
 | 12-08 | ONE OF THEM IS LYING (clay whodunit, 20-25 s) | "Someone broke it. One of them is lying." | idea |

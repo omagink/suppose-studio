@@ -28,5 +28,9 @@ YouTube description: Part 2 of Unknown Number. Rule 3: it follows the light. Com
 
 TikTok caption: Part 2 😨 Rule 3: it follows the light. Phone at 1%. Comment 1 THROW IT or 2 TURN IT OFF #horror #pov #unknownnumber #scary #fyp
 
-## QA and score
-See the QA section appended after the final render.
+## QA and score (final, 2026-12-08 ~05:10 ET)
+qa.py PASS: 1-run-won.mp4 21.7 s, -14.3 LUFS, peak -1.4 dBTP; 2-hide-won.mp4 22.1 s, -14.3 LUFS, peak -1.6 dBTP. I checked the qa stills and 14 frames of each version.
+Self-assessed score: **89/100, BELOW the 92 posting bar.** Hook 26, visuals 17, story 14, pacing 14, audio 9, originality 5, share 4.
+What is good: both reveals open mid-action (sprint / the figure walking past the vents). The HIDE turn, with its face through the slats, is the strongest image. The body has a beat every ~2-3 s (buzz, punch in on RULE 3, pull back into the dark, eyes open, push in, choice cards).
+What keeps it under 92: the 17 s body is a phone on a black background. It is clean and readable, but visually thin next to the 3D reveals. The red eyes stay small until the last 3 s.
+Suggested fix before the 21:30 ET slot (about 15 min render, body only, 2D): show a dim 3D hallway or locker interior behind the phone, lit by the phone glow, and bring the eyes closer sooner (on "turns toward you"). If there's no time, the owner decides whether to post at 89 or skip, per the PICTURE-PERFECT rule.
