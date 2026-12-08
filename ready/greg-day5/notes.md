@@ -24,3 +24,15 @@ And we still don't have a flag. Comment your colours! Follow = citizen.
 YouTube title: 199 citizens, ONE house... what do we build? (Greg's Country Day 5) #shorts
 YouTube description must include: "Made with AI animation and voice."
 QA score (self-assessed) 90/100: hook 13, visuals 18, originality 13, story 14, pacing 14, audio 9, share 4, brand 5. Re-rendered once to drop a repeated DAY 5 pill.
+
+## RE-CUT 2026-12-08 (15:30 series run): stakes-first open. THIS is the file posted: published/2026-12-08-greg-day5.mp4
+Why: the 12-07 files open on "Day five." with no stakes (hook ~20/30 under the 12-07 PICTURE-PERFECT standard, which needs >= 27/30).
+Vote recount 12-08 13:10 ET (closed): 1 HERO 3 (YT Colorpinkhearts, xiaoyu4183, IMNEWGUY-V) vs 2 TAX 3 (IG aspikodude25913, forever_jaden23; YT MaddoxStoll-w2q) -> tie -> 2 TAX.
+New engine topic `greg5x` (shot gr5Cold + greg5b reveal + greg5 body), reusing the same voice takes (trimmed "But there's a problem." and "Day five.").
+Order: cold open (199 citizens / ONE house / tents) -> "You picked two" tax reveal -> hiring -> vote tower vs houses + flag colours.
+Frame notes: f0 tight on the crowd jammed round the one house, zoom punch out (stamp + rumble) to the tents popping up; "199 CITIZENS" pill + caption from 0.1 s;
+"ONLY 1 HOUSE" at 1.9 s (push in on the house); "HOUSING CRISIS" at 4.5 s; every 2-3 s a new pill/visual. Captions at ~75% height (safe), HUD in the top band.
+Small blemishes: HUD pops in over the first ~0.3 s; the 20 s vote beat is long but changes visual every ~3 s (tower ghost, houses ghost, flag ask, follow).
+QA: PASS, 44.2 s, 38.2 MB, -15.4 LUFS, peak -2.6 dBTP.
+Score 92/100: hook 27/30, visuals 19/20, story 14/15, pacing 14/15, audio 9/10, originality 5/5, share 4/5.
+Rewatch test: you see 199 people crammed round one house in tents and stay to find out what Greg builds, then vote on it.

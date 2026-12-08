@@ -16,7 +16,7 @@ const REST_L: Pt = [-88, -132], REST_R: Pt = [88, -132];
 /* ------------------------------------------------------------------ shared stage */
 export const Stage: React.FC<{
   f: number; keys: CamKey[]; mood: GMood; hl?: Pt; hr?: Pt; helmet?: boolean; before?: React.ReactNode; after?: React.ReactNode; flag?: number; cam?: (c: { x: number; y: number; z: number }) => void; foreOn?: boolean;
-}> = ({ f, keys, mood, hl = REST_L, hr = REST_R, helmet, before, after, foreOn = true }) => {
+}> = ({ f, keys, mood, hl = REST_L, hr = REST_R, helmet, before, after, foreOn = true, flag = 1 }) => {
   const c = camAt(keys, f, lin);
   const far = (k: number) => `translate(${(c.x - 540) * k} ${(c.y - 1000) * k})`;
   return (
@@ -24,7 +24,7 @@ export const Stage: React.FC<{
       <Camera keys={keys} ease={lin}>
         <GDefs />
         <Sea f={f} far={far} />
-        <Land f={f} flagPop={1} />
+        <Land f={f} flagPop={flag} />
         {before}
         <g transform={`translate(${GX} ${GY}) scale(${GS})`}>
           <ellipse cx={10} cy={4} rx={90} ry={21} fill="#1f6e3e" opacity={0.55} />

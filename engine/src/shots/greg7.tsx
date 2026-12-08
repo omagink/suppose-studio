@@ -73,7 +73,7 @@ const Villain: React.FC<{ f: number; x: number; y: number; at: number; s?: numbe
     </g>
   );
 };
-const Coins: React.FC<{ f: number; from: { x: number; y: number }; to: { x: number; y: number }; at: number; n?: number }> = ({ f, from, to, at, n = 8 }) => (
+export const Coins: React.FC<{ f: number; from: { x: number; y: number }; to: { x: number; y: number }; at: number; n?: number }> = ({ f, from, to, at, n = 8 }) => (
   <g>{Array.from({ length: n }, (_, i) => {
     const t = (f - at - i * 4) / 22;
     if (t < 0 || t > 1) return null;
@@ -88,7 +88,7 @@ const Mob: React.FC<{ f: number; leave: number }> = ({ f, leave }) => (
     return <Fig key={i} c={MOB[i]} x={x} y={y} s={0.7} f={f} walk={t > 0 && t < 1} acc={['fedora', 'shades', ...(i === 0 ? ['tie'] : [])]} tool={i === 1 ? 'crate' : undefined} look={0.5} mouth="flat" op={t >= 1 ? 0 : 1} />;
   })}</g>
 );
-const Base: React.FC<{ f: number; mouth?: string; children?: React.ReactNode }> = ({ f, mouth, children }) => (
+export const Base: React.FC<{ f: number; mouth?: string; children?: React.ReactNode }> = ({ f, mouth, children }) => (
   <g>
     <House3 f={f} x={DOOR.x} y={DOOR.y} lit={1} />
     <Chest x={CH.x} y={CH.y} open f={f} />
@@ -263,7 +263,7 @@ export const Gr5Cta: React.FC<ShotProps> = ({ d, cfg }) => {
 };
 
 /* ================================================================== growth direction (owner, 2026-12-07): real-country problems */
-const Tent: React.FC<{ f: number; x: number; y: number; s?: number; col: string; at: number; k: number }> = ({ f, x, y, s = 1, col, at, k }) => {
+export const Tent: React.FC<{ f: number; x: number; y: number; s?: number; col: string; at: number; k: number }> = ({ f, x, y, s = 1, col, at, k }) => {
   if (f < at) return null;
   const p = Math.min(pop(f, at), 1.08), flap = Math.sin(f * 0.15 + k) * 3;
   return (
@@ -275,8 +275,8 @@ const Tent: React.FC<{ f: number; x: number; y: number; s?: number; col: string;
     </g>
   );
 };
-const TENTS: [number, number, string][] = [[560, 945, '#4aa3e8'], [655, 1005, '#e8c84a'], [960, 990, '#7bd389'], [1000, 930, '#e84a6f'], [870, 1040, '#e8a54a'], [720, 940, '#c77be8'], [600, 1030, '#e8734a'], [1045, 1045, '#4ae8c8']];
-const Tents: React.FC<{ f: number; at: number }> = ({ f, at }) => <g>{TENTS.map(([x, y, c], k) => <Tent key={k} f={f} x={x} y={y} s={0.62} col={c} at={at + k * 3} k={k} />)}</g>;
+export const TENTS: [number, number, string][] = [[560, 945, '#4aa3e8'], [655, 1005, '#e8c84a'], [960, 990, '#7bd389'], [1000, 930, '#e84a6f'], [870, 1040, '#e8a54a'], [720, 940, '#c77be8'], [600, 1030, '#e8734a'], [1045, 1045, '#4ae8c8']];
+export const Tents: React.FC<{ f: number; at: number }> = ({ f, at }) => <g>{TENTS.map(([x, y, c], k) => <Tent key={k} f={f} x={x} y={y} s={0.62} col={c} at={at + k * 3} k={k} />)}</g>;
 
 /* beat: the housing crisis (replaces the villain beat) */
 export const Gr5Housing: React.FC<ShotProps> = ({ d, cfg }) => {
@@ -297,7 +297,7 @@ export const Gr5Housing: React.FC<ShotProps> = ({ d, cfg }) => {
   );
 };
 
-const Tower: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Tower: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-60} y={-300} width={120} height={300} rx={8} fill="#c9d3e6" stroke="#2a3350" strokeWidth={6} />
     {Array.from({ length: 6 }, (_, r) => [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={-44 + c * 32} y={-284 + r * 46} width={22} height={28} rx={3} fill={(r + c) % 3 ? '#ffd86b' : '#5a6a90'} />))}
@@ -341,6 +341,25 @@ export const Gr5CtaBuild: React.FC<ShotProps> = ({ d, cfg }) => {
       <Pill f={f} at={wFlag} text="NO FLAG YET: COMMENT COLORS" y={560} w={940} size={40} col="#ffe14d" />
       <Pill f={f} at={wFlag} text="COMMENT:  1  or  2" y={690} w={600} size={44} col="#7dff9a" />
       <Btn f={f} at={wFol} x={540} label="FOLLOW" sub="= 1 CITIZEN" g1="#5fd8ff" g2="#2a8fd0" id="gBtnF5b" icon={<g><Person c="#fff" /></g>} />
+    </>
+  );
+};
+
+/* cold open (Day 5 re-cut 12-08): frame 1 = tight on the crowd jammed round ONE house, zoom punch out reveals the tents */
+export const Gr5Cold: React.FC<ShotProps> = ({ d, cfg }) => {
+  const f = useCurrentFrame();
+  const wCit = wf(cfg, 'citizens.'), wOne = wf(cfg, 'One'), wTents = wf(cfg, 'tents.');
+  const keys = mkKeys(d, (g) => { const [x, y, z] = way(g, [[0, DOOR.x + 40, DOOR.y - 40, 1.95], [12, 600, 1030, 1.12], [wOne, DOOR.x + 60, DOOR.y - 60, 1.55], [wTents - 6, 640, 1000, 1.06], [d, 660, 990, 1.14]]); return { x, y, z, r: 0 }; },
+    [{ at: 0, amt: 0.12 }, { at: wOne, amt: 0.1 }, { at: wTents, amt: 0.12 }]);
+  const mood = gregMood(cfg, f, { brow: -0.7, look: [4, 0], tilt: f >= wTents ? -3 : Math.sin(f * 0.3) * 2 });
+  return (
+    <>
+      <Stage f={f} keys={keys} mood={mood} before={<Base f={f} mouth={f >= wOne ? 'o' : 'smile'}><Tents f={f} at={4} /></Base>} after={<Hero f={f} x={470} y={1250} at={-99} />} />
+      <Vig a={0.45} />
+      <Hud f={f} tiles={hudT(CIT, TRE)} />
+      <Pill f={f} at={0} until={wOne} text={`${CIT} CITIZENS`} y={440} w={600} col="#7dff9a" />
+      <Pill f={f} at={wOne} until={wTents} text="ONLY 1 HOUSE" y={440} w={560} col="#ff9f6b" size={60} />
+      <Pill f={f} at={wTents} text="HOUSING CRISIS" y={440} w={680} col="#ff4d6d" />
     </>
   );
 };

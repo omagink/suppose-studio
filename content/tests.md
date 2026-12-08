@@ -3,10 +3,10 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 12-06 | series | Roommates D1 (clay, vote) | someone ate the last slice | 1,472 | 89 | 3 | 0 | 1 | WATCH (1,478 @33h) |
 | 12-06 | series | Situationship D1 (clay, vote) | her last text said haha | 1,486 | 56 | 3 | 2 | 2 | WATCH (1,520 @29h) |
-| 12-07 | series | Greg D4 | the army moved in | 391 @15h (overnight read; skip 39%) | 14 | 5 | 0 | 1 | 520 @22h (skip 36.5%): under 1k IG = 1st strike (anchor series, YT comments strong) |
-| 12-07 | night | Unknown Number P1 (horror POV, 3D toon) | every light went out | 1,323 @3h (skip 49%, avg 9.1 s/27 s) | 32 | 3 | 3 | 1 | WATCH; 1,351 @10h (only +28 after 3h: stalled, skip 49.7%); fix the slow open |
+| 12-07 | series | Greg D4 | the army moved in | 391 @15h (overnight read; skip 39%) | 14 | 5 | 0 | 1 | 599 @28h (skip 37.7%), YT 755 / 8 comm.: under 1k IG = 1st strike; Day 5 re-cut stakes-first to fix the open |
+| 12-07 | night | Unknown Number P1 (horror POV, 3D toon) | every light went out | 1,323 @3h (skip 49%, avg 9.1 s/27 s) | 32 | 3 | 3 | 1 | WATCH; 1,361 @16h (stalled, skip 49.8%); YT 1,070; fix the slow open |
 
-| 12-08 | test 11:00 | Pick a Door #1 (POV choice horror, 18.7 s) | door 3 bangs in frame 1: "Three doors. Only one gets you out." | (24 h read due 12-09 ~11:00 ET) | | | | | posted IG 18131869024856905 at ~11:00 ET; YouTube owner-manual-needed; TikTok manual |
+| 12-08 | test 11:00 | Pick a Door #1 (POV choice horror, 18.7 s) | door 3 bangs in frame 1: "Three doors. Only one gets you out." | 671 @2h (skip 50.2%, avg 9.0 s / 18.7 s; 24 h read due 12-09 ~11:00 ET) | 5 | 0 | 0 | 1 | posted IG 18131869024856905 at ~11:00 ET; YouTube owner-manual-needed; TikTok manual |
 Overnight reads 2026-12-08 00:48 ET are in analytics/overnight/2026-12-08.md. The day runs fill in the final 24 h numbers.
 
 ## 12-08 11:00 test-slot decision
