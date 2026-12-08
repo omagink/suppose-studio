@@ -148,3 +148,32 @@ Remotion/three.js, Blender, fonts, packages). Never spend money or sign up for p
 - The account mixes too many formats; favour 1-2 series so a follow has a clear promise.
 - Shares and saves are very low: end videos on a choice people want to send to a friend.
 - Start at 1 video/day. After 3 clean days go to 2, then 3 if QA scores stay >= 90.
+
+## PICTURE-PERFECT + RETENTION STANDARD (owner, 2026-12-07) - applies to EVERY render, overrides lower bars above
+The owner wants renders that look polished and professional, and the first 3 seconds must grab people and make
+them want to finish. A video that fails any check below is NOT posted: fix and re-render (skip the slot rather
+than post something sloppy, and say so in the report).
+
+Visual checklist (check on --sheet stills BEFORE the full render, and on qa.py stills AFTER):
+- Every frame composed on purpose: subject centred or on thirds, nothing cut off, nothing overlapping faces,
+  text inside the safe area (not in the bottom 20% / top 12%), no stray or clipped shapes, no empty dead frames.
+- Lighting/colour: one consistent palette per episode, clear contrast between subject and background,
+  no muddy or flat-black frames (horror may be dark but the subject must read in one glance on a phone).
+- Motion: something moves in EVERY shot (camera push, parallax, character action); ease in/out, no jerky
+  jumps, no frozen stills longer than 1.5 s.
+- Text: big, bold, short (max ~6 words on screen), readable at phone size, captions synced to the voice.
+- Audio: voice clear over music, no clipped words or garbled TTS (check captions.words.json), SFX hit on the
+  action, loudness passes qa.py.
+- Look at ALL qa stills plus at least 12 evenly spaced frames; if any frame would look amateur in a
+  screenshot, fix it.
+
+Retention checklist (first 3 seconds decide everything):
+- Frame 1 is already mid-action: no title cards, logos, fade-ins, greetings, or "did you know".
+- 0-1 s: strong visual (something moving toward camera, a shock, a zoom punch) + a sound hit.
+- 1-3 s: the stakes or a curiosity gap in one short line ("Every light just went out... then my phone buzzed").
+- Open a loop early that only closes at the end; add a new beat/visual change every 2-3 s; cut every pause.
+- Payoff or twist in the last 3 s, then the 1-or-2 choice so viewers comment and rewatch.
+- Score /100 with hook weighted x2 (hook 30, visuals 20, story 15, pacing 15, audio 10, originality 5,
+  share 5). Post only at >= 92 with hook >= 27/30. Write the score and the frame-by-frame notes into the
+  episode/test notes.md.
+- Rewatch test: describe in one sentence why someone would watch to the end. If you can't, rewrite.
