@@ -1,4 +1,5 @@
-# Greg's Country Day 5 - "now hiring" (built 2026-12-07)
+# Greg's Country Day 5 - "now hiring" + housing crisis (built 2026-12-07; ending rebuilt 21:45 ET per owner)
+OWNER DIRECTION: no villain/jail plot. Ending is now the housing crisis: vote 1 APARTMENT TOWER / 2 TEN SMALL HOUSES + 'comment flag colours'. The 1-/2- files below are being re-rendered with the new ending; until this note says DONE, do not post them.
 Post after the Day 4 vote closes (IG 18102288329466757 + YouTube hFk0gfxKShU; ~24 h after 09:24 ET 12-07).
 Count comments "1" (send the hero) vs "2" (tax the casino), one vote per username across IG + YouTube; tie -> 2 (funnier).
 - 1 wins -> 1-hero-won.mp4  (hero flies over, mafia packs up and leaves)

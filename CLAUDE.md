@@ -101,6 +101,22 @@ Tags: [sigh] [laugh] [chuckle] [gasp] [groan] [sniff] [cough] [clear throat] [sh
 most one tag per line; listen-check by reading whisper's transcript in captions.words.json:
 if a line came out garbled, change the seed in meta.json and rebuild.
 
+## Greg's Country direction (owner, 2026-12-07) - READ BEFORE WRITING ANY GREG EPISODE
+Greg's Country must feel like a real country GROWING, bigger every episode. No more random side plots
+(casinos, villains, jails for their own sake). Every episode = one real-world nation problem + a vote on
+how to solve it + visible growth on screen (new buildings stay in every later episode).
+Season roadmap (adapt to votes, keep the order roughly):
+1. Housing crisis: 199 citizens, 1 house, tents -> apartment tower vs 10 small houses (Day 5).
+2. The FLAG: viewers comment colours; the most-requested colours become the flag; raise it.
+3. Water: the lake is dirty / runs low -> well vs water tower.  4. Food: farm vs fishing docks.
+5. Power: night falls, no electricity -> solar panels vs a coal plant (pollution trade-off).
+6. Roads + traffic (the taxi driver from Day 5 gets stuck) -> roads vs a train.
+7. School and hospital (kids and a sick citizen) -> which first.  8. Taxes: who pays for it all.
+9. Borders + expansion: buy land / new district / island across the lake; a neighbour country appears.
+10. Weather disaster (storm/flood) tests what was built; elections; a national holiday; landmarks.
+Keep: citizens = real followers (IG + YT), treasury grows with likes, viewers' job requests become
+characters, end on a 1-or-2 vote + one cheap comment ask (flag colours, name the street, etc.).
+
 ## Content direction (from the 2026-12-06 audit)
 - Greg's Country (viewer-vote nation builder) gets the most comments: it is the anchor series
   and must post on the day it promises.

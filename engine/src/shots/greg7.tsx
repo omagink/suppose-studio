@@ -261,3 +261,85 @@ export const Gr5Cta: React.FC<ShotProps> = ({ d, cfg }) => {
     </>
   );
 };
+
+/* ================================================================== growth direction (owner, 2026-12-07): real-country problems */
+const Tent: React.FC<{ f: number; x: number; y: number; s?: number; col: string; at: number; k: number }> = ({ f, x, y, s = 1, col, at, k }) => {
+  if (f < at) return null;
+  const p = Math.min(pop(f, at), 1.08), flap = Math.sin(f * 0.15 + k) * 3;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s * p})`}>
+      <ellipse cx={0} cy={4} rx={70} ry={12} fill="#000" opacity={0.18} />
+      <path d="M -66 0 L 0 -86 L 66 0 Z" fill={col} stroke="#2a1d14" strokeWidth={5} strokeLinejoin="round" />
+      <path d={`M 0 -86 L -16 0 L ${16 + flap} 0 Z`} fill="#1d140e" opacity={0.85} />
+      <line x1={0} y1={-86} x2={0} y2={-100} stroke="#2a1d14" strokeWidth={5} />
+    </g>
+  );
+};
+const TENTS: [number, number, string][] = [[430, 975, '#e8734a'], [560, 945, '#4aa3e8'], [655, 1005, '#e8c84a'], [960, 990, '#7bd389'], [505, 1040, '#c77be8'], [1000, 930, '#e84a6f'], [380, 930, '#4ae8c8'], [870, 1040, '#e8a54a']];
+const Tents: React.FC<{ f: number; at: number }> = ({ f, at }) => <g>{TENTS.map(([x, y, c], k) => <Tent key={k} f={f} x={x} y={y} s={0.62} col={c} at={at + k * 3} k={k} />)}</g>;
+
+/* beat: the housing crisis (replaces the villain beat) */
+export const Gr5Housing: React.FC<ShotProps> = ({ d, cfg }) => {
+  const f = useCurrentFrame();
+  const wBut = wf(cfg, 'But'), wCit = wf(cfg, 'citizens.'), wOne = wf(cfg, 'One'), wTents = wf(cfg, 'tents.');
+  const keys = mkKeys(d, (g) => { const [x, y, z] = way(g, [[0, 560, 1060, 1.15], [wCit, 600, 1040, 1.05], [wOne, DOOR.x + 60, DOOR.y - 60, 1.6], [wTents - 4, 640, 1000, 1.05], [d, 660, 990, 1.12]]); return { x, y, z, r: 0 }; },
+    [{ at: wBut, amt: 0.05 }, { at: wOne, amt: 0.1 }, { at: wTents, amt: 0.12 }]);
+  const mood = gregMood(cfg, f, { brow: -0.7 * clamp((f - wOne) / 8), look: [4, 0], tilt: f >= wTents ? -3 : 0 });
+  return (
+    <>
+      <Stage f={f} keys={keys} mood={mood} before={<Base f={f} mouth={f >= wTents ? 'o' : 'smile'}><Sign f={f} x={380} y={1180} at={-99} /><Tents f={f} at={wTents - 10} /></Base>} after={<Hero f={f} x={470} y={1250} at={-99} />} />
+      <Vig a={0.45} />
+      <Hud f={f} tiles={hudT(CIT, TRE)} />
+      <Pill f={f} at={wCit} until={wOne} text={`${CIT} CITIZENS`} y={440} w={600} col="#7dff9a" />
+      <Pill f={f} at={wOne} until={wTents} text="1 HOUSE" y={440} w={440} col="#ff9f6b" size={60} />
+      <Pill f={f} at={wTents} text="HOUSING CRISIS" y={440} w={680} col="#ff4d6d" />
+    </>
+  );
+};
+
+const Tower: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-60} y={-300} width={120} height={300} rx={8} fill="#c9d3e6" stroke="#2a3350" strokeWidth={6} />
+    {Array.from({ length: 6 }, (_, r) => [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={-44 + c * 32} y={-284 + r * 46} width={22} height={28} rx={3} fill={(r + c) % 3 ? '#ffd86b' : '#5a6a90'} />))}
+    <rect x={-16} y={-40} width={32} height={40} fill="#2a3350" />
+  </g>
+);
+const MiniHouses: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g transform={`translate(${x} ${y})`}>
+    {Array.from({ length: 6 }, (_, k) => { const cx = (k % 3) * 70 - 70, cy = Math.floor(k / 3) * 60; return (
+      <g key={k} transform={`translate(${cx} ${cy}) scale(0.5)`}>
+        <rect x={-50} y={-60} width={100} height={60} fill={['#ffb36b', '#8fd18f', '#8fbfff'][k % 3]} stroke="#2a1d14" strokeWidth={8} />
+        <path d="M -62 -58 L 0 -110 L 62 -58 Z" fill="#c0396b" stroke="#2a1d14" strokeWidth={8} strokeLinejoin="round" />
+      </g>); })}
+  </g>
+);
+
+/* beat: the choice - apartment tower or ten small houses, plus "we still have no flag" */
+export const Gr5CtaBuild: React.FC<ShotProps> = ({ d, cfg }) => {
+  const f = useCurrentFrame();
+  const wOne = wf(cfg, 'One:'), wTwo = wf(cfg, 'Two:'), wCom = wf(cfg, 'Comment'), wFlag = wf(cfg, 'flag...'), wFol = wf(cfg, 'Follow');
+  const keys = mkKeys(d, (g) => { const [x, y, z] = way(g, [[0, 560, 1040, 1.04], [wCom, 560, 1040, 1.08], [d, 565, 1030, 1.14]]); return { x, y, z, r: lerp(-1, 1, clamp(g / d)) }; },
+    [{ at: wOne, amt: 0.05 }, { at: wTwo, amt: 0.05 }, { at: wCom, amt: 0.05 }, { at: wFlag, amt: 0.08 }]);
+  const exc = clamp((f - wCom) / 6);
+  const mood = gregMood(cfg, f, { brow: 0.6 * exc, tilt: Math.sin(f * 0.09) * 2 });
+  const hl: Pt = f >= wCom && f < wFlag ? [-128 + Math.sin(f * 0.5) * 12, -300] : REST_L;
+  const hr: Pt = f >= wCom && f < wFlag ? [132 + Math.sin(f * 0.5 + 1) * 12, -300] : REST_R;
+  const ghost = (at: number, until: number) => clamp((f - at) / 8) * (1 - clamp((f - until) / 8)) * 0.85;
+  return (
+    <>
+      <Stage f={f} keys={keys} mood={mood} hl={hl} hr={hr}
+        before={<Base f={f}><Tents f={f} at={-99} />
+          <g opacity={ghost(wOne, wTwo)}><Tower x={930} y={1010} s={0.9} /></g>
+          <g opacity={ghost(wTwo, wCom)}><MiniHouses x={880} y={930} /></g>
+        </Base>} after={<Hero f={f} x={470} y={1250} at={-99} />} />
+      <Vig a={0.4} />
+      <Hud f={f} tiles={hudT(CIT, TRE)} hot={{ cit: wFol }} plus={[{ k: 'cit', at: wFol + 2, text: '+1' }]} />
+      <Pill f={f} at={0} until={wFlag} text="DAY 5: WHAT DO WE BUILD?" y={440} w={860} size={46} />
+      {f < wFlag && <Opt f={f} at={wOne} y={560} n={1} text="APARTMENT TOWER" col="#7ea8ff" />}
+      {f < wFlag && <Opt f={f} at={wTwo} y={690} n={2} text="10 SMALL HOUSES" col="#ffb36b" />}
+      <Pill f={f} at={wFlag} text="NO FLAG YET: COMMENT COLORS" y={560} w={940} size={40} col="#ffe14d" />
+      <Pill f={f} at={wFlag} text="COMMENT:  1  or  2" y={690} w={600} size={44} col="#7dff9a" />
+      <Btn f={f} at={wFol} x={540} label="FOLLOW" sub="= 1 CITIZEN" g1="#5fd8ff" g2="#2a8fd0" id="gBtnF5b" icon={<g><Person c="#fff" /></g>} />
+    </>
+  );
+};
