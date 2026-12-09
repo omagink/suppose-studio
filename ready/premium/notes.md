@@ -6,6 +6,7 @@ Each one ends on a 1/2 vote -> Part 2 is built from the winning choice (same set
 
 | File | Story | Length |
 |---|---|---|
+| part1-seven-years-faces.mp4 (REAL FACES - preferred) | "Happy anniversary. Seven years." You have never seen her before. | ~20 s |
 | part1-seven-years.mp4 | "Happy anniversary. Seven years." You've never seen her before. | ~20 s |
 | part1-the-fourth-plate.mp4 | Mom sets the table for four. There are only three of you. | ~18 s |
 | part1-the-mirror.mp4 | Your reflection moves a second too late. | ~16 s |
