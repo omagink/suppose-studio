@@ -1,7 +1,37 @@
-{"fix": [],
+{
+ "fix": [],
  "text": [
-  {"t0": 0.0, "t1": 3.4, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
-  {"t0": 0.0, "t1": 3.4, "text": "SEVEN YEARS", "y": 500, "size": 90, "color": "FFFFFF"},
-  {"t0": 13.67, "t1": 20.0, "text": "1  PLAY ALONG", "y": 280, "size": 110, "color": "FF3B3B"},
-  {"t0": 15.0, "t1": 20.0, "text": "2  ASK WHO", "y": 480, "size": 120, "color": "FFFFFF"}
- ]}
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "text": "PART 1",
+   "y": 320,
+   "size": 120,
+   "color": "FFC531"
+  },
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "text": "SEVEN YEARS",
+   "y": 500,
+   "size": 90,
+   "color": "FFFFFF"
+  },
+  {
+   "t0": 13.9,
+   "t1": 20.1,
+   "text": "1  PLAY ALONG",
+   "y": 280,
+   "size": 110,
+   "color": "FF3B3B"
+  },
+  {
+   "t0": 15.5,
+   "t1": 20.1,
+   "text": "2  ASK WHO",
+   "y": 480,
+   "size": 120,
+   "color": "FFFFFF"
+  }
+ ]
+}

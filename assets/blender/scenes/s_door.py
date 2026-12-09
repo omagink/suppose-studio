@@ -53,8 +53,14 @@ while f < END:
 for fc in P.fcurves(tube.data):
     for k in fc.keyframe_points:
         k.interpolation = "CONSTANT"
-nb = P.character("neighbor", P.hexc("#9aa3b5"), loc=(0.02, 2.62, 0), rot=0, joints=P.hexc("#3a3f4c"), rough=0.35)
+if os.environ.get("FACES"):
+    nb = P.human("neighbor", "male", loc=(0.02, 2.62, 0), rot=0, hair=["Hair_Buzzed", "Hair_Beard", "Eyebrows_Regular"],
+                 outfit={"shirt": P.hexc("#33402f"), "pants": P.hexc("#2a2d36"), "sleeve": 0.3, "neck": 0.862}, hair_color=P.hexc("#3b2a1c"))
+else:
+    nb = P.character("neighbor", P.hexc("#9aa3b5"), loc=(0.02, 2.62, 0), rot=0, joints=P.hexc("#3a3f4c"), rough=0.35)
 P.act(nb, [("Idle_Loop", 1, 0.35)])
+# cold light from the corridor ceiling just outside the door so his face reads through the peephole
+P.spot("faceL", (0.15, 2.2, 2.25), (0.02, 2.62, 1.6), 60, color=P.hexc("#d9ffe8"), angle=40, blend=0.8, radius=0.1)
 # head tilt via a pose bone keyframe for the "too close" creep
 hb = nb.pose.bones["Head"]
 hb.rotation_mode = "XYZ"

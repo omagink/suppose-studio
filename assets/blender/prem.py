@@ -584,7 +584,7 @@ def _dress(m, outfit):
     top = outfit.get("neck", 0.845)
     waist = outfit.get("waist", 0.52)
     shirt = mul(mul(gt(z, waist), lt(z, top)), lt(ab.outputs[0], sleeve))
-    pants_lo = 0.30 if outfit.get("dress") else 0.045
+    pants_lo = outfit.get("hem", 0.30) if outfit.get("dress") else 0.045
     pants = mul(gt(z, pants_lo), lt(z, waist + 0.001))
     shoes = lt(z, 0.045)
     c = skin if skin is not None else (0.6, 0.45, 0.35, 1)
@@ -592,6 +592,14 @@ def _dress(m, outfit):
     c = mix(shirt, c, outfit.get("shirt", (0.5, 0.5, 0.5)))
     c = mix(shoes, c, outfit.get("shoes", (0.02, 0.02, 0.02)))
     nt.links.new(c, b.inputs["Base Color"])
+    # flatten the sculpted muscles under clothes: normal-map strength 0.35 on skin, ~0.05 under shirt/pants
+    cloth = nt.nodes.new("ShaderNodeMath"); cloth.operation = "MAXIMUM"
+    nt.links.new(shirt, cloth.inputs[0]); nt.links.new(pants, cloth.inputs[1])
+    stren = nt.nodes.new("ShaderNodeMath"); stren.operation = "MULTIPLY_ADD"
+    nt.links.new(cloth.outputs[0], stren.inputs[0]); stren.inputs[1].default_value = -0.30; stren.inputs[2].default_value = 0.35
+    for nm in nt.nodes:
+        if nm.type == "NORMAL_MAP":
+            nt.links.new(stren.outputs[0], nm.inputs["Strength"])
     rough = nt.nodes.new("ShaderNodeMath"); rough.operation = "ADD"
     nt.links.new(shirt, rough.inputs[0]); rough.inputs[1].default_value = 0.0
     if b.inputs["Roughness"].is_linked:

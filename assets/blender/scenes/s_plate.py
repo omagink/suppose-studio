@@ -28,8 +28,15 @@ for (x, y) in [(0, 1.15), (0, 2.05), (-0.45, 1.6), (0.45, 1.6)]:
     m2 = bpy.context.active_object; m2.scale = (1, 1, 0.5); m2.data.materials.append(greens); bpy.ops.object.shade_smooth()
 P.point("lamp2", (0, 1.6, 1.9), 40, color=P.hexc("#ffcf96"), radius=0.4)
 
-mom = P.character("mom", P.hexc("#e8a46a"), loc=(-0.35, 2.55, 0), rot=-30, joints=P.hexc("#7a4a26"), rough=0.3)
-dad = P.character("dad", P.hexc("#6fae7b"), loc=(0.55, 1.6, 0), rot=-90, joints=P.hexc("#2f5a38"), rough=0.3)
+if os.environ.get("FACES"):
+    mom = P.human("mom", "female", loc=(-0.35, 2.55, 0), rot=-30, hair=["Hair_Buns", "Eyebrows_Female"],
+                  outfit={"shirt": P.hexc("#2f5d8a"), "pants": P.hexc("#2d2a33"), "shoes": P.hexc("#3a2a20"), "sleeve": 0.3},
+                  hair_color=P.hexc("#4a2c18"))
+    dad = P.human("dad", "male", loc=(0.55, 1.6, 0), rot=-90, hair=["Hair_SimpleParted", "Hair_Beard", "Eyebrows_Regular"],
+                  outfit={"shirt": P.hexc("#4f7a5a"), "pants": P.hexc("#23262e"), "sleeve": 0.24}, hair_color=P.hexc("#2a1d14"))
+else:
+    mom = P.character("mom", P.hexc("#e8a46a"), loc=(-0.35, 2.55, 0), rot=-30, joints=P.hexc("#7a4a26"), rough=0.3)
+    dad = P.character("dad", P.hexc("#6fae7b"), loc=(0.55, 1.6, 0), rot=-90, joints=P.hexc("#2f5a38"), rough=0.3)
 sit_mom = s[2] + 10
 P.act(mom, [("PickUp_Table", 1), ("Idle_Loop", 45), ("Sitting_Enter", sit_mom - 20), ("Sitting_Idle_Loop", sit_mom + 15),
             ("Sitting_Talking_Loop", s[3] - 4), ("Sitting_Idle_Loop", s[4], 0.5)])

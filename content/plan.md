@@ -78,3 +78,152 @@ names/handles only as written publicly), resolve the HERO/TAX vote, end with a n
 ## Ideas backlog (standalone, for experiments and shares)
 - Roommates one-shots that end on "send this to your roommate": who eats your food, cleaning day, the group chat.
 - Everyday-mystery clay explainers (lowest skip rates so far): why ice is slippery, why onions make you cry.
+
+## PREMIUM HORROR PART 2 scripts (overnight 12-09) - both vote outcomes, same set + same look as Part 1
+Build rule: same scene file, same characters (FACES=1), same palette; dark ambience + SFX only (no music).
+Open mid-action on the winning choice (frame 1 = the consequence already happening), 16-20 s, "PART 2" title
+for 2.3 s, end on a new 1/2 vote for Part 3. Post Part 2 only after counting the Part 1 vote (~24 h after it posts).
+Script format = pipeline/voice.py tags; default voice (michael_ref), deep narrator optional for Seven Years.
+
+### SEVEN YEARS - Part 2 (s_seven.py dining room, her in the red dress, photo wall)
+**If 1 PLAY ALONG wins:**
+```
+{speed=1.05} So you play along. You say, "Happy anniversary."
+[beat 0.3]
+{speed=0.95 vol=0.85} She smiles... and slides a wrapped box across the table.
+[beat 0.3]
+{speed=1.0} Inside is a key. And a note in your handwriting. [gasp]
+[beat 0.3]
+{speed=1.05} It says: "Don't trust her. You've done this before."
+[beat 0.3]
+{speed=1.1} One, open the locked basement. Two, ask her what happened last year. Part three depends on you.
+```
+Visual beats: push in on her smile; box slides into frame; macro on the key + note (CC0 Box/Key props or boxes);
+whip to the photo wall where one photo now shows YOU with a different woman. Vote: 1 BASEMENT / 2 LAST YEAR.
+**If 2 ASK WHO wins:**
+```
+{speed=1.05} You ask her, "Who are you?"
+[beat 0.3]
+{speed=0.95 vol=0.85} She stops smiling. Then she laughs... way too long.
+[beat 0.3]
+{speed=1.0} "You always ask that," she says. "Every year." [sigh]
+[beat 0.3]
+{speed=1.05} Behind her, every photo on the wall turns face down. At the same time.
+[beat 0.3]
+{speed=1.1} One, run for the front door. Two, check the photos. Part three depends on you.
+```
+Visual beats: her head-tilt laugh (Sitting_Talking_Loop + head bone), photos flip (keyframed rotation, one
+"clack" SFX each, staggered 2 frames), red rim light comes up on her. Vote: 1 RUN / 2 PHOTOS.
+
+### THE FOURTH PLATE - Part 2 (s_plate.py dining room, mom in blue, dad in green)
+**If 1 SAY HI wins:**
+```
+{speed=1.05} You look at the empty chair... and say, "Hi."
+[beat 0.3]
+{speed=0.95 vol=0.85} Mom smiles. Dad keeps eating like nothing happened.
+[beat 0.3]
+{speed=1.0} Then the fork on the fourth plate... moves. [gasp]
+[beat 0.3]
+{speed=1.05} Mom whispers, "He hasn't talked to you in years. He's so happy."
+[beat 0.3]
+{speed=1.1} One, ask his name. Two, leave the table. Part three depends on you.
+```
+**If 2 ASK HER WHO wins:**
+```
+{speed=1.05} You ask her, "Mom... who's the fourth plate for?"
+[beat 0.3]
+{speed=0.95 vol=0.85} The whole table goes quiet. Dad puts his fork down.
+[beat 0.3]
+{speed=1.0} "Your brother," Dad says. "He's sitting right next to you." [sigh]
+[beat 0.3]
+{speed=1.05} You feel the chair beside you... slide closer.
+[beat 0.3]
+{speed=1.1} One, look at the chair. Two, don't look. Part three depends on you.
+```
+Visual beats: the empty chair slides (already rigged in s_plate), the fourth plate's fork rotates, the
+ceiling lamp dims one step per line. Keep mom + dad faces lit (they carry the scene).
+
+### THE MIRROR - Part 2 (s_mirror.py bathroom, the reflection = the man in the navy shirt)
+**If 1 RUN wins:**
+```
+{speed=1.1} You run. Out of the bathroom, down the hall.
+[beat 0.3]
+{speed=0.95 vol=0.85} You stop at the hallway mirror... to breathe.
+[beat 0.3]
+{speed=1.0} Your reflection is already there. Waiting. Not out of breath. [gasp]
+[beat 0.3]
+{speed=1.05} It smiles... and taps the glass. From the inside.
+[beat 0.3]
+{speed=1.1} One, cover the mirror. Two, tap back. Part three depends on you.
+```
+(new set needed: hallway + full-length mirror; reuse the reflected-room trick from s_mirror.py)
+**If 2 BREAK THE MIRROR wins:**
+```
+{speed=1.05} You break the mirror. Glass everywhere.
+[beat 0.3]
+{speed=0.95 vol=0.85} Silence. Then you look down at the shards.
+[beat 0.3]
+{speed=1.0} Every piece still shows your reflection. And every one is looking at you. [sigh]
+[beat 0.3]
+{speed=1.05} Then one of them says your name.
+[beat 0.3]
+{speed=1.1} One, answer it. Two, step on it. Part three depends on you.
+```
+Visual beats: hit + static SFX on the break, camera tilts down to floor shards (small planes with the
+reflection rendered onto them, or emissive face crops), red light comes on in every shard.
+
+### DON'T OPEN THE DOOR - Part 2 (s_door.py hallway + peephole fisheye, the bearded neighbor in green)
+**If 1 OPEN IT wins:**
+```
+{speed=1.05} You open the door. The hallway is empty.
+[beat 0.3]
+{speed=0.95 vol=0.85} You step out. His apartment door is wide open.
+[beat 0.3]
+{speed=1.0} His phone is on the floor, still lit up. [gasp]
+[beat 0.3]
+{speed=1.05} The last text on it is to you: "I'm out of town." It was sent... one minute ago.
+[beat 0.3]
+{speed=1.1} One, go inside his place. Two, lock yourself back in. Part three depends on you.
+```
+**If 2 CALL THE POLICE wins:**
+```
+{speed=1.05} You call the police. You whisper your address.
+[beat 0.3]
+{speed=0.95 vol=0.85} The operator is quiet for a second. Then she says...
+[beat 0.3]
+{speed=1.0} "We already have an officer there. He's standing at your door." [sigh]
+[beat 0.3]
+{speed=1.05} You look through the peephole again. It's still your neighbor. Now he's smiling.
+[beat 0.3]
+{speed=1.1} One, open the door. Two, hide in the bathroom. Part three depends on you.
+```
+Visual beats: phone screen glow on the hallway floor (emissive plane, readable text in the caption, not
+the render); peephole fisheye returns with his face lit by faceL, smile via a head tilt + closer push.
+
+### 3:07 AM - Part 2 (s_3am.py kitchen, the woman in the long nightgown)
+**If 1 RUN wins:**
+```
+{speed=1.1} You run for the front door. You pull the handle.
+[beat 0.3]
+{speed=0.95 vol=0.85} Locked. From the outside.
+[beat 0.3]
+{speed=1.0} Behind you, the kitchen light flickers back on... and she's gone. [gasp]
+[beat 0.3]
+{speed=1.05} On the wall where she stood, someone wrote: "Your turn to face the wall."
+[beat 0.3]
+{speed=1.1} One, do what it says. Two, break a window. Part three depends on you.
+```
+**If 2 HIDE wins:**
+```
+{speed=1.05} You hide behind the counter. You hold your breath.
+[beat 0.3]
+{speed=0.95 vol=0.85} Footsteps. Slow. Then they stop... right next to you.
+[beat 0.3]
+{speed=1.0} Nothing happens for ten seconds. [sigh]
+[beat 0.3]
+{speed=1.05} Then she crouches down, face to face, and whispers, "Found you. Your turn."
+[beat 0.3]
+{speed=1.1} One, push her away. Two, close your eyes. Part three depends on you.
+```
+Visual beats: low POV behind the Kitchen_Cabinet props, her feet/gown hem entering frame, red light from
+the turn returns, final shot = her face at camera height (keep it lit: red rim + cold fill).

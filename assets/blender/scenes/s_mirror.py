@@ -45,7 +45,11 @@ P.prop("house_interior_pack/Door_3.glb", loc=(0.7, 4.53, 0), height=2.05)
 P.prop("house_interior_pack/Bathroom_Shower1.glb", loc=(-0.95, 3.9, 0), height=2.0)
 P.prop("house_interior_pack/Light_Ceiling1.glb", loc=(0, 3.0, 2.45), height=0.3)
 
-me = P.character("reflection", P.hexc("#e6d9c8"), loc=(0, 2.35, 0), rot=0, joints=P.hexc("#7a6a58"), rough=0.3)
+if os.environ.get("FACES"):
+    me = P.human("reflection", "male", loc=(0, 2.35, 0), rot=0, hair=["Hair_SimpleParted", "Eyebrows_Regular"],
+                 outfit={"shirt": P.hexc("#2e3a4f"), "pants": P.hexc("#1f2124"), "sleeve": 0.26, "neck": 0.862}, hair_color=P.hexc("#2a1b12"))
+else:
+    me = P.character("reflection", P.hexc("#e6d9c8"), loc=(0, 2.35, 0), rot=0, joints=P.hexc("#7a6a58"), rough=0.3)
 late = max(30, F(L[1]["end"]) - s[1] - 30)
 P.act(me, [
     ("Idle_Loop", 1, 0.8),

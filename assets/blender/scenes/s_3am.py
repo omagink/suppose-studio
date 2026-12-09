@@ -2,6 +2,7 @@
 import sys, os, json
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import prem as P
+bpy = P.bpy
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 ep, out = argv[0], argv[1]
@@ -28,8 +29,23 @@ P.prop(K + "Light_Ceiling2.glb", loc=(-1.2, 2.4, 2.2), height=0.5)
 P.prop(K + "Houseplant_2.glb", loc=(-2.8, 0.2, 0), height=1.1)
 
 # the figure: glossy black mannequin facing the wall
-fig = P.character("figure", (0.012, 0.012, 0.014), loc=(0.0, 2.75, 0), rot=180, joints=(0.03, 0.0, 0.0),
-                  rough=0.18, coat=0.8, scale=1.04)
+if os.environ.get("FACES"):
+    # a woman in a long dark nightdress, long black hair, facing the wall
+    fig = P.human("figure", "female", loc=(0.0, 2.75, 0), rot=180, hair=["Hair_Long", "Eyebrows_Female"],
+                  outfit={"shirt": P.hexc("#16161b"), "dress": True, "hem": 0.06, "shoes": P.hexc("#070707"), "sleeve": 0.40,
+                          "neck": 0.862}, hair_color=P.hexc("#0d0b0a"))
+    # real nightgown volume: an open cone from the waist to the ankles, parented to the armature object
+    bpy.ops.mesh.primitive_cone_add(vertices=48, radius1=0.34, radius2=0.2, depth=1.02, end_fill_type="NOTHING", location=(0, 0, 0))
+    gown = bpy.context.active_object
+    gown.name = "gown"
+    gown.data.materials.append(P.mat("gown", P.hexc("#16161b"), rough=0.75))
+    bpy.ops.object.shade_smooth()
+    gown.parent = fig
+    gown.location = (0, 0.012, 0.58)
+    gown.scale = (1.0, 0.86, 1.0)
+else:
+    fig = P.character("figure", (0.012, 0.012, 0.014), loc=(0.0, 2.75, 0), rot=180, joints=(0.03, 0.0, 0.0),
+                      rough=0.18, coat=0.8, scale=1.04)
 t_turn = F(L[3]["start"] + 0.9)
 P.act(fig, [("Idle_Loop", 1, 0.45)])
 P.keyrot(fig, [(1, 180), (t_turn, 180), (t_turn + 50, 20), (F(L[4]["start"]) + 10, 0)])
@@ -65,8 +81,8 @@ P.camera([
     (1, (0.45, -2.0, 1.62), (0.0, 2.7, 1.3), 32),
     (F(L[2]["start"]), (0.35, -1.6, 1.6), (0.0, 2.7, 1.35), 32),
     (t_turn, (0.25, -0.6, 1.58), (0.0, 2.7, 1.45), 35),
-    (t_turn + 50, (0.15, 0.4, 1.55), (0.0, 2.6, 1.55), 45),
-    (END, (0.08, 0.9, 1.55), (0.0, 2.4, 1.6), 55),
+    (t_turn + 50, (0.15, 0.4, 1.6), (0.0, 2.6, 1.66), 45),
+    (END, (0.08, 0.95, 1.64), (0.0, 2.35, 1.7), 55),
 ], fstop=1.8, shake=0.012)
 
 P.setup_render(out, END, preview=preview)
