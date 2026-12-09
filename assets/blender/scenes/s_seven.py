@@ -30,7 +30,11 @@ for x in (-0.18, 0.18):
 for y in (1.15, 2.05):
     P.prop("house_interior_pack/Plate_2.glb", loc=(0, y, 0.765), width=0.28)
 
-her = P.character("her", P.hexc("#f2a6a0"), loc=(0, 2.32, 0), rot=0, joints=P.hexc("#8a4a48"), rough=0.3)
+if os.environ.get("FACES"):
+    her = P.human("her", "female", loc=(0, 2.32, 0), rot=0, hair=["Hair_Long", "Eyebrows_Female"],
+                  outfit={"shirt": P.hexc("#8c1f2e"), "dress": True, "shoes": P.hexc("#1a1a1a")}, hair_color=P.hexc("#3a2214"))
+else:
+    her = P.character("her", P.hexc("#f2a6a0"), loc=(0, 2.32, 0), rot=0, joints=P.hexc("#8a4a48"), rough=0.3)
 P.act(her, [("Sitting_Talking_Loop", 1), ("Sitting_Idle02_Loop", s[1] - 4), ("Sitting_Talking_Loop", s[2] - 4), ("Sitting_Idle_Loop", s[4] - 4, 0.5)])
 hb = her.pose.bones["Head"]
 hb.rotation_mode = "XYZ"

@@ -59,12 +59,18 @@ def make_photos(out_dir, pairs):
         P.world(P.hexc(bg), 1.2)
         P.plane((10, 10), (0, 0, 0), material=P.mat("g", P.hexc(bg), rough=0.8))
         P.plane((10, 6), (0, 2.0, 2), rot=(90, 0, 0), material=P.mat("b", P.hexc(bg), rough=0.8))
-        her = P.character("her", P.hexc("#f2a6a0"), loc=(0.3, 0.5, 0), rot=-10, joints=P.hexc("#8a4a48"))
-        you = P.character("you", P.hexc("#7b8cff"), loc=(-0.3, 0.5, 0), rot=10, joints=P.hexc("#2a2f6b"))
+        if os.environ.get("FACES"):
+            her = P.human("her", "female", loc=(0.3, 0.5, 0), rot=-10, hair=["Hair_Long", "Eyebrows_Female"],
+                          outfit={"shirt": P.hexc("#8c1f2e"), "dress": True}, hair_color=P.hexc("#3a2214"))
+            you = P.human("you", "male", loc=(-0.3, 0.5, 0), rot=10, hair=["Hair_SimpleParted", "Eyebrows_Regular"],
+                          outfit={"shirt": P.hexc("#3d5a80"), "pants": P.hexc("#2b2b33")}, hair_color=P.hexc("#2a1b12"))
+        else:
+            her = P.character("her", P.hexc("#f2a6a0"), loc=(0.3, 0.5, 0), rot=-10, joints=P.hexc("#8a4a48"))
+            you = P.character("you", P.hexc("#7b8cff"), loc=(-0.3, 0.5, 0), rot=10, joints=P.hexc("#2a2f6b"))
         P.act(her, [(a1, 1)])
         P.act(you, [(a2, 1)])
         P.area("k", (-1.5, -2, 2.5), (0, 0.5, 1.2), 500, size=2)
-        P.camera([(1, (0, -2.6, 1.25), (0, 0.5, 1.1), 50)], fstop=8)
+        P.camera([(1, (0, -2.0, 1.5), (0, 0.5, 1.45), 50)], fstop=8)
         sc = P.bpy.context.scene
         sc.render.engine = "CYCLES"
         sc.cycles.samples = 6

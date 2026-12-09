@@ -207,3 +207,8 @@ Owner reference: @paralisisaldormir (747K, first-person 3D horror, "PARTE 1/2/3"
   `bash assets/blender/finish_premium.sh episodes/<slug> <frames_dir> out.mp4` (interpolate, mix, burn, QA,
   12-frame sheet in episodes/<slug>/sheet.jpg - look at it).
 - Series rule: each story gets a Part 2 decided by the 1/2 vote, same set + same look.
+- FACES (owner 2026-12-08: "at least add a face"): use `P.human(name, "male"|"female", hair=[...], outfit={...}, hair_color=...)`
+  (Quaternius Universal Base Characters, CC0, same skeleton as the UAL clips, real faces/eyes/hair; clothes are
+  painted on by height in prem._dress). Faceless mannequins only for a deliberately faceless "thing".
+  Scenes switch with FACES=1 (s_seven.py done; add the same switch to every scene). Hair: Hair_SimpleParted,
+  Hair_Buzzed, Hair_Long, Hair_Buns, Hair_BuzzedFemale, Hair_Beard + Eyebrows_Regular/Female.

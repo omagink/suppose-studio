@@ -461,3 +461,138 @@ def timings(ep):
 
 def sec(t):
     return int(round(t * FPS)) + 1
+
+
+# ---------- humans with faces (Quaternius Universal Base Characters, CC0, same skeleton as UAL) ----------
+UBC = os.environ.get("SUPPOSE_UBC", os.path.expanduser("~/.suppose/cc0/ubc"))
+
+
+def _import_new(path):
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=path)
+    return [o for o in bpy.data.objects if o not in before]
+
+
+def human(name, sex="male", loc=(0, 0, 0), rot=0.0, hair=None, outfit=None, hair_color=None):
+    """A person with a face. sex: male|female. hair: Hair_Buzzed, Hair_SimpleParted, Hair_Long, Hair_Buns,
+    Hair_BuzzedFemale, Hair_Beard (or None). outfit: linear RGB to recolour the suit (multiplies the texture)."""
+    _load_ual()  # makes sure the UAL actions exist
+    f = "Superhero_Male_FullBody.gltf" if sex == "male" else "Superhero_Female_FullBody.gltf"
+    new = _import_new(os.path.join(UBC, "Base Characters", f))
+    arm = [o for o in new if o.type == "ARMATURE"][0]
+    arm.name = name
+    meshes = []
+    for o in new:
+        if o.type == "MESH" and o.name.startswith("Icosphere"):
+            bpy.data.objects.remove(o, do_unlink=True)
+        elif o.type == "MESH":
+            meshes.append(o)
+    if hair:
+        for hp in ([hair] if isinstance(hair, str) else hair):
+            hn = _import_new(os.path.join(UBC, "Hairstyles", "Rigged", hp + ".gltf"))
+            harm = [o for o in hn if o.type == "ARMATURE"]
+            for o in hn:
+                if o.type == "MESH":
+                    o.parent = arm
+                    for md in o.modifiers:
+                        if md.type == "ARMATURE":
+                            md.object = arm
+                    if not any(md.type == "ARMATURE" for md in o.modifiers):
+                        md = o.modifiers.new("arm", "ARMATURE")
+                        md.object = arm
+                    meshes.append(o)
+            for h in harm:
+                bpy.data.objects.remove(h, do_unlink=True)
+    if outfit:
+        for o in meshes:
+            for sl in o.material_slots:
+                m = sl.material
+                if m and "Superhero" in m.name and m.use_nodes:
+                    m = m.copy()
+                    sl.material = m
+                    _dress(m, outfit)
+    if hair_color:
+        for o in meshes:
+            for sl in o.material_slots:
+                m = sl.material
+                if m and "Hair" in m.name and m.use_nodes:
+                    m = m.copy()
+                    sl.material = m
+                    b = m.node_tree.nodes.get("Principled BSDF")
+                    if b and b.inputs["Base Color"].is_linked:
+                        src = b.inputs["Base Color"].links[0].from_socket
+                        mix = m.node_tree.nodes.new("ShaderNodeMix")
+                        mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"
+                        mix.inputs["Factor"].default_value = 1.0
+                        m.node_tree.links.new(src, mix.inputs[6])
+                        mix.inputs[7].default_value = (*hair_color, 1)
+                        m.node_tree.links.new(mix.outputs[2], b.inputs["Base Color"])
+                    elif b:
+                        b.inputs["Base Color"].default_value = (*hair_color, 1)
+    ad = arm.animation_data or arm.animation_data_create()
+    for t in list(ad.nla_tracks):
+        ad.nla_tracks.remove(t)
+    ad.action = None
+    arm.location = loc
+    arm.rotation_mode = "XYZ"
+    arm.rotation_euler = (0, 0, math.radians(rot))
+    return arm
+
+
+def _dress(m, outfit):
+    """Paint clothes onto the base body by rest-pose height (Generated coords): shoes / trousers / shirt,
+    skin stays on head, hands and forearms. outfit = {"shirt": rgb, "pants": rgb, "shoes": rgb, "sleeve": 0.16, "dress": False}"""
+    nt = m.node_tree
+    b = nt.nodes.get("Principled BSDF")
+    for nm in nt.nodes:
+        if nm.type == "NORMAL_MAP":
+            nm.inputs["Strength"].default_value = 0.35
+    skin = b.inputs["Base Color"].links[0].from_socket if b.inputs["Base Color"].is_linked else None
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+
+    def lt(sock, v):
+        n = nt.nodes.new("ShaderNodeMath"); n.operation = "LESS_THAN"
+        nt.links.new(sock, n.inputs[0]); n.inputs[1].default_value = v
+        return n.outputs[0]
+
+    def gt(sock, v):
+        n = nt.nodes.new("ShaderNodeMath"); n.operation = "GREATER_THAN"
+        nt.links.new(sock, n.inputs[0]); n.inputs[1].default_value = v
+        return n.outputs[0]
+
+    def mul(a, b_):
+        n = nt.nodes.new("ShaderNodeMath"); n.operation = "MULTIPLY"
+        nt.links.new(a, n.inputs[0]); nt.links.new(b_, n.inputs[1])
+        return n.outputs[0]
+
+    def mix(fac, a, col):
+        n = nt.nodes.new("ShaderNodeMix"); n.data_type = "RGBA"
+        nt.links.new(fac, n.inputs["Factor"])
+        if hasattr(a, "node"):
+            nt.links.new(a, n.inputs[6])
+        else:
+            n.inputs[6].default_value = a
+        n.inputs[7].default_value = (*col, 1)
+        return n.outputs[2]
+
+    x = sep.outputs[0]; z = sep.outputs[2]
+    ax = nt.nodes.new("ShaderNodeMath"); ax.operation = "SUBTRACT"; nt.links.new(x, ax.inputs[0]); ax.inputs[1].default_value = 0.5
+    ab = nt.nodes.new("ShaderNodeMath"); ab.operation = "ABSOLUTE"; nt.links.new(ax.outputs[0], ab.inputs[0])
+    sleeve = outfit.get("sleeve", 0.2)
+    top = outfit.get("neck", 0.845)
+    waist = outfit.get("waist", 0.52)
+    shirt = mul(mul(gt(z, waist), lt(z, top)), lt(ab.outputs[0], sleeve))
+    pants_lo = 0.30 if outfit.get("dress") else 0.045
+    pants = mul(gt(z, pants_lo), lt(z, waist + 0.001))
+    shoes = lt(z, 0.045)
+    c = skin if skin is not None else (0.6, 0.45, 0.35, 1)
+    c = mix(pants, c, outfit.get("shirt", (0.5, 0.5, 0.5)) if outfit.get("dress") else outfit.get("pants", (0.05, 0.06, 0.09)))
+    c = mix(shirt, c, outfit.get("shirt", (0.5, 0.5, 0.5)))
+    c = mix(shoes, c, outfit.get("shoes", (0.02, 0.02, 0.02)))
+    nt.links.new(c, b.inputs["Base Color"])
+    rough = nt.nodes.new("ShaderNodeMath"); rough.operation = "ADD"
+    nt.links.new(shirt, rough.inputs[0]); rough.inputs[1].default_value = 0.0
+    if b.inputs["Roughness"].is_linked:
+        pass
