@@ -1,0 +1,7 @@
+{"fix": [],
+ "text": [
+  {"t0": 0.0, "t1": 3.2, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 3.2, "text": "3:07 AM", "y": 500, "size": 90, "color": "FFFFFF"},
+  {"t0": 12.4, "t1": 17.6, "text": "1  RUN", "y": 280, "size": 140, "color": "FF3B3B"},
+  {"t0": 14.2, "t1": 17.6, "text": "2  HIDE", "y": 480, "size": 140, "color": "FFFFFF"}
+ ]}

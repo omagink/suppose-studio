@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Big,Montserrat,120,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1
+Style: Cap,DejaVu Sans,86,&H00FFFFFF,&H00FFFFFF,&H00141414,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.42,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}ROCK,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.42,0:00:00.94,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}PAPER!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.94,0:00:01.62,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}SCISSORS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.82,0:00:01.84,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}PICK{\c&HFFFFFF&\fscx100\fscy100} ONE IN
+Dialogue: 0,0:00:01.84,0:00:01.98,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}PICK {\c&H00D7FF&\fscx112\fscy112}ONE{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:01.98,0:00:02.08,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}PICK ONE {\c&H00D7FF&\fscx112\fscy112}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.08,0:00:02.20,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}YOUR{\c&HFFFFFF&\fscx100\fscy100} HEAD RIGHT
+Dialogue: 0,0:00:02.20,0:00:02.36,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}YOUR {\c&H00D7FF&\fscx112\fscy112}HEAD{\c&HFFFFFF&\fscx100\fscy100} RIGHT
+Dialogue: 0,0:00:02.36,0:00:02.54,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}YOUR HEAD {\c&H00D7FF&\fscx112\fscy112}RIGHT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.54,0:00:03.20,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}NOW.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.52,0:00:04.06,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THREE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.18,0:00:04.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}TWO,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.30,0:00:05.74,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}ONE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.76,0:00:06.40,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}SHOOT!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.52,0:00:08.26,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}PAPER!{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.26,0:00:08.38,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}IF{\c&HFFFFFF&\fscx100\fscy100} YOU PICKED
+Dialogue: 0,0:00:08.38,0:00:08.46,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}IF {\c&H00D7FF&\fscx112\fscy112}YOU{\c&HFFFFFF&\fscx100\fscy100} PICKED
+Dialogue: 0,0:00:08.46,0:00:08.64,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}IF YOU {\c&H00D7FF&\fscx112\fscy112}PICKED{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.64,0:00:09.28,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}SCISSORS,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.28,0:00:09.32,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}YOU{\c&HFFFFFF&\fscx100\fscy100} WIN.
+Dialogue: 0,0:00:09.32,0:00:09.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}YOU {\c&H00D7FF&\fscx112\fscy112}WIN.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.78,0:00:10.90,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}COMMENT{\c&HFFFFFF&\fscx100\fscy100} W OR
+Dialogue: 0,0:00:10.90,0:00:11.58,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}COMMENT {\c&H00D7FF&\fscx112\fscy112}W{\c&HFFFFFF&\fscx100\fscy100} OR
+Dialogue: 0,0:00:11.58,0:00:11.90,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}COMMENT W {\c&H00D7FF&\fscx112\fscy112}OR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.90,0:00:12.26,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}L,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.26,0:00:12.30,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}BE{\c&HFFFFFF&\fscx100\fscy100} HONEST.
+Dialogue: 0,0:00:12.30,0:00:12.98,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}BE {\c&H00D7FF&\fscx112\fscy112}HONEST.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:00.00,0:00:02.90,Big,,0,0,0,,{\pos(540,360)\fs120\c&H00AC3CFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}PICK ONE\NRIGHT NOW
+Dialogue: 2,0:00:03.52,0:00:04.15,Big,,0,0,0,,{\pos(540,600)\fs300\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}3
+Dialogue: 2,0:00:04.18,0:00:05.25,Big,,0,0,0,,{\pos(540,600)\fs300\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}2
+Dialogue: 2,0:00:05.30,0:00:05.75,Big,,0,0,0,,{\pos(540,600)\fs300\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}1
+Dialogue: 2,0:00:05.76,0:00:07.40,Big,,0,0,0,,{\pos(540,560)\fs200\c&H00FFC53E&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}SHOOT!
+Dialogue: 2,0:00:07.52,0:00:10.60,Big,,0,0,0,,{\pos(540,330)\fs150\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}PAPER
+Dialogue: 2,0:00:10.78,0:00:14.20,Big,,0,0,0,,{\pos(540,360)\fs160\c&H00AC3CFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}W or L?

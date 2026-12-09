@@ -1,0 +1,7 @@
+{"fix": [["2 a .m.", "2 AM."], ["people.", "peephole."]],
+ "text": [
+  {"t0": 0.0, "t1": 3.0, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 3.0, "text": "DON'T OPEN\nTHE DOOR", "y": 560, "size": 84, "color": "FFFFFF"},
+  {"t0": 11.1, "t1": 17.0, "text": "1  OPEN IT", "y": 280, "size": 120, "color": "FF3B3B"},
+  {"t0": 12.6, "t1": 17.0, "text": "2  POLICE", "y": 490, "size": 110, "color": "FFFFFF"}
+ ]}

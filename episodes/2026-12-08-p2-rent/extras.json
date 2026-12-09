@@ -1,0 +1,9 @@
+{"fix": [["Rant", "Rent"]],
+ "text": [
+  {"t0": 0.0, "t1": 2.4, "text": "RENT DUE\nTOMORROW", "y": 360, "size": 120, "color": "FF4B4B"},
+  {"t0": 2.47, "t1": 5.4, "text": "PAID IN MARCH", "y": 330, "size": 100, "color": "3CCF6E"},
+  {"t0": 5.45, "t1": 7.85, "text": "\"A LITTLE SHORT\"", "y": 330, "size": 100, "color": "FFC531"},
+  {"t0": 7.91, "t1": 10.5, "text": "LIVES AT HIS GF'S", "y": 330, "size": 96, "color": "3F8CFF"},
+  {"t0": 10.56, "t1": 12.55, "text": "CRYING", "y": 330, "size": 120, "color": "FF5FA8"},
+  {"t0": 12.61, "t1": 16.0, "text": "TAG THEM", "y": 330, "size": 130, "color": "FFFFFF"}
+ ]}

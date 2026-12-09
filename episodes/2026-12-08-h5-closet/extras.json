@@ -1,0 +1,7 @@
+{"fix": [["when he fell", "when you fell"]],
+ "text": [
+  {"t0": 0.0, "t1": 2.7, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 2.7, "text": "THE CLOSET", "y": 500, "size": 90, "color": "FFFFFF"},
+  {"t0": 8.85, "t1": 13.6, "text": "1  BLANKET", "y": 280, "size": 120, "color": "FF3B3B"},
+  {"t0": 10.6, "t1": 13.6, "text": "2  LIGHT ON", "y": 480, "size": 120, "color": "FFFFFF"}
+ ]}

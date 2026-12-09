@@ -1,0 +1,7 @@
+{speed=1.05} Your closet door was closed when you fell asleep.
+[beat 0.3]
+{speed=0.95 vol=0.85} Now it's open. Just a little. [sigh]
+[beat 0.3]
+{speed=1.0} And something in the dark... is breathing with you.
+[beat 0.3]
+{speed=1.1} One, pull the blanket over your head. Two, turn on the light.

@@ -1,0 +1,9 @@
+{speed=1.0} "Happy anniversary," she says. "Seven years."
+[beat 0.3]
+{speed=0.95 vol=0.85} You've never seen this woman before in your life.
+[beat 0.3]
+{speed=1.05} She knows your name. Your mom's name. The scar on your hand.
+[beat 0.3]
+{speed=1.0} And every photo on the wall... has her in it. [gasp]
+[beat 0.3]
+{speed=1.1} One, play along. Two, ask who she is. Part two depends on you.

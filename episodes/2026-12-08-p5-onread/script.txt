@@ -1,0 +1,9 @@
+{speed=1.05} She left you on read... for three days. [sigh]
+[beat 0.3]
+{speed=1.05} Now it's two A.M., and she just posted a story.
+[beat 0.3]
+{speed=1.0} Your thumb is already on reply...
+[beat 0.4]
+{speed=1.1} One, reply to her story. Two, leave her on read back.
+[beat 0.2]
+{speed=1.1} Comment one or two.

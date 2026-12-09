@@ -1,0 +1,8 @@
+{"fix": [["moving, huh?", "moving."]],
+ "text": [
+  {"t0": 0.0, "t1": 2.7, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 2.7, "text": "THE MIRROR", "y": 500, "size": 90, "color": "FFFFFF"},
+  {"t0": 9.45, "t1": 10.4, "text": "IT DOESN'T.", "y": 400, "size": 110, "color": "FF3B3B"},
+  {"t0": 10.49, "t1": 15.6, "text": "1  RUN", "y": 280, "size": 140, "color": "FF3B3B"},
+  {"t0": 11.6, "t1": 15.6, "text": "2  BREAK IT", "y": 480, "size": 120, "color": "FFFFFF"}
+ ]}

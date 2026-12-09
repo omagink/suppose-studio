@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Big,Montserrat,120,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1
+Style: Cap,DejaVu Sans,86,&H00FFFFFF,&H00FFFFFF,&H00141414,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.16,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}IT'S{\c&HFFFFFF&\fscx100\fscy100} 3 AM.
+Dialogue: 0,0:00:00.16,0:00:01.22,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}IT'S {\c&H00D7FF&\fscx112\fscy112}3 AM.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.24,0:00:01.32,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}AND{\c&HFFFFFF&\fscx100\fscy100} SOMEONE IS
+Dialogue: 0,0:00:01.32,0:00:01.62,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}AND {\c&H00D7FF&\fscx112\fscy112}SOMEONE{\c&HFFFFFF&\fscx100\fscy100} IS
+Dialogue: 0,0:00:01.62,0:00:01.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}AND SOMEONE {\c&H00D7FF&\fscx112\fscy112}IS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.92,0:00:02.22,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}STANDING{\c&HFFFFFF&\fscx100\fscy100} IN YOUR
+Dialogue: 0,0:00:02.22,0:00:02.52,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}STANDING {\c&H00D7FF&\fscx112\fscy112}IN{\c&HFFFFFF&\fscx100\fscy100} YOUR
+Dialogue: 0,0:00:02.52,0:00:02.64,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}STANDING IN {\c&H00D7FF&\fscx112\fscy112}YOUR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.64,0:00:03.36,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}KITCHEN.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.78,0:00:03.80,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}YOU{\c&HFFFFFF&\fscx100\fscy100} LIVE ALONE.
+Dialogue: 0,0:00:03.80,0:00:03.96,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}YOU {\c&H00D7FF&\fscx112\fscy112}LIVE{\c&HFFFFFF&\fscx100\fscy100} ALONE.
+Dialogue: 0,0:00:03.96,0:00:04.70,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}YOU LIVE {\c&H00D7FF&\fscx112\fscy112}ALONE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.78,0:00:05.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THEY{\c&HFFFFFF&\fscx100\fscy100} HAVEN'T MOVED IN
+Dialogue: 0,0:00:05.92,0:00:06.26,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THEY {\c&H00D7FF&\fscx112\fscy112}HAVEN'T MOVED{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:06.26,0:00:06.54,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THEY HAVEN'T MOVED {\c&H00D7FF&\fscx112\fscy112}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.54,0:00:06.76,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}10{\c&HFFFFFF&\fscx100\fscy100} MINUTES,
+Dialogue: 0,0:00:06.76,0:00:07.30,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}10 {\c&H00D7FF&\fscx112\fscy112}MINUTES,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.30,0:00:07.54,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}JUST{\c&HFFFFFF&\fscx100\fscy100} FACING THE
+Dialogue: 0,0:00:07.54,0:00:07.88,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}JUST {\c&H00D7FF&\fscx112\fscy112}FACING{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:07.88,0:00:08.14,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}JUST FACING {\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.14,0:00:08.80,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}WALL,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.18,0:00:09.30,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THEN{\c&HFFFFFF&\fscx100\fscy100} THE FLOOR
+Dialogue: 0,0:00:09.30,0:00:09.42,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THEN {\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100} FLOOR
+Dialogue: 0,0:00:09.42,0:00:09.68,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THEN THE {\c&H00D7FF&\fscx112\fscy112}FLOOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.68,0:00:10.18,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}CREAKS{\c&HFFFFFF&\fscx100\fscy100} AND THEY
+Dialogue: 0,0:00:10.18,0:00:10.64,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}CREAKS {\c&H00D7FF&\fscx112\fscy112}AND{\c&HFFFFFF&\fscx100\fscy100} THEY
+Dialogue: 0,0:00:10.64,0:00:10.72,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}CREAKS AND {\c&H00D7FF&\fscx112\fscy112}THEY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.72,0:00:10.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}START{\c&HFFFFFF&\fscx100\fscy100} TO TURN
+Dialogue: 0,0:00:10.92,0:00:11.06,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}START {\c&H00D7FF&\fscx112\fscy112}TO{\c&HFFFFFF&\fscx100\fscy100} TURN
+Dialogue: 0,0:00:11.06,0:00:11.26,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}START TO {\c&H00D7FF&\fscx112\fscy112}TURN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.26,0:00:11.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}AROUND.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.06,0:00:14.04,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}1, RUN FOR THE DOOR.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.66,0:00:15.22,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}2, HIDE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.38,0:00:15.43,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}COMMENT{\c&HFFFFFF&\fscx100\fscy100} FAST.
+Dialogue: 0,0:00:15.38,0:00:16.06,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}COMMENT {\c&H00D7FF&\fscx112\fscy112}FAST.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:00.00,0:00:03.20,Big,,0,0,0,,{\pos(540,320)\fs192\c&H0031C5FF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}PART 1
+Dialogue: 2,0:00:00.00,0:00:03.20,Big,,0,0,0,,{\pos(540,500)\fs144\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}3:07 AM
+Dialogue: 2,0:00:12.40,0:00:17.60,Big,,0,0,0,,{\pos(540,280)\fs224\c&H003B3BFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}1  RUN
+Dialogue: 2,0:00:14.20,0:00:17.60,Big,,0,0,0,,{\pos(540,480)\fs207\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}2  HIDE

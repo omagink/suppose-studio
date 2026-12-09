@@ -1,0 +1,7 @@
+{"fix": [["Run home.", "1, run home."], ["Hide in the alley.", "2, hide in the alley."]],
+ "text": [
+  {"t0": 0.0, "t1": 3.0, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 3.0, "text": "DON'T LOOK BACK", "y": 500, "size": 90, "color": "FFFFFF"},
+  {"t0": 9.7, "t1": 15.5, "text": "1  RUN HOME", "y": 280, "size": 120, "color": "FF3B3B"},
+  {"t0": 11.0, "t1": 15.5, "text": "2  HIDE", "y": 480, "size": 130, "color": "FFFFFF"}
+ ]}

@@ -1,0 +1,9 @@
+{speed=1.05} Your reflection just moved... and you didn't.
+[beat 0.3]
+{speed=0.95 vol=0.85} You raise your hand. It raises its hand... a second too late.
+[beat 0.4]
+{speed=1.0} Then you stop moving. [sigh]
+[beat 0.3]
+{speed=1.1} It doesn't.
+[beat 0.3]
+{speed=1.1} One, run. Two, break the mirror. Part two depends on you.

@@ -1,0 +1,7 @@
+{speed=1.05} Every streetlight behind you is going out... one by one.
+[beat 0.3]
+{speed=1.0} Under the last one still on... someone is standing.
+[beat 0.3]
+{speed=1.0} The next light goes out. Now they're closer. [gasp]
+[beat 0.3]
+{speed=1.1} One, run home. Two, hide in the alley. Part two depends on you.

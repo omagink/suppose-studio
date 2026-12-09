@@ -1,0 +1,30 @@
+{
+ "duration": 13.103,
+ "lines": [
+  {
+   "text": "Rock, paper, scissors. Pick one in your head right now!",
+   "start": 0.0,
+   "end": 2.949
+  },
+  {
+   "text": "Three... two... one...",
+   "start": 3.499,
+   "end": 5.565
+  },
+  {
+   "text": "Shoot!",
+   "start": 5.815,
+   "end": 6.278
+  },
+  {
+   "text": "Paper! If you picked scissors, you win. [chuckle]",
+   "start": 7.728,
+   "end": 10.322
+  },
+  {
+   "text": "Comment W or L. Be honest.",
+   "start": 10.772,
+   "end": 12.853
+  }
+ ]
+}

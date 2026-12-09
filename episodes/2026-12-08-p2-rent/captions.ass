@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Big,Montserrat,120,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1
+Style: Cap,DejaVu Sans,86,&H00FFFFFF,&H00FFFFFF,&H00141414,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.18,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}RENT{\c&HFFFFFF&\fscx100\fscy100} IS DUE
+Dialogue: 0,0:00:00.18,0:00:00.32,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}RENT {\c&H00D7FF&\fscx112\fscy112}IS{\c&HFFFFFF&\fscx100\fscy100} DUE
+Dialogue: 0,0:00:00.32,0:00:00.48,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}RENT IS {\c&H00D7FF&\fscx112\fscy112}DUE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.48,0:00:01.12,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}TOMORROW.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.20,0:00:01.30,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}HERE'S{\c&HFFFFFF&\fscx100\fscy100} EVERY ROOMMATE,
+Dialogue: 0,0:00:01.30,0:00:01.56,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}HERE'S {\c&H00D7FF&\fscx112\fscy112}EVERY{\c&HFFFFFF&\fscx100\fscy100} ROOMMATE,
+Dialogue: 0,0:00:01.56,0:00:02.22,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}HERE'S EVERY {\c&H00D7FF&\fscx112\fscy112}ROOMMATE,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.40,0:00:02.58,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100} ONE WHO
+Dialogue: 0,0:00:02.58,0:00:02.74,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THE {\c&H00D7FF&\fscx112\fscy112}ONE{\c&HFFFFFF&\fscx100\fscy100} WHO
+Dialogue: 0,0:00:02.74,0:00:02.88,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THE ONE {\c&H00D7FF&\fscx112\fscy112}WHO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.88,0:00:03.16,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}ALREADY{\c&HFFFFFF&\fscx100\fscy100} PAID IN
+Dialogue: 0,0:00:03.16,0:00:03.60,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}ALREADY {\c&H00D7FF&\fscx112\fscy112}PAID{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:03.60,0:00:04.06,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}ALREADY PAID {\c&H00D7FF&\fscx112\fscy112}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.06,0:00:04.74,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}MARCH,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.78,0:00:04.88,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100} ONE WHO'S
+Dialogue: 0,0:00:04.88,0:00:05.70,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THE {\c&H00D7FF&\fscx112\fscy112}ONE{\c&HFFFFFF&\fscx100\fscy100} WHO'S
+Dialogue: 0,0:00:05.70,0:00:06.06,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THE ONE {\c&H00D7FF&\fscx112\fscy112}WHO'S{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.06,0:00:06.24,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}A{\c&HFFFFFF&\fscx100\fscy100} LITTLE SHORT
+Dialogue: 0,0:00:06.24,0:00:06.46,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}A {\c&H00D7FF&\fscx112\fscy112}LITTLE{\c&HFFFFFF&\fscx100\fscy100} SHORT
+Dialogue: 0,0:00:06.46,0:00:06.72,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}A LITTLE {\c&H00D7FF&\fscx112\fscy112}SHORT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.72,0:00:06.96,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THIS{\c&HFFFFFF&\fscx100\fscy100} MONTH,
+Dialogue: 0,0:00:06.96,0:00:07.64,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THIS {\c&H00D7FF&\fscx112\fscy112}MONTH,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.82,0:00:07.98,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100} ONE WHO
+Dialogue: 0,0:00:07.98,0:00:08.12,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THE {\c&H00D7FF&\fscx112\fscy112}ONE{\c&HFFFFFF&\fscx100\fscy100} WHO
+Dialogue: 0,0:00:08.12,0:00:08.22,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}THE ONE {\c&H00D7FF&\fscx112\fscy112}WHO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.22,0:00:08.46,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}SUDDENLY{\c&HFFFFFF&\fscx100\fscy100} LIVES AT
+Dialogue: 0,0:00:08.46,0:00:08.78,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}SUDDENLY {\c&H00D7FF&\fscx112\fscy112}LIVES{\c&HFFFFFF&\fscx100\fscy100} AT
+Dialogue: 0,0:00:08.78,0:00:09.14,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}SUDDENLY LIVES {\c&H00D7FF&\fscx112\fscy112}AT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.14,0:00:09.26,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}HIS{\c&HFFFFFF&\fscx100\fscy100} GIRLFRIEND'S,
+Dialogue: 0,0:00:09.26,0:00:10.40,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}HIS {\c&H00D7FF&\fscx112\fscy112}GIRLFRIEND'S,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.62,0:00:10.66,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}AND{\c&HFFFFFF&\fscx100\fscy100} THE ONE
+Dialogue: 0,0:00:10.66,0:00:10.74,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}AND {\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100} ONE
+Dialogue: 0,0:00:10.74,0:00:10.88,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}AND THE {\c&H00D7FF&\fscx112\fscy112}ONE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.88,0:00:11.16,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}CRYING{\c&HFFFFFF&\fscx100\fscy100} ON THE
+Dialogue: 0,0:00:11.16,0:00:11.48,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}CRYING {\c&H00D7FF&\fscx112\fscy112}ON{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:11.48,0:00:11.56,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}CRYING ON {\c&H00D7FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.56,0:00:12.24,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}FLOOR.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.70,0:00:12.76,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}TAG{\c&HFFFFFF&\fscx100\fscy100} YOUR ROOMMATE.
+Dialogue: 0,0:00:12.76,0:00:12.98,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}TAG {\c&H00D7FF&\fscx112\fscy112}YOUR{\c&HFFFFFF&\fscx100\fscy100} ROOMMATE.
+Dialogue: 0,0:00:12.98,0:00:13.58,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}TAG YOUR {\c&H00D7FF&\fscx112\fscy112}ROOMMATE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.74,0:00:13.92,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}WHICH{\c&HFFFFFF&\fscx100\fscy100} ONE ARE
+Dialogue: 0,0:00:13.92,0:00:14.10,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}WHICH {\c&H00D7FF&\fscx112\fscy112}ONE{\c&HFFFFFF&\fscx100\fscy100} ARE
+Dialogue: 0,0:00:14.10,0:00:14.22,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}WHICH ONE {\c&H00D7FF&\fscx112\fscy112}ARE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.22,0:00:14.76,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}THEY?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:00.00,0:00:02.40,Big,,0,0,0,,{\pos(540,360)\fs120\c&H004B4BFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}RENT DUE\NTOMORROW
+Dialogue: 2,0:00:02.47,0:00:05.40,Big,,0,0,0,,{\pos(540,330)\fs100\c&H006ECF3C&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}PAID IN MARCH
+Dialogue: 2,0:00:05.45,0:00:07.85,Big,,0,0,0,,{\pos(540,330)\fs100\c&H0031C5FF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}"A LITTLE SHORT"
+Dialogue: 2,0:00:07.91,0:00:10.50,Big,,0,0,0,,{\pos(540,330)\fs96\c&H00FF8C3F&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}LIVES AT HIS GF'S
+Dialogue: 2,0:00:10.56,0:00:12.55,Big,,0,0,0,,{\pos(540,330)\fs120\c&H00A85FFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}CRYING
+Dialogue: 2,0:00:12.61,0:00:16.00,Big,,0,0,0,,{\pos(540,330)\fs130\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}TAG THEM

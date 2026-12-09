@@ -6,3 +6,5 @@ engine/build/
 engine/output/
 horror/node_modules/
 horror/out/
+episodes/**/visuals.mp4
+episodes/**/sheet/

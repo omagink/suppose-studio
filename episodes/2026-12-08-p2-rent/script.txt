@@ -1,0 +1,11 @@
+{speed=1.1} Rent is due tomorrow. Here's every roommate.
+[beat 0.2]
+{speed=1.1} The one who already paid... in March. [chuckle]
+[beat 0.2]
+{speed=1.1} The one who's "a little short this month."
+[beat 0.2]
+{speed=1.1} The one who suddenly lives at his girlfriend's.
+[beat 0.2]
+{speed=1.05} And the one crying on the floor.
+[beat 0.3]
+{speed=1.1} Tag your roommate. Which one are they?

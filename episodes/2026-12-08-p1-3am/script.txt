@@ -1,0 +1,9 @@
+{speed=1.05} It's three A.M... and someone is standing in your kitchen.
+[beat 0.3]
+{speed=0.95 vol=0.8} You live alone. [sigh]
+[beat 0.3]
+{speed=1.0} They haven't moved in ten minutes. Just... facing the wall.
+[beat 0.4]
+{speed=1.1} Then the floor creaks... and they start to turn around.
+[beat 0.5]
+{speed=1.1} One, run for the door. Two, hide. Comment fast.

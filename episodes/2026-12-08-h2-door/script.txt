@@ -1,0 +1,7 @@
+{speed=1.05} Two A.M. Someone is knocking on your front door.
+[beat 0.3]
+{speed=0.95 vol=0.85} You look through the peephole. It's your neighbor... standing way too close.
+[beat 0.3]
+{speed=1.0} But he texted you an hour ago. He's out of town. [gasp]
+[beat 0.3]
+{speed=1.1} One, open the door. Two, call the police. Part two depends on you.

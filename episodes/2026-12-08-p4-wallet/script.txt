@@ -1,0 +1,9 @@
+{speed=1.1} A stranger just dropped five hundred dollars... right in front of you.
+[beat 0.3]
+{speed=1.0} Nobody saw it. Not one person.
+[beat 0.3]
+{speed=1.05} He's already turning the corner.
+[beat 0.4]
+{speed=1.1} One, you chase him and give it back. Two, it's yours now.
+[beat 0.2]
+{speed=1.1} Be honest. Comment one or two.

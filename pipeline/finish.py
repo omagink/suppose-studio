@@ -24,7 +24,7 @@ def main():
     p = lambda f: os.path.join(a.ep, f)
 
     inputs = ["-i", a.visuals, "-i", p("narration.wav"), "-i", p("bed.wav")]
-    fc = ["[1]apad=pad_dur=1.2,asplit=2[nar][key]", "[2]volume=0.16[bed]",
+    fc = ["[1]apad=pad_dur=1.2,asplit=2[nar][key]", f"[2]volume={os.environ.get('BED_VOL', '0.16')}[bed]",
           "[bed][key]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck]"]
     mix = ["[nar]", "[duck]"]
     if a.sfx:

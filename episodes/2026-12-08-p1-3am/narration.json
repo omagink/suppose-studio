@@ -1,0 +1,30 @@
+{
+ "duration": 16.266,
+ "lines": [
+  {
+   "text": "It's three A.M... and someone is standing in your kitchen.",
+   "start": 0.0,
+   "end": 3.141
+  },
+  {
+   "text": "You live alone. [sigh]",
+   "start": 3.691,
+   "end": 5.287
+  },
+  {
+   "text": "They haven't moved in ten minutes. Just... facing the wall.",
+   "start": 5.837,
+   "end": 8.573
+  },
+  {
+   "text": "Then the floor creaks... and they start to turn around.",
+   "start": 9.223,
+   "end": 11.752
+  },
+  {
+   "text": "One, run for the door. Two, hide. Comment fast.",
+   "start": 12.502,
+   "end": 16.016
+  }
+ ]
+}

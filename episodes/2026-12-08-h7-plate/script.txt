@@ -1,0 +1,9 @@
+{speed=1.05} Your mom just set the table for four.
+[beat 0.3]
+{speed=0.95 vol=0.85} There are only three of you.
+[beat 0.3]
+{speed=1.0} She puts food on the fourth plate... and smiles at the empty chair. [sigh]
+[beat 0.3]
+{speed=1.0} Then she says, "Don't be rude. Say hi to your brother."
+[beat 0.3]
+{speed=1.1} You don't have a brother. One, say hi. Two, ask her who. Comment now.

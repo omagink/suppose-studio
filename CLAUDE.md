@@ -191,3 +191,19 @@ Free path to a premium look (no paid tools without asking):
 - Judge the premium look against the old one at 24 h (views + 3-second skip rate). If it wins, move the
   winning series to the new pipeline.
 - Higgsfield (AI video) would be a bigger jump but costs money: only if the owner approves a plan.
+
+## PREMIUM 3D PIPELINE (built 2026-12-08) - first-person horror "PART 1" stories
+Owner reference: @paralisisaldormir (747K, first-person 3D horror, "PARTE 1/2/3" titles, 744K-2.2M views).
+- Assets: `bash assets/blender/fetch_assets.sh` (CC0 Quaternius: UAL1 animated mannequin with 120 clips,
+  house interior / street / buildings / animals packs) -> ~/.suppose/cc0. Licences: assets/LICENSES.md.
+- Toolkit: assets/blender/prem.py (characters + NLA clips, CC0 props, lights, cameras, Cycles settings).
+  Scenes: assets/blender/scenes/s_*.py  (`python s_x.py -- <episode_dir> <frames_dir> [--preview]`).
+  Always run --preview (4-6 stills) and LOOK before the full render. Renders every 2nd frame at 432x768,
+  8 samples + OIDN (~8-12 s/frame on 2 CPUs; a 16 s video ~45 min).
+- Audio: pipeline/voice.py + captions.py + music.py bed (build_audio.py's lipsync step fails without
+  rhubarb; not needed for 3D). SFX: pipeline/horror_sfx.py synthesizes knock/creak/heartbeat/hit/drone/...
+- Text: episodes/<slug>/extras.json -> `python pipeline/recap.py episodes/<slug>` fixes Whisper words and adds
+  big titles ("PART 1" + story name for 3 s, then the 1/2 choice). Then
+  `bash assets/blender/finish_premium.sh episodes/<slug> <frames_dir> out.mp4` (interpolate, mix, burn, QA,
+  12-frame sheet in episodes/<slug>/sheet.jpg - look at it).
+- Series rule: each story gets a Part 2 decided by the 1/2 vote, same set + same look.

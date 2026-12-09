@@ -1,0 +1,8 @@
+{speed=1.15} Rock, paper, scissors. Pick one in your head right now!
+[beat 0.3]
+{speed=1.0} Three... two... one...
+{speed=1.2} Shoot!
+[beat 1.2]
+{speed=1.1} Paper! If you picked scissors, you win. [chuckle]
+[beat 0.2]
+{speed=1.1} Comment W or L. Be honest.
