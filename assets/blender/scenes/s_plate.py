@@ -49,18 +49,20 @@ for fr, a in [(sit_mom, 0), (sit_mom + 20, -40), (s[3] - 4, -40), (s[3] + 10, 0)
     hb.rotation_euler = (0, 0, math.radians(a))
     hb.keyframe_insert("rotation_euler", frame=fr)
 # the empty chair slides out by itself at the end
-P.keyloc(empty_chair, [(s[4] + 20, (-0.85, 1.6, 0)), (s[4] + 45, (-1.08, 1.55, 0))])
+P.keyloc(empty_chair, [(s[4] + 20, (-0.85, 1.6, 0)), (s[4] + 60, (-1.0, 1.52, 0))])
+P.keyrot(empty_chair, [(s[4] + 20, math.degrees(empty_chair.rotation_euler[2])), (s[4] + 60, math.degrees(empty_chair.rotation_euler[2]) - 28)])
 
 P.cut_camera([
     (1, (0.25, 0.4, 1.25), (-0.3, 2.2, 0.95), 32, (0.2, 0.55, 1.25), s[1], (-0.3, 2.2, 1.0), 34),
     (s[1], (0.0, -0.4, 1.5), (0, 1.8, 0.85), 18, (0.0, -0.2, 1.48), s[2], (0, 1.8, 0.85), 19),
     (s[2], (-0.25, 1.05, 1.1), (-0.45, 1.6, 0.78), 40, (-0.2, 1.15, 1.05), s[2] + 40, (-0.45, 1.6, 0.8), 44),
     (s[2] + 40, (0.1, 0.45, 1.2), (0, 2.32, 1.05), 40, (0.08, 0.6, 1.2), s[4], (0, 2.32, 1.1), 44),
-    (s[4], (0.35, 0.5, 1.2), (-0.85, 1.6, 0.75), 30, (0.1, 0.95, 1.15), END + 1, (-0.95, 1.6, 0.75), 38),
+    # payoff: wide on the table, mom tilting her head at the empty chair as it slides out by itself
+    (s[4], (0.86, 0.38, 1.45), (-0.40, 1.98, 0.95), 20, (0.85, 0.40, 1.45), END + 1, (-0.40, 1.98, 0.95), 20),
 ])
 P.setup_render(out, END, preview=preview)
 bpy.context.scene.view_settings.exposure = 0.3
 if preview:
-    P.render_frames(out, [1, s[1] + 20, s[2] + 20, s[3] + 20, END - 5])
+    P.render_frames(out, [s[4] + 10, s[4] + 60, END - 1] if os.environ.get('PV_END') else [1, s[1] + 20, s[2] + 20, s[3] + 20, s[4] + 10, s[4] + 50, END - 5])
 else:
     P.render_frames(out)

@@ -1,17 +1,54 @@
-# Premium 3D batch (2026-12-08): first-person psychological horror, "PART 1" stories
-Made with the new free pipeline: CC0 Quaternius 3D models + Blender Cycles (assets/blender/), Chatterbox voice,
-synthesized SFX. Built after the owner's references (@paralisisaldormir first-person horror "PARTE 1/2/3";
-the Mirror series' everyday psychological horror). NOT POSTED yet: the owner reviews tonight.
-Each one ends on a 1/2 vote -> Part 2 is built from the winning choice (same set, same look).
+# Premium 3D batch: first-person psychological horror, "PART 1" stories
+Made with the free pipeline: CC0 Quaternius 3D models + Blender Cycles (assets/blender/), Chatterbox voice,
+synthesized SFX. References: @paralisisaldormir first-person horror "PARTE 1/2/3"; the Mirror series' everyday
+psychological horror. NOT POSTED. Each ends on a 1/2 vote; Part 2 scripts for both outcomes are in content/plan.md.
 
-| File | Story | Length |
-|---|---|---|
-| part1-seven-years-faces.mp4 (REAL FACES - preferred) | "Happy anniversary. Seven years." You have never seen her before. | ~20 s |
-| part1-seven-years.mp4 | "Happy anniversary. Seven years." You've never seen her before. | ~20 s |
-| part1-the-fourth-plate.mp4 | Mom sets the table for four. There are only three of you. | ~18 s |
-| part1-the-mirror.mp4 | Your reflection moves a second too late. | ~16 s |
-| part1-dont-open-the-door.mp4 | 2 AM knock. The neighbor in the peephole is out of town. | ~17 s |
-| part1-3am-kitchen.mp4 | 3:07 AM. Someone is standing in your kitchen, facing the wall. | ~17.5 s |
+## 2026-12-09 overnight re-render (owner feedback: real FACES, NO music)
+All five stories re-rendered with real human characters (P.human, Quaternius Universal Base Characters, CC0)
+and a dark ambience bed only (pipeline/horror_sfx.py ambience, AMB_SUB=0.15) + the synthesized SFX. No music.
+Story, script, voice (michael_ref, same seeds) and on-screen text kept. **Use the `-faces` files.**
+
+| File (preferred) | Story | Who you see | Length | Score /100 |
+|---|---|---|---|---|
+| part1-seven-years-faces.mp4 | "Happy anniversary. Seven years." You've never seen her before. | her (red dress, long hair) | ~20 s | see below |
+| part1-the-fourth-plate-faces.mp4 | Mom sets the table for four. There are only three of you. | mom (blue top, buns) + dad (green, beard) | 18.3 s | 91 |
+| part1-the-mirror-faces.mp4 | Your reflection moves... and you didn't. | the reflection: a man in a navy shirt | 15.7 s | 91 |
+| part1-dont-open-the-door-faces.mp4 | 2 AM knock. The neighbor in the peephole is out of town. | the bearded neighbor, face lit in the fisheye peephole | 17.2 s | 90 |
+| part1-3am-kitchen-faces.mp4 | 3:07 AM. Someone is standing in your kitchen, facing the wall. | a woman in a long black nightgown, long black hair | ~17.5 s | see below |
+
+Older files (part1-*.mp4 without `-faces`) are the faceless 12-08 versions with the earlier audio: keep only for comparison.
+
+### What changed and why (frame checks)
+- **Clothes:** the base bodies have painted-on clothes. A tan top on mom read as skin in the first preview, so every
+  outfit now uses clearly non-skin colours, a crew neckline (`neck` 0.862 covers the shoulders) and a flattened
+  normal map under clothes so the sculpted muscles don't show through (prem._dress).
+- **3:07 AM:** a painted dress still read as a catsuit from behind, so she wears a real nightgown mesh (open cone
+  from waist to ankles, parented to the character; `hem` option added to _dress). The long-hair asset does not fit a
+  male head (bald top), so the figure stays a woman. Final shots re-aimed so the turn ends on her face, not her torso.
+- **Don't Open the Door:** the neighbor was a black silhouette in the peephole (backlit by the corridor tube); a
+  cold spot light outside the door now lights his face.
+- **The Mirror:** frame 1 used to be a man standing still while the line says "your reflection just moved". Now
+  frame 1 is a camera punch-in while the reflection starts reaching for the glass.
+- **The Fourth Plate:** the "PART 1" title sat on mom's face for 2 s, moved down onto the tabletop. The last 5 s
+  used to be an empty table with a tiny chair; now a wide shot holds mom (head tilted at the empty chair) and the
+  empty chair sliding out by itself, with the 1/2 vote over the ceiling.
+- **Seven Years:** the original narration could not be reproduced (old take's settings unknown), so it was
+  re-voiced. Seed 15 came out as "every fold along the wall" in Whisper; seed 17 is clean ("every photo on the
+  wall"). Captions, titles and SFX re-timed to the new take; scene re-rendered with faces.
+
+### Scores (hook 30, visuals 20, story 15, pacing 15, audio 10, originality 5, share 5; bar to post = 92, hook 27)
+- Fourth Plate 91: hook 27 (mom mid-action setting a 4th place + stakes line in 2 s), visuals 18 (faces lit, warm
+  consistent palette; tight painted clothes, small interpolation ghosting on fast arms), story 14, pacing 14,
+  audio 9, originality 5, share 4.
+- Mirror 91: hook 27 (punch-in + reflection moving in frame 1), visuals 18 (muscular base body, some ghosting on
+  the fast reach), story 14, pacing 14, audio 9, originality 5, share 4.
+- Door 90: hook 27 (door jolts with a knock in frame 1, "2 AM"), visuals 18 (peephole face is the money shot;
+  the under-door feet shot and the final door shot are dark and static-ish), story 14, pacing 13, audio 9,
+  originality 5, share 4.
+- Honest read: these are a clear step up from the faceless versions but by the strict rubric they land at 90-91,
+  just under the 92 posting bar. The gap is the base character bodies (superhero proportions, painted clothes).
+  The next quality step is real clothing meshes (CC0 Quaternius outfit packs) instead of painted clothes.
+  Owner decides which (if any) to post.
 
 ## Captions (Instagram, is_ai_generated: true)
 **Seven Years:** She says you've been married 7 years. You've never seen her before. 😶 Comment 1 (play along) or 2 (ask who she is). Part 2 depends on you. #horror #pov #psychologicalhorror #scary #animation #part1

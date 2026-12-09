@@ -52,8 +52,8 @@ else:
     me = P.character("reflection", P.hexc("#e6d9c8"), loc=(0, 2.35, 0), rot=0, joints=P.hexc("#7a6a58"), rough=0.3)
 late = max(30, F(L[1]["end"]) - s[1] - 30)
 P.act(me, [
-    ("Idle_Loop", 1, 0.8),
-    ("Idle_LookAround_Loop", 6, 0.7),
+    ("Spell_Simple_Enter", 1),          # reflection starts reaching for the glass on its own while the camera punches in
+    ("Idle_LookAround_Loop", 34, 0.7),
     ("Idle_Loop", s[1] - 10, 0.8),
     ("Spell_Simple_Enter", s[1] + late),
     ("Spell_Simple_Idle_Loop", s[1] + late + 30),
@@ -82,7 +82,8 @@ for fc in P.fcurves(rl.data):
 
 # first-person camera at your eye height, standing at the sink; slow drift in, flinch back on "it doesn't"
 P.camera([
-    (1, (0.05, -0.45, 1.62), (0, 2.35, 1.3), 28),
+    (1, (0.05, -0.75, 1.62), (0, 2.35, 1.3), 24),       # zoom-punch in over the first 8 frames
+    (9, (0.05, -0.42, 1.62), (0, 2.35, 1.3), 29),
     (s[1], (0.03, -0.2, 1.62), (0, 2.35, 1.35), 30),
     (s[3], (0.0, 0.1, 1.6), (0, 2.2, 1.5), 34),
     (s[3] + 8, (0.06, -0.2, 1.63), (0, 2.0, 1.52), 34),

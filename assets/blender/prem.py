@@ -442,6 +442,8 @@ STEP = int(os.environ.get("PREM_STEP", "2"))  # render every 2nd frame (15 fps),
 
 def render_frames(out_dir, frames_list=None):
     sc = bpy.context.scene
+    if os.environ.get("PV_FRAMES"):  # e.g. PV_FRAMES=1,21,45 renders just these (quick look at one shot)
+        frames_list = [int(x) for x in os.environ["PV_FRAMES"].split(",")]
     if frames_list is None:
         frames_list = range(sc.frame_start, sc.frame_end + 1, STEP)
     for f in frames_list:
