@@ -1,0 +1,15 @@
+{speed=0.95} "Happy anniversary," she says. "Seven years."
+[beat 0.4]
+{speed=0.9 vol=0.9} You've never seen this woman before in your life.
+[beat 0.3]
+{speed=0.95} She knows your name. Your mom's name. The scar on your hand.
+[beat 0.4]
+{speed=0.95} And every photo on the wall... has her in it. Right next to you.
+[beat 0.5]
+{speed=0.95} So you check your phone. Seven years of texts. All from her. [sigh]
+[beat 0.4]
+{speed=0.95} Then you scroll to the very first one... and look at the date.
+[beat 0.6]
+{speed=0.85} It's tomorrow.
+[beat 0.6]
+{speed=1.0} One, play along. Two, ask who she is. Part two depends on you.

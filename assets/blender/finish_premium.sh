@@ -7,7 +7,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$HERE/../.."
 PY=${PY:-/home/claude/cbenv/bin/python}
 bash "$HERE/frames2mp4.sh" "$FR" "$EP/visuals.mp4"
 SFX=""; [ -f "$EP/sfx.json" ] && SFX="--sfx $EP/sfx.json"
-BED_VOL=${BED_VOL:-0.35} $PY "$ROOT/pipeline/finish.py" "$EP" "$EP/visuals.mp4" "$OUT" $SFX
+LN_LRA=${LN_LRA:-20} BED_VOL=${BED_VOL:-0.22} $PY "$ROOT/pipeline/finish.py" "$EP" "$EP/visuals.mp4" "$OUT" $SFX || { bash "$HERE/fixloud.sh" "$OUT"; $PY "$ROOT/pipeline/qa.py" "$OUT"; }
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT")
 mkdir -p "$EP/sheet"
 for i in $(seq 0 11); do ffmpeg -v error -y -ss $(python3 -c "print(round($D*($i+0.5)/12,2))") -i "$OUT" -frames:v 1 -vf scale=270:480 "$EP/sheet/s$i.jpg"; done

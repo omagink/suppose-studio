@@ -127,7 +127,7 @@ def ambience(seconds, seed=1, out=None):
     """Dark horror bed with no melody: sub drone + air/room tone + slow swells + faint high whine."""
     r = np.random.default_rng(seed)
     tt = t(seconds)
-    sub = sum(np.sin(2 * np.pi * f * tt + r.random() * 6) for f in (36.7, 37.1, 55.0)) * 0.35
+    sub = sum(np.sin(2 * np.pi * f * tt + r.random() * 6) for f in (36.7, 37.1, 55.0)) * float(os.environ.get("AMB_SUB", "0.35"))
     room = lp(r.standard_normal(len(tt)), 400) * 0.5
     air = bp(r.standard_normal(len(tt)), 900, 3000) * 0.06
     swell = 0.55 + 0.45 * np.sin(2 * np.pi * 0.07 * tt + r.random() * 6)

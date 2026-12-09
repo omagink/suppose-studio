@@ -1,0 +1,11 @@
+{"fix": [],
+ "text": [
+  {"t0": 0.0, "t1": 3.5, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 3.5, "text": "SEVEN YEARS", "y": 500, "size": 90, "color": "FFFFFF"},
+  {"t0": 16.5, "t1": 19.0, "text": "7 YEARS OF TEXTS", "y": 330, "size": 90, "color": "FFFFFF"},
+  {"t0": 19.1, "t1": 23.3, "text": "FIRST MESSAGE", "y": 760, "size": 60, "color": "BFC8D8"},
+  {"t0": 21.6, "t1": 23.3, "text": "DEC 10, 2026", "y": 920, "size": 110, "color": "FF3B3B"},
+  {"t0": 23.36, "t1": 25.3, "text": "IT'S TOMORROW.", "y": 330, "size": 110, "color": "FF3B3B"},
+  {"t0": 25.34, "t1": 31.8, "text": "1  PLAY ALONG", "y": 280, "size": 110, "color": "FF3B3B"},
+  {"t0": 26.7, "t1": 31.8, "text": "2  ASK WHO", "y": 480, "size": 120, "color": "FFFFFF"}
+ ]}

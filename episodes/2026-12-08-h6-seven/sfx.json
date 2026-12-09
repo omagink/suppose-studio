@@ -1,3 +1,1 @@
-[{"t": 0.0, "name": "hit", "vol": 0.35}, {"t": 0.0, "name": "drone", "vol": 0.3}, {"t": 7.0, "name": "drone", "vol": 0.35},
- {"t": 3.4, "name": "hit", "vol": 0.45}, {"t": 6.7, "name": "heartbeat", "vol": 0.5}, {"t": 10.72, "name": "whoosh", "vol": 0.45},
- {"t": 12.2, "name": "hit", "vol": 0.6}, {"t": 13.67, "name": "heartbeat", "vol": 0.6}, {"t": 18.2, "name": "hit", "vol": 0.45}]
+[{"t": 0.0, "name": "hit", "vol": 0.35}, {"t": 3.4, "name": "hit", "vol": 0.45}, {"t": 6.7, "name": "heartbeat", "vol": 0.5}, {"t": 10.72, "name": "whoosh", "vol": 0.45}, {"t": 12.2, "name": "hit", "vol": 0.6}, {"t": 13.67, "name": "heartbeat", "vol": 0.6}, {"t": 18.2, "name": "hit", "vol": 0.45}]

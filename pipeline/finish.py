@@ -39,7 +39,7 @@ def main():
             fc.append(f"[{idx}]volume={c.get('vol', 0.5)},adelay={ms}|{ms}[s{i}]")
             mix.append(f"[s{i}]")
     fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:duration=first:normalize=0,"
-              "loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=0.82:level=false,aresample=48000[a]")
+              f"loudnorm=I=-14:TP=-1.5:LRA={os.environ.get('LN_LRA', '9')},alimiter=limit=0.82:level=false,aresample=48000[a]")
     vf = "scale=1080:1920:flags=lanczos,fps=30,format=yuv420p"
     if not a.no_captions and os.path.exists(p("captions.ass")):
         vf += f",ass={p('captions.ass')}"

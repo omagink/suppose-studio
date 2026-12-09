@@ -1,0 +1,4 @@
+[{"t": 0.0, "name": "hit", "vol": 0.3}, {"t": 3.58, "name": "hit", "vol": 0.35}, {"t": 6.8, "name": "heartbeat", "vol": 0.4},
+ {"t": 11.25, "name": "whoosh", "vol": 0.35}, {"t": 13.6, "name": "hit", "vol": 0.4}, {"t": 15.6, "name": "flick", "vol": 0.25},
+ {"t": 19.3, "name": "flick", "vol": 0.2}, {"t": 21.6, "name": "heartbeat", "vol": 0.5}, {"t": 23.36, "name": "hit", "vol": 0.65},
+ {"t": 23.4, "name": "static", "vol": 0.25}, {"t": 25.4, "name": "heartbeat", "vol": 0.45}, {"t": 30.0, "name": "hit", "vol": 0.35}]

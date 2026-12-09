@@ -1,4 +1,1 @@
-[{"t": 0.0, "name": "hit", "vol": 0.55}, {"t": 0.0, "name": "drone", "vol": 0.45}, {"t": 6.0, "name": "drone", "vol": 0.35},
- {"t": 0.15, "name": "flick", "vol": 0.3}, {"t": 0.9, "name": "flick", "vol": 0.25}, {"t": 2.1, "name": "flick", "vol": 0.25},
- {"t": 9.6, "name": "creak", "vol": 0.6}, {"t": 10.2, "name": "heartbeat", "vol": 0.7}, {"t": 11.9, "name": "hit", "vol": 0.6},
- {"t": 12.5, "name": "heartbeat", "vol": 0.6}, {"t": 15.9, "name": "hit", "vol": 0.5}]
+[{"t": 0.0, "name": "hit", "vol": 0.55}, {"t": 0.15, "name": "flick", "vol": 0.3}, {"t": 0.9, "name": "flick", "vol": 0.25}, {"t": 2.1, "name": "flick", "vol": 0.25}, {"t": 9.6, "name": "creak", "vol": 0.6}, {"t": 10.2, "name": "heartbeat", "vol": 0.7}, {"t": 11.9, "name": "hit", "vol": 0.6}, {"t": 12.5, "name": "heartbeat", "vol": 0.6}, {"t": 15.9, "name": "hit", "vol": 0.5}]
