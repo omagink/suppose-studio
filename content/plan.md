@@ -1,3 +1,6 @@
+> 2026-12-09: GREG'S COUNTRY DISCONTINUED by the owner (low views). Do not post Greg Day 6 or make more Greg.
+> New anchor: premium first-person psychological horror (ready/premium/*-faces.mp4, Seven Years long cut).
+
 # Content plan (series state + posting order). Update after every run.
 
 ## Posting order (one per day at ~18:30 ET unless settings.md says more)

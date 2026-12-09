@@ -45,7 +45,7 @@ isn't a normal post.
    (media_views, media_reach, media_reel_avg_watch_time, media_reel_skip_rate, likes, comments,
    shares, saved) and YouTube views / subscribers_gained; append with `pipeline/log_post.py stats`.
    Pull IG `followers_count` and YT subscriber count for the report. Read new comments on the
-   latest Greg / series episode: viewer votes decide the next episode.
+   latest series episode: viewer votes decide the next episode.
 2. **Pick today's video** from `content/plan.md` (series first: 60% proven formats, 30% related
    experiments, 10% wild ideas). A running series must not skip a day it promised.
 3. **Script** `episodes/<date>-<slug>/script.txt` in the voice tag format (see below) and
@@ -83,7 +83,7 @@ isn't a normal post.
 Every 7 days add a weekly review to the report: views and follows per video by series, length
 and slot; what to stop, keep, try.
 
-## Vote-driven series (Greg, Roommates, Situationship)
+## Vote-driven series (premium horror parts, Roommates, Situationship)
 Part N+1 depends on the comments on part N, so build it in two layers: one shared body that
 does not depend on the vote, plus a short 4-8 s reveal opening for EACH option. When the vote
 closes (about 24 h after posting), count comments (case-insensitive; one vote per username;
@@ -101,7 +101,8 @@ Tags: [sigh] [laugh] [chuckle] [gasp] [groan] [sniff] [cough] [clear throat] [sh
 most one tag per line; listen-check by reading whisper's transcript in captions.words.json:
 if a line came out garbled, change the seed in meta.json and rebuild.
 
-## Greg's Country direction (owner, 2026-12-07) - READ BEFORE WRITING ANY GREG EPISODE
+## DISCONTINUED (owner, 2026-12-09): Greg's Country is cancelled. Never make or post Greg again (Day 6 in ready/ stays unposted).
+## (archive) Greg's Country direction (owner, 2026-12-07)
 Greg's Country must feel like a real country GROWING, bigger every episode. No more random side plots
 (casinos, villains, jails for their own sake). Every episode = one real-world nation problem + a vote on
 how to solve it + visible growth on screen (new buildings stay in every later episode).
@@ -121,7 +122,7 @@ characters, end on a 1-or-2 vote + one cheap comment ask (flag colours, name the
 The owner wants 3 posts/day and constant testing of new niches, styles and formats until something takes off.
 You are authorised to invent ideas yourself and to install any free tool the idea needs (3D renderers,
 Remotion/three.js, Blender, fonts, packages). Never spend money or sign up for paid services without asking.
-- Portfolio (keep 4-6 formats live): Greg's Country (proven) | Unknown Number horror POV (horror/) |
+- Portfolio (keep 4-6 formats live): PREMIUM first-person psychological horror "PART 1/2" stories (ready/premium/, the new anchor) | Unknown Number horror POV (horror/) |
   "In this town / in this country, ___" rule stories | Roommates / Situationship clay | share-bait one-shots |
   fresh experiments (new niches, new visual styles, POV, satisfying, mystery, "what would you do").
 - Every format gets 2-3 shots before judging. Judge at 24 h on Instagram views (and YouTube when uploaded):
@@ -133,7 +134,7 @@ Remotion/three.js, Blender, fonts, packages). Never spend money or sign up for p
 - Hook rule for every video: something moving + the stakes in the first 2 seconds; first-person "you" or a
   strange rule tends to win; end on a 1-or-2 choice or a "send this to..." ask.
 - YouTube: Windsor allows 1 upload/day. Priority for that slot: the best performer of the last 48 h, else
-  Greg. Every other YouTube-worthy video: log media_id "owner-manual-needed" and list it in the report
+  the newest premium horror part. Every other YouTube-worthy video: log media_id "owner-manual-needed" and list it in the report
   with its file link + title so the owner can upload it from his phone.
 - TikTok: connected (tiktok_organic, account _000ibFOLksYp1GSTrlhl9I-N7fTDniS4o5O) but AUTO-POSTING DOES NOT WORK:
   TikTok only pulls videos from domains verified for Windsor's app and refused raw.githubusercontent.com
@@ -141,8 +142,8 @@ Remotion/three.js, Blender, fonts, packages). Never spend money or sign up for p
   (file link + ready-to-paste caption). TikTok stats/comments can still be read via tiktok_organic.
 
 ## Content direction (from the 2026-12-06 audit)
-- Greg's Country (viewer-vote nation builder) gets the most comments: it is the anchor series
-  and must post on the day it promises.
+- Greg's Country was DISCONTINUED 2026-12-09 (low views). The anchor is now the premium first-person
+  psychological horror PART series; post a Part 2 the day after its Part 1 (vote decides).
 - Clay series on trial: Roommates (who's wrong?), Situationship (pick the text he sends).
 - Single explainers (toothpaste, sneeze) had the lowest skip rates: good for experiments.
 - The account mixes too many formats; favour 1-2 series so a follow has a clear promise.
