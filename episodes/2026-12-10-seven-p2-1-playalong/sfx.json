@@ -1,0 +1,3 @@
+[{"t": 0.0, "name": "hit", "vol": 0.3}, {"t": 0.05, "name": "whoosh", "vol": 0.3}, {"t": 3.75, "name": "flick", "vol": 0.3},
+ {"t": 6.84, "name": "hit", "vol": 0.45}, {"t": 7.9, "name": "heartbeat", "vol": 0.45}, {"t": 10.76, "name": "hit", "vol": 0.35},
+ {"t": 11.2, "name": "static", "vol": 0.15}, {"t": 13.62, "name": "hit", "vol": 0.55}, {"t": 16.6, "name": "heartbeat", "vol": 0.4}]

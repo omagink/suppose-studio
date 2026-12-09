@@ -1,0 +1,9 @@
+{speed=1.05} You play along... and she slides a box across the table.
+[beat 0.3]
+{speed=1.0} Inside is a key. And a note... in your handwriting. [gasp]
+[beat 0.4]
+{speed=0.95 vol=0.9} "Don't trust her. You've done this before."
+[beat 0.4]
+{speed=1.0 vol=0.85} She's still smiling. She watched you read it.
+[beat 0.3]
+{speed=1.1} One, open the basement. Two, ask what happened last year. Part three depends on you.

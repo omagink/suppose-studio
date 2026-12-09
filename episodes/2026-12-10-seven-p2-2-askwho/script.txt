@@ -1,0 +1,7 @@
+{speed=1.05} You ask her, "Who are you?"... and she laughs. Way too long.
+[beat 0.4]
+{speed=0.95 vol=0.9} "You always ask that," she says. "Every year." [sigh]
+[beat 0.4]
+{speed=1.0} Behind her, every photo on the wall turns around. At the same time.
+[beat 0.4]
+{speed=1.1} One, run for the door. Two, check the photos. Part three depends on you.

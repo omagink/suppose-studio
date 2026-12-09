@@ -71,3 +71,23 @@ Older files (part1-*.mp4 without `-faces`) are the faceless 12-08 versions with 
 - Someone is standing in my kitchen at 3 AM #shorts
 
 ## TikTok (owner posts manually): same as the Instagram captions, add #fyp
+
+## 2026-12-09 series run: Seven Years PART 1 posted (long cut) + PART 2 built for both vote outcomes
+Posted 12-09 ~15:30 ET: `part1-seven-years-long.mp4` (31.7 s, faces, the "first text is dated DEC 10, 2026 = tomorrow" twist,
+so it had to go out on 12-09). Vote 1 PLAY ALONG / 2 ASK WHO closes ~12-10 15:30 ET (IG + YouTube comments, one per username).
+Part 2 files (same set, FACES, deep narrator assets/voice/deep_ref.wav seed 21, ambience bed + synthesized SFX, no music;
+scene assets/blender/scenes/s_seven_p2.py with BRANCH=1|2; episodes/2026-12-10-seven-p2-*):
+| Winner | File | Length | Score | Next vote |
+|---|---|---|---|---|
+| 1 PLAY ALONG | part2-seven-years-1-play-along.mp4 | 19.9 s | 89 (hook 26, visuals 17, story 14, pacing 14, audio 9, orig 5, share 4) | 1 BASEMENT / 2 LAST YEAR |
+| 2 ASK WHO | part2-seven-years-2-ask-who.mp4 | 17.2 s | 90 (hook 26, visuals 18, story 14, pacing 14, audio 9, orig 5, share 4) | 1 RUN / 2 THE PHOTOS |
+Frame notes: (1) frame 1 = the gift box already sliding at you; open box top-down with a key + note; "DON'T TRUST HER." over
+the note; her smile close-up; wide vote shot. Weak spots: the key reads pale under the box light, the box is a plain primitive.
+(2) frame 1 = her laughing at you (head shaking), red rim light rises; all five photos spin to their dark backs at once on
+"turns around" (5 staggered clacks); wide vote shot with the blank frames. Weak spots: the close-up caption sits over her chin;
+the red light also tints the ceiling.
+Both are under the 92 bar by the strict rubric (same body/clothes ceiling as Part 1); Part 1 went out on the owner's
+premium-anchor instruction, so Part 2 follows the same call to keep the series promise.
+**Captions:** (1) She gave you a box. Inside: a key and a note in YOUR handwriting. "Don't trust her." 🗝️ Comment 1 (open the basement) or 2 (ask what happened last year). Part 3 depends on you. #horror #pov #psychologicalhorror #scary #animation #part2
+(2) You asked who she is. She laughed... "You always ask that. Every year." 🖼️ Comment 1 (run) or 2 (check the photos). Part 3 depends on you. #horror #pov #psychologicalhorror #scary #animation #part2
+**YouTube titles:** (1) She gave me a key and a note in my handwriting: don't trust her #shorts  (2) I asked my wife who she is. "You ask that every year." #shorts

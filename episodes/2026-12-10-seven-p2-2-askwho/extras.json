@@ -1,0 +1,8 @@
+{"fix": [["year,", "year."], ["behind", "Behind"]],
+ "text": [
+  {"t0": 0.0, "t1": 2.4, "text": "PART 2", "y": 320, "size": 120, "color": "FFC531"},
+  {"t0": 0.0, "t1": 2.4, "text": "SEVEN YEARS", "y": 500, "size": 90, "color": "FFFFFF"},
+  {"t0": 4.5, "t1": 7.3, "text": "\"EVERY YEAR.\"", "y": 330, "size": 110, "color": "FF3B3B"},
+  {"t0": 11.76, "t1": 17.5, "text": "1  RUN", "y": 280, "size": 120, "color": "FF3B3B"},
+  {"t0": 13.1, "t1": 17.5, "text": "2  THE PHOTOS", "y": 480, "size": 110, "color": "FFFFFF"}
+ ]}
