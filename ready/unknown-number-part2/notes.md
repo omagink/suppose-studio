@@ -34,3 +34,19 @@ Self-assessed score: **89/100, BELOW the 92 posting bar.** Hook 26, visuals 17, 
 What is good: both reveals open mid-action (sprint / the figure walking past the vents). The HIDE turn, with its face through the slats, is the strongest image. The body has a beat every ~2-3 s (buzz, punch in on RULE 3, pull back into the dark, eyes open, push in, choice cards).
 What keeps it under 92: the 17 s body is a phone on a black background. It is clean and readable, but visually thin next to the 3D reveals. The red eyes stay small until the last 3 s.
 Suggested fix before the 21:30 ET slot (about 15 min render, body only, 2D): show a dim 3D hallway or locker interior behind the phone, lit by the phone glow, and bring the eyes closer sooner (on "turns toward you"). If there's no time, the owner decides whether to post at 89 or skip, per the PICTURE-PERFECT rule.
+
+## 2026-12-08 ~18:00 ET (night run, early prep): BODY FIX DONE, files replaced (old versions are in git history)
+- H2Body now has a dim one-point-perspective school hallway behind the phone (lockers, dead ceiling lights, floor
+  reflection), lit only by the screen glow and parallaxing with the phone zoom (HallBG in horror/src/H2.tsx).
+- The eyes come closer much sooner: from "turns" they grow and drop toward the phone, with a black silhouette
+  (head + shoulders, rim-lit by the screen) looming right behind the phone through the vote cards.
+- Re-spliced onto the existing reveals (reveal = first 135 frames of the old RUN file / 147 of the old HIDE file).
+  QA PASS: RUN 21.7 s -15.2 LUFS; HIDE 22.1 s -15.3 LUFS. Checked a 15-frame sheet of RUN + qa stills.
+- New score: 91/100. Hook 26, visuals 19, story 15, pacing 14, audio 9, originality 5, share 3.
+  STILL NOT POSTABLE: the hook stays at 26/30 (needs >= 27), because the reveal openers are unchanged. RUN frame 1 is a very
+  dark red hallway with a small "YOU CHOSE: 1 RUN" chip, and the stakes line only comes at ~1.5 s.
+  Fix for the 12-09 run (reveal only, H2Run / H2Hide in horror/src/H2.tsx): brighter first frame plus a zoom punch and a sound hit
+  on frame 0, and a big stakes line by 1 s ("THE EXIT IS CHAINED" / "IT STOPPED AT YOUR LOCKER"). Then re-render the reveal and re-splice
+  with horror/out/H2Body.mp4 (not committed: re-render it with
+  `npx remotion render src/index.ts H2Body out/H2Body_silent.mp4 --concurrency=2 --muted`, which takes ~2 min, then mux h2/h2body_mix.wav).
+  Also add a share line to the caption ("send this to the friend who'd hide").

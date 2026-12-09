@@ -8,6 +8,7 @@
 
 | 12-08 | test 11:00 | Pick a Door #1 (POV choice horror, 18.7 s) | door 3 bangs in frame 1: "Three doors. Only one gets you out." | 671 @2h (skip 50.2%, avg 9.0 s / 18.7 s; 24 h read due 12-09 ~11:00 ET) | 5 | 0 | 0 | 1 | posted IG 18131869024856905 at ~11:00 ET; YouTube owner-manual-needed; TikTok manual |
 | 12-08 | series 15:30 | Greg D5 (stakes-first re-cut, 44 s) | "199 citizens. One house." crowd zoom-punch in frame 1 | (24 h read due 12-09 ~15:30 ET) | | | | | posted IG 18045356327641600 + YouTube 6cfs457nWo0; 2nd Greg strike would come from this read; TikTok manual |
+| 12-08 | night 19:30 | Situationship D2 (clay, stakes-first re-cut, 40 s, share-ask chip) | lock screen buzzing at camera with Maya's invite in frame 1: "Two hours on read. Then she asked him out." | (24 h read due 12-09 ~19:30 ET) | | | | | posted IG 18122726042127921; score 92 (hook 27); YouTube owner-manual-needed; TikTok manual. 2nd Situationship post (D1 was WATCH at ~1.5k) |
 Overnight reads 2026-12-08 00:48 ET are in analytics/overnight/2026-12-08.md. The day runs fill in the final 24 h numbers.
 
 ## 12-08 11:00 test-slot decision

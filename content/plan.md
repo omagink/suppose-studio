@@ -15,6 +15,13 @@ Splice: `python pipeline/splice.py out.mp4 engine/output/final/<reveal>.mp4 engi
 If a ready/ mp4 is missing (session ended before render), re-render: `cd engine && npm install && npx tsx tools/render.ts <topic> --out output/final/<topic>.mp4`
 (narration wavs and timelines are rebuilt by `REFINE=1 npx tsx tools/narrate.ts <topic> --keep`, synth_audio, music, mix as in engine/README.md).
 
+## 2026-12-08 19:30 night run (update)
+- POSTED Situationship Day 2 (stakes-first re-cut, engine topic sit2x, B version): IG 18122726042127921 at ~19:29 ET. YouTube owner-manual-needed, TikTok manual.
+  Vote A BRING FLOWERS / B SHOW UP LATE closes ~12-09 19:30 ET -> Day 3 (the date) is still to build, two-layer (reveal A / reveal B + date body).
+- Unknown Number Part 2 (due 12-09 19:30): BODY FIX DONE (hallway behind the phone, figure looms closer sooner), files replaced in ready/,
+  now 91. Hook still 26/30: the RUN/HIDE reveal openers need a brighter, punchier frame 1 + stakes line by 1 s (see its notes.md) before posting.
+- Roommates D2 still needs its stakes-first re-cut (same recipe as sit2x: cold open on the strongest body moment, then the vote reveal).
+
 ## 2026-12-08 15:30 series run (update)
 - POSTED Greg's Country Day 5 (stakes-first re-cut, topic greg5x): IG 18045356327641600, YouTube 6cfs457nWo0 (the day's auto upload). Day 4 vote final 3-3 -> 2 TAX.
   New vote: 1 APARTMENT TOWER / 2 TEN SMALL HOUSES + flag colours. Closes ~12-09 15:30 ET.
