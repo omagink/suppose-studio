@@ -50,3 +50,13 @@ Suggested fix before the 21:30 ET slot (about 15 min render, body only, 2D): sho
   with horror/out/H2Body.mp4 (not committed: re-render it with
   `npx remotion render src/index.ts H2Body out/H2Body_silent.mp4 --concurrency=2 --muted`, which takes ~2 min, then mux h2/h2body_mix.wav).
   Also add a share line to the caption ("send this to the friend who'd hide").
+
+## 2026-12-09 ~17:45 ET (night run): REVEAL HOOK FIX DONE -> 93/100, POSTABLE
+- Final vote recount (one per username): RUN 3 (IG john_is_here11, ri_badness8, flame_xx13) vs HIDE 2 (YT gboiyang4985, AzioHeaven). RUN wins.
+- H2Run (horror/src/H2.tsx): frame 0 is bright (ambient 0.75 -> 0.16 over 22 frames + a red light burst + 0.18 white flash),
+  1.22x zoom punch over 9 frames, second punch on the chained door; big stakes title "40 STEPS TO THE EXIT" from frame 1, then
+  "IT'S CHAINED." (red, 150 px, moved below the exit sign so it doesn't overlap). h2/mix.py: thud + low thud hit at 0.0 s.
+- Rebuilt: render H2Run (138 f, ~20 min) + h2a_mix.wav, first 135 frames + the old file from 4.5 s (the body), splice.py, qa.py PASS
+  21.6 s, -13.7 LUFS, peak -1.4 dBTP. Checked the 6 qa stills, a 12-frame sheet (sheet-run-v3.jpg) and the first 32 frames.
+- Score 93/100: hook 28, visuals 19, story 15, pacing 14, audio 9, originality 5, share 3.
+- Rewatch test: you need to know what's behind you after the chained door, and then which choice keeps you alive.

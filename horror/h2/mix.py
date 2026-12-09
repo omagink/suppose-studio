@@ -37,6 +37,7 @@ def breath(d, inhale, g):
 def run(c):
     put, fx, word = c["put"], c["fx"], c["word"]
     ch = word("ra", "chained")
+    put(fx, thud, 0.0, 1.1); put(fx, lp(thud, 160), 0.0, 1.0)   # 12-09 hook fix: sound hit on frame 0
     for k in range(int((ch - 0.2) / 0.27)): put(fx, lp(thud, 420), 0.02 + k * 0.27, 0.5)       # sprinting footsteps
     for k in range(6): put(fx, breath(0.22, k % 2 == 0, 0.12), 0.1 + k * 0.4)
     put(fx, thud, ch - 0.2, 1.0)                                                              # slam into the bar

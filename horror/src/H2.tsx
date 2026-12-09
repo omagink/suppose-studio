@@ -40,9 +40,9 @@ const Caption: React.FC<{ T: TL; f: number; top?: number }> = ({ T, f, top = 133
 };
 
 /* ---------------- dark school hallway (all lights dead, red emergency lights) ---------------- */
-const Hallway: React.FC<{ f: number; redOn: boolean }> = ({ f, redOn }) => (
+const Hallway: React.FC<{ f: number; redOn: boolean; amb?: number }> = ({ f, redOn, amb = 0.1 }) => (
   <>
-    <ambientLight intensity={0.1} color="#7f8bb0" />
+    <ambientLight intensity={amb} color="#7f8bb0" />
     <fog attach="fog" args={['#05060a', 3, 40]} />
     <color attach="background" args={['#020205']} />
     {[-6, -16, -27, -35].map((z) => <group key={z}>
@@ -98,7 +98,9 @@ const RunScene: React.FC = () => {
   const behind = f >= end + 20;
   return (
     <>
-      <Hallway f={f} redOn={redOn} />
+      {/* 12-09 hook fix: frame 0 is bright (emergency lights slam on), then settles into the dark */}
+      <Hallway f={f} redOn={redOn || f < 16} amb={interpolate(f, [0, 22], [0.75, 0.16], EO)} />
+      {f < 24 && <pointLight position={[0, 2.6, z - 4]} intensity={interpolate(f, [0, 24], [22, 0], EO)} distance={16} decay={1.2} color="#ff3a3a" />}
       <Chain f={f} rattle={f >= ch - 6 ? 1 : 0} />
       {/* when you turn around: it is standing in the hallway behind you */}
       <Figure z={-27} x={0} vis={behind && redOn ? 1 : 0} f={f} />
@@ -110,13 +112,20 @@ const RunScene: React.FC = () => {
 export const H2Run: React.FC = () => {
   const f = useCurrentFrame(); const { width, height } = useVideoConfig();
   const ch = wordAt(TA as TL, 'ra', 'chained');
-  const flash = interpolate(f, [ch - 7, ch - 6, ch - 5, ch - 2], [0, 0.12, 0.12, 0], EO);
+  const flash = interpolate(f, [ch - 7, ch - 6, ch - 5, ch - 2], [0, 0.12, 0.12, 0], EO) + interpolate(f, [0, 5], [0.18, 0], EO);
+  // zoom punch on frame 0, and a second smaller punch when you hit the chained door
+  const punch = interpolate(f, [0, 9], [1.22, 1], { ...EO, easing: Easing.out(Easing.cubic) }) + interpolate(f, [ch - 6, ch - 4, ch + 8], [0, 0.07, 0], EO);
+  const endF = Math.round((TA as TL).lines[0].end * FPS);
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <ThreeCanvas width={width} height={height} gl={{ antialias: true }}><RunScene /></ThreeCanvas>
+      <AbsoluteFill style={{ transform: `scale(${punch})` }}>
+        <ThreeCanvas width={width} height={height} gl={{ antialias: true }}><RunScene /></ThreeCanvas>
+      </AbsoluteFill>
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse 75% 60% at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.85) 100%)' }} />
       <AbsoluteFill style={{ background: '#fff', opacity: flash }} />
       <Pill f={f} text="YOU CHOSE: 1 RUN" col="#1d6cff" />
+      <Stakes f={f} a={1} b={ch - 6} text={<>40 STEPS TO THE <span style={{ color: '#3dff88' }}>EXIT</span></>} />
+      <Stakes f={f} a={ch - 6} b={endF + 14} text={<span style={{ color: '#ff2b45' }}>IT'S CHAINED.</span>} big />
       <Caption T={TA as TL} f={f} />
     </AbsoluteFill>
   );
@@ -172,6 +181,16 @@ export const H2Hide: React.FC = () => {
       <Pill f={f} text="YOU CHOSE: 2 HIDE" col="#e0203c" />
       <Caption T={TB as TL} f={f} />
     </AbsoluteFill>
+  );
+};
+
+const Stakes: React.FC<{ f: number; a: number; b: number; text: React.ReactNode; big?: boolean }> = ({ f, a, b, text, big }) => {
+  if (f < a || f >= b) return null;
+  const p = interpolate(f, [a, a + 6], [1.45, 1], { ...EO, easing: Easing.out(Easing.back(1.6)) });
+  const o = interpolate(f, [a, a + 2, b - 5, b], [0, 1, 1, 0], EO);
+  return (
+    <div style={{ position: 'absolute', top: big ? 600 : 390, width: '100%', textAlign: 'center', opacity: o, transform: `scale(${p})`, fontFamily: 'Anton, Impact, Arial Black, sans-serif',
+      fontSize: big ? 150 : 112, lineHeight: 1.05, color: '#fff', letterSpacing: 2, textShadow: '6px 6px 0 #000, -4px -4px 0 #000, 4px -4px 0 #000, -4px 4px 0 #000, 0 14px 40px rgba(0,0,0,0.9)' }}>{text}</div>
   );
 };
 
