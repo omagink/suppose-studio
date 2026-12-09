@@ -10,11 +10,11 @@ Story, script, voice (michael_ref, same seeds) and on-screen text kept. **Use th
 
 | File (preferred) | Story | Who you see | Length | Score /100 |
 |---|---|---|---|---|
-| part1-seven-years-faces.mp4 | "Happy anniversary. Seven years." You've never seen her before. | her (red dress, long hair) | ~20 s | see below |
+| part1-seven-years-faces.mp4 | "Happy anniversary. Seven years." You've never seen her before. | her (red dress, long hair) | 20.0 s | 91 |
 | part1-the-fourth-plate-faces.mp4 | Mom sets the table for four. There are only three of you. | mom (blue top, buns) + dad (green, beard) | 18.3 s | 91 |
 | part1-the-mirror-faces.mp4 | Your reflection moves... and you didn't. | the reflection: a man in a navy shirt | 15.7 s | 91 |
 | part1-dont-open-the-door-faces.mp4 | 2 AM knock. The neighbor in the peephole is out of town. | the bearded neighbor, face lit in the fisheye peephole | 17.2 s | 90 |
-| part1-3am-kitchen-faces.mp4 | 3:07 AM. Someone is standing in your kitchen, facing the wall. | a woman in a long black nightgown, long black hair | ~17.5 s | see below |
+| part1-3am-kitchen-faces.mp4 | 3:07 AM. Someone is standing in your kitchen, facing the wall. | a woman in a long black nightgown, long black hair | 17.5 s | 90 |
 
 Older files (part1-*.mp4 without `-faces`) are the faceless 12-08 versions with the earlier audio: keep only for comparison.
 
@@ -37,6 +37,12 @@ Older files (part1-*.mp4 without `-faces`) are the faceless 12-08 versions with 
   wall"). Captions, titles and SFX re-timed to the new take; scene re-rendered with faces.
 
 ### Scores (hook 30, visuals 20, story 15, pacing 15, audio 10, originality 5, share 5; bar to post = 92, hook 27)
+- Seven Years 91: hook 27 (her talking to you over candles, push-in, "Happy anniversary. Seven years." in 2 s),
+  visuals 18 (warm candlelit palette, her face carries every shot), story 15 (best story of the batch), pacing 13
+  (the long single-shot middle), audio 9, originality 5, share 4.
+- 3:07 AM 90: hook 27 (handheld push toward her back, flickering bulb + hit in frame 1), visuals 18 (the nightgown
+  reads; the red turn lands on her face), story 14, pacing 13 (~9 s of her facing the wall, camera keeps pushing),
+  audio 9, originality 5, share 4.
 - Fourth Plate 91: hook 27 (mom mid-action setting a 4th place + stakes line in 2 s), visuals 18 (faces lit, warm
   consistent palette; tight painted clothes, small interpolation ghosting on fast arms), story 14, pacing 14,
   audio 9, originality 5, share 4.
