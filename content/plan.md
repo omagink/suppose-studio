@@ -45,6 +45,15 @@ Unknown Number Part 2 -> 12-09 21:30 after the body fix (scored 89). Roommates D
 
 ## Greg Day 4 vote at 00:48 ET 12-08: tied 3-3 (1 HERO: YT Colorpinkhearts, xiaoyu4183, IMNEWGUY-V; 2 TAX: IG aspikodude25913, forever_jaden23, YT MaddoxStoll-w2q). Tie -> 2 (funnier) unless the recount changes it.
 
+## Votes counted 2026-12-09 03:30 ET (YouTube only, new since the 12-08 03:30 count; one per username; Windsor cache, comments carry no video id so the episode is inferred from the answer format + date)
+- No YouTube rows were "pending" in posts.csv, so the catch-up run uploaded nothing (pick-a-door and situationship-day2 are owner-manual-needed).
+- Greg Day 5 (1 APARTMENT TOWER / 2 TEN SMALL HOUSES), YouTube 12-09: 1 TOWER 2 (Colorpinkhearts, IronFalconWTM) vs 2 HOUSES 0. Add IG before the 15:30 close. No flag colours on YouTube yet.
+- Situationship Day 2 (A FLOWERS / B LATE): A 3 (I_LikeTaunt-c4u, Topher66, Colorpinkhearts) vs B 0. "A" votes on 12-09 suggest the owner uploaded Day 2 to YouTube: check and log its id.
+- Unknown Number Part 1 (1 RUN / 2 HIDE): +1 HIDE (AzioHeaven) -> YouTube total HIDE 2 (gboiyang4985, AzioHeaven) vs RUN 0. Recount IG before Part 2 (RUN led 3-1 combined at 00:48 ET 12-08).
+- Pick a Door #1: YouTube 1 vote for door 1 (Iaminyourwalls21, 12-08) -> owner seems to have uploaded it: check and log its id.
+- Roommates Day 1: +1 MASON (mejustdoingstuffyay, late) -> KAYLA 6 vs MASON 2; KAYLA stands.
+- New YouTube asks: doctor (MohzaynFebrian), swim in the lake again (IMNEWGUY-V, "since day one" - good fit for the Day 6 WATER episode).
+
 ## Votes counted 2026-12-08 03:30 ET (YouTube only, last 3 days, one per username; Windsor cached data, no video id in the comments table so episode is inferred from the comment text/date)
 - Greg Day 4 (1 HERO / 2 TAX), YouTube: 1 HERO 3 (Colorpinkhearts "1. Also day 3 of asking to be the lead hunter", xiaoyu4183 "1pls", IMNEWGUY-V "1 btw can i swim in the lake") vs 2 TAX 1 (MaddoxStoll-w2q). Add IG from the 00:48 tally (2 TAX: aspikodude25913, forever_jaden23) -> 3-3 tie overall; tie rule -> 2 TAX unless the IG recount changes it.
 - Unknown Number Part 1 (1 RUN / 2 HIDE), YouTube: 2 HIDE 1 (gboiyang4985 "Hide because you can run after") vs 1 RUN 0. Recount IG before posting Part 2 (RUN led 3-1 combined at 00:48 ET).
