@@ -3,6 +3,13 @@
 
 # Content plan (series state + posting order). Update after every run.
 
+## Premium horror PART series (anchor, 15:30 ET series slot)
+| Date | Video | Status |
+|---|---|---|
+| 2026-12-09 | Seven Years PART 1 (long cut, DEC 10 twist) | posted IG 17952656181067554 + YouTube 8lF6JjkFZKw (~15:26 ET); vote 1 PLAY ALONG / 2 ASK WHO |
+| 2026-12-10 | Seven Years PART 2 (winner of the vote, count ~15:30 ET) | built: ready/premium/part2-seven-years-1-play-along.mp4 / part2-seven-years-2-ask-who.mp4 (ties -> 2, the creepier option) |
+| 2026-12-11 | next Part 1 (The Fourth Plate, then Mirror / Door / 3:07 AM) or Seven Years Part 3 if Part 2 pops | ready/premium/*-faces.mp4 |
+
 ## Posting order (one per day at ~18:30 ET unless settings.md says more)
 | Date | Video | Source | Status |
 |---|---|---|---|
