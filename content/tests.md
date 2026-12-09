@@ -14,6 +14,16 @@ Overnight reads 2026-12-08 00:48 ET are in analytics/overnight/2026-12-08.md; 20
 ## 12-08 11:00 test-slot decision
 Pick a Door #1 was already built in ready/tests/ and meets the bar (92, hook 27/30; re-checked a 20-frame contact sheet this run: frame 1 mid-action, captions in the safe area, door-2 payoff lands; small blemish: the swinging bulb crosses the top header for ~0.5 s at 2 s). Rule: a built test that meets the bar gets posted, so it takes this slot. No format is in SCALE (best is ~1.5k). Next test built in this run: MYTH OR TRUE #1. Why: the explainers had our lowest skip rates, a quiz under 20 s should retain, and a MYTH/TRUE comment is a 1-or-2 choice that is cheap to repeat daily.
 
+## 12-09 11:00 test-slot decision
+Myth or True #1 (lightning) is built in ready/tests/ and meets the bar (93, hook 27/30; re-checked a 12-frame sheet this run), so it takes this slot.
+No format is in SCALE (best ~1.5k). YouTube: the one auto upload is left for the 15:30 premium horror Part 1 (priority rule: the 48 h best performers
+are already on YouTube via the owner, so the newest premium horror part is next); Myth #1 is owner-manual-needed.
+Built in this run: MYTH OR TRUE #2 (goldfish = MYTH), because #1 promises "answer tomorrow" and #2 must post 12-10 (2nd shot of the format).
+Changes vs #1 (from its fix list): second-person hook ("Your goldfish forgets you every three seconds") with a fish bonking the glass in frame 1;
+the clay tower returns in the teaser (penny off the Empire State Building) so the series gets a recurring character.
+Facts: Live Science goldfish-memory (Culum Brown: weeks, months, even years); Discover Wildlife ("at least three months", feeding-time lever);
+teaser answer for #3 = MYTH: Live Science 18832 / Scientific American (Louis Bloomfield: ~25 mph, "like being flicked in the forehead").
+
 ## Test queue (from content/research/2026-12-08.md)
 | Added | Format | Hook | Status |
 |---|---|---|---|
