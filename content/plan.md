@@ -1,6 +1,15 @@
 > 2026-12-09: GREG'S COUNTRY DISCONTINUED by the owner (low views). Do not post Greg Day 6 or make more Greg.
 > New anchor: premium first-person psychological horror (ready/premium/*-faces.mp4, Seven Years long cut).
 
+## Slot plan 2026-12-10 (morning report 07:15 ET; see analytics/reports/2026-12-10-morning.md)
+- NO auto YouTube upload left today (03:23 catch-up used it on Our Diner D1). Log every YouTube row today as owner-manual-needed,
+  except Our Diner Day 2 = "pending" (tomorrow's 03:23 catch-up uploads it).
+- 11:00 test: Myth or True #2 (ready/tests/2026-12-10-myth-or-true-2), promised by #1.
+- 15:30 series: Seven Years PART 2. IG + YT votes at 07:15 = 0-0 -> tie -> 2 ASK WHO -> ready/premium/part2-seven-years-2-ask-who-hook.mp4 (recount first).
+- 19:30 night: Our Diner Day 2 if the owner's VO is in episodes/2026-12-10-our-diner-day2/vo_elevenlabs.mp3 (IG vote 07:15: 1 BURGER 3 vs 2 SIGN 2;
+  draft script in the morning report); else The Fourth Plate PART 1 (ready/premium/part1-the-fourth-plate-faces-hook.mp4, 92) and Diner D2 goes out when the VO arrives.
+- Unknown Number Part 3 due 12-11 19:30 (IG vote 07:15: 2 TURN IT OFF 2 vs 1 THROW 0). Situationship D2 vote: A FLOWERS 9-0 (IG 6 + YT 3).
+
 # Content plan (series state + posting order). Update after every run.
 
 ## Premium horror PART series (anchor, 15:30 ET series slot)
