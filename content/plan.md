@@ -1,6 +1,39 @@
 > 2026-12-09: GREG'S COUNTRY DISCONTINUED by the owner (low views). Do not post Greg Day 6 or make more Greg.
 > New anchor: premium first-person psychological horror (ready/premium/*-faces.mp4, Seven Years long cut).
 
+## OUR DINER (focus series, daily) - state at 15:30 run 2026-12-10 (13:15 ET)
+- Day 2: NOT POSTED. No owner VO in the repo yet (expected: episodes/2026-12-10-our-diner-day2/vo_elevenlabs.mp3).
+  Visuals pre-built (ready/our-diner-day2/, both openers). Post as soon as the VO lands (15:30 or 19:30 run, or the next run after).
+- Day 1 vote, FINAL at 13:15 ET (one per username): 1 BURGER **5** (IG _2tink, sunlit.shayx, thehoodluv; YT RobertMartinez27-j7x, Iota-cirxia)
+  vs 2 SIGN **4** (IG harris_8th_, jackstauber.fan; YT PouriaGaming-g2w, NilabhRawat) -> BURGER opener, banner "56% OF YOU SAID".
+  The draft line says "Sixty percent"; if the owner records it that way, set the banner to match the real 56% and ask him to say
+  "More than half of you said..." (true at any final count above 50%).
+- Day 2 vote (when posted): 1 KEEP GRANDMA'S PRICES / 2 CHARGE WHAT IT'S WORTH. Re-hook: rent due in 4 DAYS.
+
+### OUR DINER DAY 3 - script for the owner to record (~40 s). Record BOTH openers + the shared body.
+Formula: stakes -> big question -> head fake (A, snap to B) -> re-hook. Numbers on screen (register, customers, % and the top
+comment) are filled in from real data at build time; the lines below avoid exact numbers so they stay true.
+**Opener 1 (KEEP PRICES won)** - on screen "XX% OF YOU SAID / KEEP GRANDMA'S PRICES" + real top comment:
+> "Most of you said... keep Grandma's prices. Ninety-nine cents stays. And by lunch... there's a line out the door."
+Visual: 99c on the board glows, door bell rings non-stop, line of customers stretches down the street (overhead map).
+**Opener 2 (CHARGE WHAT IT'S WORTH won)** - on screen "XX% OF YOU SAID / CHARGE WHAT IT'S WORTH" + real top comment:
+> "Most of you said... charge what it's worth. Nine dollars. He reads the new price... and we all wait for him to leave. [beat] He orders two."
+Visual (head fake): price flips 99c -> $9, he stands up and walks toward EXIT... snap: he turns back, holds up two fingers, register KA-CHING.
+**Shared body:**
+> "But here's the problem. It's just you. One grill, one pair of hands... and the tickets keep coming."
+> "Burgers burn. Coffee goes cold. Someone at table four has been waiting twenty minutes."
+> "So you put up a sign. Help wanted. And two people walk in."
+> "One: a real cook. Fast, clean... but he wants paid every single day, out of the register."
+> "Two: Grandma's old neighbor. She says she'll help for free... she just wants pie."
+> "Comment 1: hire the cook. 2: hire the neighbor."
+**Re-hook:**
+> "And the landlord just walked past the window... and he's counting the customers."
+Visual: tickets pile up on the rail (counter 3 -> 9), smoke puff from the grill, table-4 clock spins; HELP WANTED sign slaps on the
+window; two applicants side by side (cook: white hat + apron, arms crossed; neighbor: cardigan, holding a pie); choice cards
+1 THE COOK / 2 THE NEIGHBOR; re-hook: landlord silhouette passes the window, stops, taps his clipboard; rent sign drops 4 -> 3 DAYS.
+Why it works: no villain, one simple running-the-diner choice (hiring), a real trade-off (money vs. speed/charm), and the
+landlord watching raises the stakes without a side plot. Option 2 is the "funnier" pick for the tie rule.
+
 ## Slot plan 2026-12-10 (morning report 07:15 ET; see analytics/reports/2026-12-10-morning.md)
 - NO auto YouTube upload left today (03:23 catch-up used it on Our Diner D1). Log every YouTube row today as owner-manual-needed,
   except Our Diner Day 2 = "pending" (tomorrow's 03:23 catch-up uploads it).

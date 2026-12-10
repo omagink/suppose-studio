@@ -35,3 +35,7 @@ checked_at,media_id,age,views,likes,comments,shares,saves,avg_watch_s,skip_rate,
 2026-12-09T15:27-05:00,unavailable,24h,1338,19,0,1,1,9.6,50.2,unavailable,unavailable
 2026-12-09T15:27-05:00,unavailable,24h,157,2,1,0,0,9.7,50.0,unavailable,unavailable
 2026-12-10T10:58-05:00,18153333940563025,24h,224,1,0,0,0,10.2,0.419,unavailable,unavailable
+2026-12-10T13:11-05:00,17952656181067554,24h,152,1,0,0,0,5.7,0.528,unavailable,"Seven Years P1 IG, read at ~21.7h (series cancelled 12-10)"
+2026-12-10T13:11-05:00,18102288329466757,72h,605,17,5,0,1,15.3,0.382,unavailable,Greg D4 IG (discontinued)
+2026-12-10T13:11-05:00,18117355859151022,16h,1952,145,5,4,8,22.4,0.351,unavailable,Our Diner D1 IG; Windsor IG insights cache ~6h old
+2026-12-10T13:11-05:00,7INSy8BakkQ,13h,1188,33,4,unavailable,unavailable,unavailable,unavailable,unavailable,Our Diner D1 YouTube lifetime

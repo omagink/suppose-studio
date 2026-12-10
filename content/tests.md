@@ -44,3 +44,9 @@ YouTube: no auto upload left today (03:23 catch-up used it on Diner D1) -> owner
 | 12-09 | MYTH OR TRUE? #2 (goldfish answer + penny teaser, 22.2 s) | goldfish bonks the glass in frame 1: "Your goldfish forgets you every three seconds. Myth or true?" | POSTED 12-10 ~10:57 ET (IG 18134378071692326). LAST Myth or True (owner 12-10); no #3: the penny answer is in the caption |
 | 12-08 | ONE OF THEM IS LYING (clay whodunit, 20-25 s) | "Someone broke it. One of them is lying." | idea (on hold: owner FOCUS 12-10 = Our Diner) |
 | 12-09 | night | Unknown Number PART 2 (Remotion toon 3D POV, RUN reveal + phone body, 21.6 s) | bright mid-sprint frame 1 + zoom punch + "40 STEPS TO THE EXIT" -> "IT'S CHAINED." | POSTED IG 18475837558141865 ~19:28 ET (score 93, hook 28); 24 h read due 12-10 19:30 | **872 @~5.5 h** (reach 637, **skip 35.6%** vs ~50% for P1, avg 10.8 s / 21.6 s) | 18 | 2 | **5** | 1 | the hook fix worked: lowest horror skip yet, most shares of any post |
+
+## 12-10 15:30 series-slot check-in (13:15 ET, Windsor; IG insights cache ~6 h old)
+- Seven Years P1 (IG 17952656181067554) at ~22 h: 152 views, 1 like, skip 52.8% -> KILL strike 1. Format closed anyway (owner cancelled Seven Years 12-10).
+- Our Diner D1 at ~16 h: IG 1,952 views / 145 likes / 8 saves / skip 35.1%; YouTube 7INSy8BakkQ 1,188 views / 33 likes in ~13 h -> WATCH (best of any format; SCALE at >10k).
+- Myth or True #2 at ~2 h (cached): 142 views, skip 28.2% (lowest skip we've had). 24 h verdict due 12-11 11:00.
+- No post in the 15:30 slot: Diner Day 2 VO not in the repo; no filler (owner FOCUS).
