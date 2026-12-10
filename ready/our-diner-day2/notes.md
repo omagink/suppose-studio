@@ -45,3 +45,20 @@ real follows since Day 1 instead, set CFG['customers'] to that real number and a
   17.2, 19.2, 19.4, 21.6, 22.3, 23.2, 24.6, 26.8, 29.2, 31.0, 32.4, 34.2, 36.2, 38.0, 40.0.
 - `python3 engine/diner/day2_audio.py anchors.json outdir` -> music.wav + sfx.wav on the same anchors (engine/diner/music_tools.py holds the
   synth bits from Day 1). Dummy mix (music 0.2 + SFX 0.42, loudnorm) measured -15.7 LUFS before the VO; mix with the VO per README.
+
+## FINAL SCRIPT v2 (owner 12-10 17:40 ET: "a tad bit longer" + every line needs a hook). ~50-55 s. Supersedes the draft above.
+Most of you said... open Grandma's secret recipe. One problem: the card is taped shut. And it says "Emergencies only."
+Fifty dollars in the register. Rent due Friday. If this isn't an emergency... what is?
+So you rip it open. And at the bottom, in Grandma's handwriting: "Never change the prices."
+Doors open. One customer. The first one in days.
+He takes one bite... and stops chewing.
+Then he laughs. Not at the burger. At the menu.
+Grandma's prices haven't changed since 1984. A burger... ninety-nine cents.
+He tells his friends. By noon, seven more walk in. And every plate we sell... loses us three dollars.
+Keep the prices, like Grandma said... they keep coming, but the register keeps shrinking.
+Raise them... and that first customer might never come back.
+Comment 1: keep Grandma's prices. 2: charge what it's worth.
+And the landlord just texted. Friday... is now in four days.
+New visual beats needed in day2.py (build run): card bottom line "NEVER CHANGE THE PRICES" (handwritten) after the rip;
+"$50 / RENT FRIDAY" HUD punch on line 2; bite + freeze (chewing stops, ? pops) before the laugh; register ticking DOWN on line 9;
+first customer glancing at EXIT on line 10. Everything else maps to existing beats (retime to the VO).
