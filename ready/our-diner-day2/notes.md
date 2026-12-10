@@ -62,3 +62,17 @@ And the landlord just texted. Friday... is now in four days.
 New visual beats needed in day2.py (build run): card bottom line "NEVER CHANGE THE PRICES" (handwritten) after the rip;
 "$50 / RENT FRIDAY" HUD punch on line 2; bite + freeze (chewing stops, ? pops) before the laugh; register ticking DOWN on line 9;
 first customer glancing at EXIT on line 10. Everything else maps to existing beats (retime to the VO).
+
+### v2 with ElevenLabs tags (sent to owner 12-10)
+[curious] Most of you said... open Grandma's secret recipe. [short pause] One problem: the card is taped shut. [whispers] And it says "Emergencies only."
+[serious] Fifty dollars in the register. Rent due Friday. [pause] If this isn't an emergency... what is?
+[excited] So you rip it open. [short pause] And at the bottom, in Grandma's handwriting: [softly] "Never change the prices."
+[hopeful] Doors open. One customer. The first one in days.
+[nervous] He takes one bite... [pause] and stops chewing.
+[laughs] Then he laughs. [short pause] Not at the burger. At the menu.
+[amused] Grandma's prices haven't changed since 1984. A burger... [dramatic] ninety-nine cents.
+[excited] He tells his friends. By noon, seven more walk in. [serious] And every plate we sell... loses us three dollars.
+[thoughtful] Keep the prices, like Grandma said... they keep coming, but the register keeps shrinking.
+[worried] Raise them... and that first customer might never come back.
+[energetic] Comment 1: keep Grandma's prices. 2: charge what it's worth.
+[short pause] [ominous] And the landlord just texted. [pause] Friday... [whispers] is now in four days.
