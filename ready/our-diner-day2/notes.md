@@ -37,3 +37,11 @@ please say "1984" when recording (or tell the build run to change the stamp).
    starting on the tape already half-torn for a stronger frame 1).
 Open question for the owner: CUSTOMERS HUD shows 1 (the first walk-in, matching "One customer"). If "follow = 1 regular" should show
 real follows since Day 1 instead, set CFG['customers'] to that real number and adjust the line.
+
+## Retime + audio tools (added in the same run; tested with a dummy anchors file)
+- `python3 engine/diner/day2.py vo anchors.json visuals.mp4` renders the VO-timed cut; `vostills anchors.json 1 5 ...` -> /tmp/diner2/vo_*.png.
+  anchors.json = {"opener", "dur", "old": nominal beat times, "new": VO times, "caps": [[t0,t1,[["WORD",hl],...]],...], "cfg": {real numbers}}.
+  Nominal beat times to anchor: 0, 0.5, 2.3 (box opens / sign: 1.6 smack, 2.15 lights on), 4.9 (rip), 6.0, 7.0, 8.6, 11.6, 12.8, 14.4, 15.6,
+  17.2, 19.2, 19.4, 21.6, 22.3, 23.2, 24.6, 26.8, 29.2, 31.0, 32.4, 34.2, 36.2, 38.0, 40.0.
+- `python3 engine/diner/day2_audio.py anchors.json outdir` -> music.wav + sfx.wav on the same anchors (engine/diner/music_tools.py holds the
+  synth bits from Day 1). Dummy mix (music 0.2 + SFX 0.42, loudnorm) measured -15.7 LUFS before the VO; mix with the VO per README.

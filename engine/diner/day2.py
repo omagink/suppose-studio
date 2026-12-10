@@ -480,8 +480,51 @@ def render_range(f0, f1, out, opener):
     if pr.wait() == 0: os.replace(tmp, out)
     else: sys.exit('ffmpeg failed')
 
+# ------------------------------------------------------------------ retime to the VO
+# anchors json (write it from the VO's word times): {"opener": "burger", "dur": 41.3,
+#   "old": [0, 1.3, ...], "new": [0, 1.1, ...],             # nominal beat times -> VO times (same length, increasing)
+#   "caps": [[t0, t1, [["WORD", 0|1], ...]], ...],           # captions in VO time, from the real words
+#   "cfg": {"register": 194, ...}}                            # optional CFG overrides (REAL numbers only)
+def load_anchors(path):
+    A = json.load(open(path))
+    import numpy as np
+    for k, v in (A.get('cfg') or {}).items(): CFG[k] = v
+    to_old = lambda T: float(np.interp(T, A['new'], A['old']))
+    caps = [(c[0], c[1], [tuple(w) for w in c[2]]) for c in A['caps']]
+    return A, to_old, caps
+
+def frame_vo(cv, T, A, to_old, caps):
+    global captions
+    keep = captions
+    captions = lambda cv, t, o: None
+    try: frame(cv, to_old(T), A['opener'])
+    finally: captions = keep
+    if to_old(T) < 38.0:
+        F.CAPS = caps; F.captions(cv, T)
+
+def render_vo(anchors, out):
+    A, to_old, caps = load_anchors(anchors)
+    tmp = out.replace('.mp4', '.tmp.mp4')
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
+    surf = skia.Surface(W, H); cv = surf.getCanvas()
+    for f in range(int(A['dur'] * FPS)):
+        frame_vo(cv, f / FPS, A, to_old, caps)
+        pr.stdin.write(surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType).tobytes())
+    pr.stdin.close()
+    if pr.wait() == 0: os.replace(tmp, out)
+    else: sys.exit('ffmpeg failed')
+
 if __name__ == '__main__':
     mode, opener = sys.argv[1], sys.argv[2]
+    if mode == 'vo':            # python3 day2.py vo anchors.json visuals.mp4
+        render_vo(opener, sys.argv[3]); sys.exit(0)
+    if mode == 'vostills':      # python3 day2.py vostills anchors.json 0.5 3 ...
+        A, to_old, caps = load_anchors(opener)
+        for T in map(float, sys.argv[3:]):
+            surf = skia.Surface(W, H); frame_vo(surf.getCanvas(), T, A, to_old, caps)
+            surf.makeImageSnapshot().save(f'/tmp/diner2/vo_{T:05.2f}.png', skia.kPNG)
+        sys.exit(0)
     os.makedirs('/tmp/diner2', exist_ok=True)
     if mode == 'stills':
         for t in map(float, sys.argv[3:]): render_png(t, f'/tmp/diner2/{opener}_{t:05.2f}.png', opener)
