@@ -101,6 +101,12 @@ Tags: [sigh] [laugh] [chuckle] [gasp] [groan] [sniff] [cough] [clear throat] [sh
 most one tag per line; listen-check by reading whisper's transcript in captions.words.json:
 if a line came out garbled, change the seed in meta.json and rebuild.
 
+## FOCUS (owner, 2026-12-10 07:40 ET): "take out 7 years. Post one more myth or true. But we are honing in on the diner"
+- Seven Years is CANCELLED: never post Part 2/3 (ready/premium/part2-seven-years-* stay unposted).
+- OUR DINER is the focus series: it gets first claim on every slot, effort and the daily YouTube upload. Don't post filler in its place.
+- Myth or True: post #2 (goldfish) on 12-10, then make no more unless the owner asks.
+- Premium horror Part 1s (Fourth Plate, Mirror, ...) are not posted as filler; post only if the owner asks.
+
 ## OUR DINER: DAILY series (owner, 2026-12-09: "this is an everyday affair")
 Viewer-run diner, the replacement for Greg's Country. One episode EVERY day, never skip a day.
 - Premise: Grandma left YOU her diner; $50 in the register; rent $1,000. Follow = 1 regular customer,
