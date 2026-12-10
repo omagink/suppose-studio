@@ -1,0 +1,39 @@
+# Our Diner Day 2: VISUALS PRE-BUILT (2026-12-10, 11:00 test run). NOT POSTED. Needs the owner's VO.
+
+What is here: the full Day 2 animation on a NOMINAL timeline (no voice yet), built from the draft script in
+analytics/reports/2026-12-10-morning.md, two layers per the vote-driven rule:
+- `draft-burger-silent.mp4`: opener 1 (BURGER wins) + shared body, 40 s, silent
+- `draft-sign-silent.mp4`: opener 2 (SIGN wins) + shared body, 40 s, silent
+- Source: `engine/diner/day2.py` (imports full.py's drawing kit). `python3 day2.py sheet burger out.jpg` makes a contact sheet.
+  Use system `/usr/bin/python3` (skia-python is installed there; the ~/.suppose venv has no skia/pip).
+
+## Timeline (nominal seconds; retime to the VO like fit_to_vo_day1.py)
+| t | shot | VO line (draft) |
+|---|---|---|
+| 0-6 burger | interior, YOU behind the counter, "60% OF YOU SAID / SECRET BURGER" banner + real top comment (@sunlit.shayx "Burger recipe", 2 likes) slides in; 2.3 recipe box lid flies off, card rises; 4.9 "EMERGENCIES ONLY" tape rips, sparkle | "Sixty percent of you said... the secret burger. Grandma's recipe box. One card, taped shut. 'Emergencies only.'" |
+| 0-6 sign | street, "40% OF YOU SAID / FIX THE SIGN" banner + @harris_8th_ "2"; 1.6 YOU smacks the sidewalk POWER box (BONK!), 2.15 neon flickers ON, pink glow, people on the street turn and walk up | "You said fix the sign. One kick... and the whole street can see us." (visual is a smack on the power box: a kick on a sign 4 m up doesn't read) |
+| 6.0 | DING door bell, customer (blue cap, yellow jacket) walks in, CUSTOMERS 0 -> 1 pops at 7.0 | "Doors open. One customer." |
+| 8.6 | he sits, reads the menu (99c / 49c / 79c, PRICES SINCE 1984); 11.6 laughs, HA! HA! | "He sits down, reads the menu... and laughs." |
+| 12.8 | close-up menu board, 1984 stamp at 14.4, 99c grows at 15.6 | "These are Grandma's prices. From 1984. A burger: ninety-nine cents." |
+| 17.2 | seven customers pile in, plates slide along the counter, -$3 rises off each plate, LOSING MONEY stamp at 19.4 | "If we keep them, everyone comes back... and we lose money on every plate." |
+| 21.6 | menu price flips 99c -> $9, customer's eyes widen, he leans toward EXIT | "If we raise them, we might lose him." |
+| 24.6 | choice cards 1 KEEP GRANDMA'S PRICES / 2 CHARGE WHAT IT'S WORTH, OR badge | "Comment 1: keep Grandma's prices. 2: charge what it's worth." |
+| 31.0 | phone rises, LANDLORD notification: "Change of plans. Rent is due in 4 DAYS." red flash 36.2, rent sign 5 -> 4 DAYS | "And the landlord just texted. Friday... is now in four days." |
+| 38.0 | end card 1 OR 2? DAY 3 TOMORROW | |
+
+## Script note for the owner
+The draft said "Grandma's prices. From 1987." The diner sign and Day 1's flashback say EST. 1984, so the visuals say 1984;
+please say "1984" when recording (or tell the build run to change the stamp).
+
+## Before posting (the VO run)
+1. VO -> episodes/2026-12-10-our-diner-day2/vo_elevenlabs.mp3. Word times with faster-whisper (word_timestamps=True).
+2. Re-count the vote (one per username, ties -> funnier option) and pick the opener. Update CFG in day2.py:
+   pct + top comment for the winner (real, from Windsor), `register` = $50 + REAL like total at build time
+   (Day 1 IG likes were 144 at 08:30 ET 12-10, so the placeholder $50 is NOT final), `customers` (see below).
+3. Rewrite CAPS from the real VO words; write OLD/NEW anchors (a fit_to_vo_day2.py copy of the day-1 script) and retime.
+4. Music + SFX like music_day1.py / sfx_day1.py (ding 6.0, bonk 2.1 or tape rip 4.9, HA 11.6, stamp 14.4 / 19.4, flip 21.7, buzz 31.6, hit 36.2), mix per README.
+5. QA: score >= 92, hook >= 27/30, look at the stills. Known soft spots: the customer's head passes under the CUSTOMERS pill while walking
+   in (~7.5-8.3 s); the burger opener's first 0.6 s is a zoom-out on a static interior (hook depends on the banner + VO; consider
+   starting on the tape already half-torn for a stronger frame 1).
+Open question for the owner: CUSTOMERS HUD shows 1 (the first walk-in, matching "One customer"). If "follow = 1 regular" should show
+real follows since Day 1 instead, set CFG['customers'] to that real number and adjust the line.

@@ -27,6 +27,14 @@ the clay tower returns in the teaser (penny off the Empire State Building) so th
 Facts: Live Science goldfish-memory (Culum Brown: weeks, months, even years); Discover Wildlife ("at least three months", feeding-time lever);
 teaser answer for #3 = MYTH: Live Science 18832 / Scientific American (Louis Bloomfield: ~25 mph, "like being flicked in the forehead").
 
+## 12-10 11:00 test-slot decision
+Myth or True #2 (goldfish) is built in ready/tests/ and meets the bar (94, hook 28/30; re-checked QA PASS + a 12-frame sheet this run), it was promised by #1,
+and the owner said at 07:40 ET: "Post one more myth or true", so it takes this slot. It is the LAST Myth or True unless the owner asks (FOCUS: Our Diner).
+Its ending teases a penny question "answer tomorrow"; since no #3 will be made, the Instagram caption gives the penny answer at the bottom (ask to guess first),
+so the promise is still kept. No new test format is started (owner FOCUS: diner gets every slot's effort; no filler). Spare time in this run goes to
+pre-building Our Diner Day 2's visuals (both openers + shared body) so the VO run only has to retime and mix.
+YouTube: no auto upload left today (03:23 catch-up used it on Diner D1) -> owner-manual-needed. TikTok manual.
+
 ## Test queue (from content/research/2026-12-08.md)
 | Added | Format | Hook | Status |
 |---|---|---|---|
