@@ -101,6 +101,22 @@ Tags: [sigh] [laugh] [chuckle] [gasp] [groan] [sniff] [cough] [clear throat] [sh
 most one tag per line; listen-check by reading whisper's transcript in captions.words.json:
 if a line came out garbled, change the seed in meta.json and rebuild.
 
+## OUR DINER: DAILY series (owner, 2026-12-09: "this is an everyday affair")
+Viewer-run diner, the replacement for Greg's Country. One episode EVERY day, never skip a day.
+- Premise: Grandma left YOU her diner; $50 in the register; rent $1,000. Follow = 1 regular customer,
+  like = $1 in the register. Each day: open with "XX% of you said..." + top comment on screen, one
+  simple choice about running the diner (menu, prices, hiring, fixing things, getting found), no villains
+  or side plots, end on a 1-or-2 vote + a re-hook that raises the stakes (Day 1 ended: landlord now
+  wants the rent by FRIDAY, sign flipped 7 DAYS -> 5 DAYS).
+- Story formula (owner reference video, 2026-12-09): stakes (character to root for + something at risk +
+  urgency) -> big question -> HEAD FAKE (set up A, snap to B) -> RE-HOOK at the very end.
+- Look/pipeline: engine/diner/ (README there). Voice: owner's ElevenLabs VO, retime with
+  fit_to_vo; music really subtle and matching the beats.
+- Day 1 posted 2026-12-09 ~21:15 ET (IG 18117355859151022; YouTube pending for the catch-up).
+  Vote: 1 = Grandma's secret burger, 2 = fix the neon sign. Day 2 due 2026-12-10.
+- Because the owner records the voice: each day prepare the Day N script (reveal for each option + shared
+  body) and send it to the owner early; build and post as soon as the VO arrives.
+
 ## DISCONTINUED (owner, 2026-12-09): Greg's Country is cancelled. Never make or post Greg again (Day 6 in ready/ stays unposted).
 ## (archive) Greg's Country direction (owner, 2026-12-07)
 Greg's Country must feel like a real country GROWING, bigger every episode. No more random side plots
