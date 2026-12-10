@@ -54,3 +54,9 @@ Day 2 asks 1 KEEP GRANDMA'S PRICES / 2 CHARGE WHAT IT'S WORTH. Record both opene
 - **Body:** "But here's the problem. It's just you. One grill, one pair of hands... and the tickets keep coming. Burgers burn. Coffee goes cold. Someone at table four has been waiting twenty minutes. So you put up a sign. Help wanted. And two people walk in. One: a real cook. Fast, clean... but he wants paid every single day, out of the register. Two: Grandma's old neighbor. She says she'll help for free... she just wants pie."
 - **Choice:** "Comment 1: hire the cook. 2: hire the neighbor."
 - **Re-hook:** "And the landlord just walked past the window... and he's counting the customers." (rent sign 4 → 3 DAYS)
+
+## Update (owner, evening): one video, combined engagement
+From now on, Instagram and YouTube count as one audience. The vote is one combined tally, the register is $50 plus likes from both platforms, and customers are follows from both.
+There's **one** diner video a day, built for the winning option only, and the same file goes to both platforms.
+The morning run counts the combined vote and sends you a single script, so you only record that one.
+Day 2: burger won 5-4 combined; the register on screen will be $50 + 178 likes (IG 145 + YT 33) = **$228**. Day 3 below is still a draft with two openers; tomorrow morning's report will give you just the winning one.

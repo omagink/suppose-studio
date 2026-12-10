@@ -10,10 +10,11 @@
   "More than half of you said..." (true at any final count above 50%).
 - Day 2 vote (when posted): 1 KEEP GRANDMA'S PRICES / 2 CHARGE WHAT IT'S WORTH. Re-hook: rent due in 4 DAYS.
 
-### OUR DINER DAY 3 - script for the owner to record (~40 s). Record BOTH openers + the shared body.
+### OUR DINER DAY 3 - DRAFT (~40 s). Owner 12-10: one video, combined IG+YT engagement -> the morning run counts the
+### combined Day 2 vote and sends ONE final script (winning opener + body); the owner records only that. Both openers stay here as drafts.
 Formula: stakes -> big question -> head fake (A, snap to B) -> re-hook. Numbers on screen (register, customers, % and the top
 comment) are filled in from real data at build time; the lines below avoid exact numbers so they stay true.
-**Opener 1 (KEEP PRICES won)** - on screen "XX% OF YOU SAID / KEEP GRANDMA'S PRICES" + real top comment:
+**Opener 1 (KEEP PRICES won)** - on screen (IG+YT combined %) "XX% OF YOU SAID / KEEP GRANDMA'S PRICES" + real top comment:
 > "Most of you said... keep Grandma's prices. Ninety-nine cents stays. And by lunch... there's a line out the door."
 Visual: 99c on the board glows, door bell rings non-stop, line of customers stretches down the street (overhead map).
 **Opener 2 (CHARGE WHAT IT'S WORTH won)** - on screen "XX% OF YOU SAID / CHARGE WHAT IT'S WORTH" + real top comment:

@@ -120,8 +120,13 @@ Viewer-run diner, the replacement for Greg's Country. One episode EVERY day, nev
   fit_to_vo; music really subtle and matching the beats.
 - Day 1 posted 2026-12-09 ~21:15 ET (IG 18117355859151022; YouTube pending for the catch-up).
   Vote: 1 = Grandma's secret burger, 2 = fix the neon sign. Day 2 due 2026-12-10.
-- Because the owner records the voice: each day prepare the Day N script (reveal for each option + shared
-  body) and send it to the owner early; build and post as soon as the VO arrives.
+- ONE VIDEO, COMBINED ENGAGEMENT (owner, 2026-12-10: "combine the engagements for yt and ig instead of creating
+  2 videos for each"): Instagram + YouTube are one audience. Votes = IG + YT comments in one tally (one vote per
+  username, ties -> funnier option); register = $50 + IG likes + YT likes on the previous days; customers = follows
+  from both. Make ONE version per day (the winner only), never a reveal per option. Count the combined vote in the
+  morning run (~24 h after the last day posted), then write the ONE script (winning opener + body + new vote +
+  re-hook) and send it to the owner; build and post as soon as the VO arrives. The same file goes to IG and YouTube.
+  Retired 12-10: preparing and recording a reveal for each option.
 
 ## DISCONTINUED (owner, 2026-12-09): Greg's Country is cancelled. Never make or post Greg again (Day 6 in ready/ stays unposted).
 ## (archive) Greg's Country direction (owner, 2026-12-07)

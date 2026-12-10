@@ -28,7 +28,7 @@ please say "1984" when recording (or tell the build run to change the stamp).
 ## Before posting (the VO run)
 1. VO -> episodes/2026-12-10-our-diner-day2/vo_elevenlabs.mp3. Word times with faster-whisper (word_timestamps=True).
 2. Re-count the vote (one per username, ties -> funnier option) and pick the opener. Update CFG in day2.py:
-   pct + top comment for the winner (real, from Windsor), `register` = $50 + REAL like total at build time
+   pct + top comment for the winner (real, from Windsor), `register` = $50 + REAL like total at build time, IG + YouTube COMBINED (owner 12-10; at 13:15 ET: IG 145 + YT 33 = 178 -> $228)
    (Day 1 IG likes were 144 at 08:30 ET 12-10, so the placeholder $50 is NOT final), `customers` (see below).
 3. Rewrite CAPS from the real VO words; write OLD/NEW anchors (a fit_to_vo_day2.py copy of the day-1 script) and retime.
 4. Music + SFX like music_day1.py / sfx_day1.py (ding 6.0, bonk 2.1 or tape rip 4.9, HA 11.6, stamp 14.4 / 19.4, flip 21.7, buzz 31.6, hit 36.2), mix per README.
