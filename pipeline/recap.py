@@ -10,6 +10,7 @@ extras.json (optional, defaults to <ep>/extras.json):
 }
 Big text uses Montserrat Black-weight style with a thick outline, inside the safe area.
 """
+import re
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import captions as C
@@ -54,7 +55,7 @@ def main():
     lines = []
     for t in x.get("text", []):
         col = bgr(t.get("color", "FFFFFF"))
-        longest = max(len(x) for x in t["text"].split("\n"))
+        longest = max(len(re.sub(r"\{[^}]*\}", "", x)) for x in t["text"].split("\n"))  # ignore {\c..} overrides
         size = int(min(t.get("size", 120) * 1.6, 960 / (0.66 * max(longest, 1))))
         pop = "\\fscx60\\fscy60\\t(0,120,\\fscx112\\fscy112)\\t(120,220,\\fscx100\\fscy100)" if t.get("pop", True) else ""
         fade = "\\fad(0,120)"

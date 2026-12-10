@@ -1,4 +1,32 @@
 # Premium 3D batch: first-person psychological horror, "PART 1" stories
+
+## 2026-12-10 overnight: HOOK FIX on every premium video. **Use the `-hook` files.**
+Why: Seven Years P1 (posted 12-09) sat at 138 views / 51% 3-second skip / 5.8 s average watch at ~9.5 h. Its first 2.5 s
+were a big "PART 1 / SEVEN YEARS" title card over a static mid-shot. Every premium file had the same opener. Unknown Number
+P2 fixed the same ~50% skip down to 35.6% with stakes text from frame 0 + a zoom punch + a hit, so the same fix went
+onto all seven premium videos. The faces / no-music re-render the owner asked for was already done on 12-09 (files above).
+What changed (only the first camera shot is new; everything after it is the original finished video, untouched):
+- No title card. Frame 0: a small yellow "PART N" + a big stakes line (<= 6 words), placed off every face.
+- 1.22x -> 1x zoom punch in 0.35 s, a short brightness flash and an extra hit on frame 0.
+- The opening shot re-rendered at true 30 fps (every frame) instead of 15 fps + blending: the doubled/ghosted face on
+  her laugh (Seven P2-2) and mom's arms (Fourth Plate) are gone in the hook.
+- Tool: `assets/blender/hook_splice.sh <ep> <opener_frames> <orig.mp4> <cut_s> <out.mp4>` (STEP=1 when every frame was
+  rendered). Render the opener with `PV_FRAMES=1,2,...,cut_frame` on the scene file. recap.py now ignores {\c..} colour
+  tags when sizing big text, so two-colour lines stay big.
+
+| File | Stakes line on frame 0 | Score (was) |
+|---|---|---|
+| part2-seven-years-1-play-along-hook.mp4 | A STRANGER SAYS / SHE'S YOUR WIFE. (on the table, under her) | 90 (89) |
+| part2-seven-years-2-ask-who-hook.mp4 | A STRANGER SAYS / SHE'S YOUR WIFE. (on the wall above her) | 91 (90) |
+| part1-the-fourth-plate-faces-hook.mp4 | THERE ARE ONLY / 3 OF YOU. | **92** (91) |
+| part1-the-mirror-faces-hook.mp4 | IT MOVED. / YOU DIDN'T. | **92** (91) |
+| part1-dont-open-the-door-faces-hook.mp4 | HE'S OUT OF TOWN. / SO WHO'S KNOCKING? | 91 (90) |
+| part1-3am-kitchen-faces-hook.mp4 | YOU LIVE ALONE. | 91 (90) |
+Scoring: hook +1 on each (stakes readable from frame 0, punch + hit, no ghosting in the first 3 s); nothing else changed,
+so visuals/story/pacing keep their 12-09 marks (body proportions and painted clothes are still the ceiling). Fourth Plate
+and Mirror now meet the 92 bar (hook 28). Seven P2 stays under it; it goes out today anyway to keep the series promise
+(same call as Part 1). Honest caveat: the +1 is a judgement from the Unknown Number P2 result; the 24 h skip rate on the
+next premium post is the real test (target: under 40%).
 Made with the free pipeline: CC0 Quaternius 3D models + Blender Cycles (assets/blender/), Chatterbox voice,
 synthesized SFX. References: @paralisisaldormir first-person horror "PARTE 1/2/3"; the Mirror series' everyday
 psychological horror. NOT POSTED. Each ends on a 1/2 vote; Part 2 scripts for both outcomes are in content/plan.md.

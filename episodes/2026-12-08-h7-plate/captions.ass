@@ -63,7 +63,6 @@ Dialogue: 0,0:00:15.38,0:00:15.58,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fs
 Dialogue: 0,0:00:15.58,0:00:16.12,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}ASK HER {\c&H00D7FF&\fscx112\fscy112}WHO,{\c&HFFFFFF&\fscx100\fscy100}
 Dialogue: 0,0:00:16.12,0:00:16.38,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}{\c&H00D7FF&\fscx112\fscy112}COMMENT{\c&HFFFFFF&\fscx100\fscy100} NOW.
 Dialogue: 0,0:00:16.38,0:00:17.08,Cap,,0,0,0,,{\pos(540,1420)\t(0,80,\fscx104\fscy104)\t(80,160,\fscx100\fscy100)}COMMENT {\c&H00D7FF&\fscx112\fscy112}NOW.{\c&HFFFFFF&\fscx100\fscy100}
-Dialogue: 2,0:00:00.00,0:00:02.30,Big,,0,0,0,,{\pos(540,1060)\fs192\c&H0031C5FF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}PART 1
-Dialogue: 2,0:00:00.00,0:00:02.30,Big,,0,0,0,,{\pos(540,1215)\fs90\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}THE FOURTH PLATE
+Dialogue: 2,0:00:00.00,0:00:02.30,Big,,0,0,0,,{\pos(540,1130)\fs103\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}{\fs64}{\c&H31C5FF&}PART 1\N{\fs103}{\c&HFFFFFF&}THERE ARE ONLY\N{\fs103}{\c&H3B3BFF&}3 OF YOU.
 Dialogue: 2,0:00:11.74,0:00:18.10,Big,,0,0,0,,{\pos(540,280)\fs161\c&H003B3BFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}1  SAY HI
 Dialogue: 2,0:00:13.40,0:00:18.10,Big,,0,0,0,,{\pos(540,480)\fs145\c&H00FFFFFF&\fscx60\fscy60\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)\fad(0,120)}2  ASK WHO

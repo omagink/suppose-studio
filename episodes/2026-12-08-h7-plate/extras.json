@@ -4,17 +4,9 @@
   {
    "t0": 0.0,
    "t1": 2.3,
-   "text": "PART 1",
-   "y": 1060,
-   "size": 120,
-   "color": "FFC531"
-  },
-  {
-   "t0": 0.0,
-   "t1": 2.3,
-   "text": "THE FOURTH PLATE",
-   "y": 1215,
-   "size": 90,
+   "text": "{\\fs64}{\\c&H31C5FF&}PART 1\n{\\fs103}{\\c&HFFFFFF&}THERE ARE ONLY\n{\\fs103}{\\c&H3B3BFF&}3 OF YOU.",
+   "y": 1130,
+   "size": 70,
    "color": "FFFFFF"
   },
   {

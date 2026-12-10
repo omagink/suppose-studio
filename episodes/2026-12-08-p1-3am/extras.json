@@ -1,7 +1,29 @@
-{"fix": [],
+{
+ "fix": [],
  "text": [
-  {"t0": 0.0, "t1": 3.2, "text": "PART 1", "y": 320, "size": 120, "color": "FFC531"},
-  {"t0": 0.0, "t1": 3.2, "text": "3:07 AM", "y": 500, "size": 90, "color": "FFFFFF"},
-  {"t0": 12.4, "t1": 17.6, "text": "1  RUN", "y": 280, "size": 140, "color": "FF3B3B"},
-  {"t0": 14.2, "t1": 17.6, "text": "2  HIDE", "y": 480, "size": 140, "color": "FFFFFF"}
- ]}
+  {
+   "t0": 0.0,
+   "t1": 3.1,
+   "text": "{\\fs64}{\\c&H31C5FF&}PART 1\n{\\fs96}{\\c&H3B3BFF&}YOU LIVE ALONE.",
+   "y": 430,
+   "size": 70,
+   "color": "FFFFFF"
+  },
+  {
+   "t0": 12.4,
+   "t1": 17.6,
+   "text": "1  RUN",
+   "y": 280,
+   "size": 140,
+   "color": "FF3B3B"
+  },
+  {
+   "t0": 14.2,
+   "t1": 17.6,
+   "text": "2  HIDE",
+   "y": 480,
+   "size": 140,
+   "color": "FFFFFF"
+  }
+ ]
+}

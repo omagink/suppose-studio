@@ -101,8 +101,11 @@ names/handles only as written publicly), resolve the HERO/TAX vote, end with a n
 
 ## PREMIUM HORROR PART 2 scripts (overnight 12-09) - both vote outcomes, same set + same look as Part 1
 Build rule: same scene file, same characters (FACES=1), same palette; dark ambience + SFX only (no music).
-Open mid-action on the winning choice (frame 1 = the consequence already happening), 16-20 s, "PART 2" title
-for 2.3 s, end on a new 1/2 vote for Part 3. Post Part 2 only after counting the Part 1 vote (~24 h after it posts).
+Open mid-action on the winning choice (frame 1 = the consequence already happening), 16-20 s, end on a new 1/2 vote
+for Part 3. NO big title card (changed 12-10): a small yellow "PART N · STORY" label at y 290 plus a big stakes line
+(<= 6 words, red/white) for the first 2.5 s, zoom punch + hit on frame 0 (assets/blender/hook_splice.sh). Reason:
+Unknown Number P2 opened on stakes text + zoom punch and its 3 s skip fell to 35.6%; Seven Years P1 opened on a title
+card over a static shot and sat at 51% skip. Post Part 2 only after counting the Part 1 vote (~24 h after it posts).
 Script format = pipeline/voice.py tags; default voice (michael_ref), deep narrator optional for Seven Years.
 
 ### SEVEN YEARS - Part 2 (s_seven.py dining room, her in the red dress, photo wall)
@@ -247,3 +250,73 @@ the render); peephole fisheye returns with his face lit by faceL, smile via a he
 ```
 Visual beats: low POV behind the Kitchen_Cabinet props, her feet/gown hem entering frame, red light from
 the turn returns, final shot = her face at camera height (keep it lit: red rim + cold fill).
+
+
+## SEVEN YEARS - Part 3 scripts (overnight 12-10) - for whichever Part 2 posts 12-10 15:30
+Same dining room set (s_seven_p2.py look: her in the red dress, candles, photo wall), FACES, deep narrator
+(assets/voice/deep_ref.wav), ambience + SFX only. Open on the consequence already happening, small "PART 3 · SEVEN YEARS"
+label + stakes line, 16-20 s, end on a 1/2 vote. Count the Part 2 vote ~24 h after it posts (one per username, IG + YT).
+Recurring thread for the whole story: the first text on your phone is dated TOMORROW (Part 1 twist) - every part
+should move one step closer to "what happens tomorrow".
+
+### After P2 "1 PLAY ALONG" (vote 1 BASEMENT / 2 LAST YEAR)
+**If 1 BASEMENT wins** - stakes line: "THE KEY FITS."
+```
+{speed=1.05} The key fits the basement door. She didn't follow you.
+[beat 0.3]
+{speed=0.95 vol=0.85} Down there... a calendar. Every day crossed out. Seven years of them.
+[beat 0.3]
+{speed=1.0} Only one day is circled. Tomorrow. [gasp]
+[beat 0.3]
+{speed=0.9 vol=0.85} Upstairs, a chair scrapes. She's coming down.
+[beat 0.3]
+{speed=1.1} One, hide under the stairs. Two, turn off the light. Part four depends on you.
+```
+Visual beats: key turning in a lock (macro), bare-bulb basement (CC0 shelves/boxes), wall calendar with red Xs and one red
+circle, ceiling shot as a chair scrapes, her shoes on the top step. New set needed: basement (one room, bulb + shelves).
+
+**If 2 LAST YEAR wins** - stakes line: "WHAT HAPPENED LAST YEAR?"
+```
+{speed=1.05} "What happened last year?" you ask. She stops smiling.
+[beat 0.3]
+{speed=0.95 vol=0.85} "You found the key," she says. "You always find the key."
+[beat 0.3]
+{speed=1.0} She slides your phone back across the table. One new text. From you.
+[beat 0.3]
+{speed=0.9 vol=0.85} Sent tomorrow. It says: "Don't eat the cake." [sigh]
+[beat 0.3]
+{speed=1.1} One, eat the cake anyway. Two, ask who baked it. Part four depends on you.
+```
+Visual beats: her smile dropping (head bone tilt), the phone sliding into close-up, lock screen with tomorrow's date, a cake
+with seven candles carried in from the dark doorway (by whom: the Part 4 hook). Reuses the dining set only: cheapest option.
+
+### After P2 "2 ASK WHO" (vote 1 RUN / 2 THE PHOTOS)
+**If 1 RUN wins** - stakes line: "THE DOOR IS LOCKED."
+```
+{speed=1.1} You run for the front door. It's locked. From the outside.
+[beat 0.3]
+{speed=0.95 vol=0.85} Behind you, she's still sitting at the table. Still laughing.
+[beat 0.3]
+{speed=1.0} Then the doorbell rings. Someone outside says your name. [gasp]
+[beat 0.3]
+{speed=0.9 vol=0.85} It's your voice.
+[beat 0.3]
+{speed=1.1} One, open the door. Two, look through the window. Part four depends on you.
+```
+Visual beats: handheld sprint down the hall (reuse s_door.py hallway + door), handle rattling, whip back to her at the far
+table, doorbell flash, door shot holding still. Reuses two existing sets.
+
+**If 2 THE PHOTOS wins** - stakes line: "EVERY PHOTO HAS CHANGED."
+```
+{speed=1.0} You turn the first photo back around. It's you and her. Smiling.
+[beat 0.3]
+{speed=0.95 vol=0.85} The next one too. And the next. Seven years of photos.
+[beat 0.3]
+{speed=1.0} In the last one... you're not smiling. You're looking straight at the camera. [sigh]
+[beat 0.3]
+{speed=0.9 vol=0.85} And it's dated tomorrow.
+[beat 0.3]
+{speed=1.1} One, take the photo. Two, break the frame. Part four depends on you.
+```
+Visual beats: hand turns a frame (clack SFX), quick cuts across the photo wall (generated photos as in D.make_photos), final
+photo close-up with a dated corner stamp, her reflection in the glass behind you. Reuses the dining set.

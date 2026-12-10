@@ -1,9 +1,59 @@
-{"fix": [["Ah don't", "Don't"]],
+{
+ "fix": [
+  [
+   "Ah don't",
+   "Don't"
+  ]
+ ],
  "text": [
-  {"t0": 0.0, "t1": 2.4, "text": "PART 2", "y": 320, "size": 120, "color": "FFC531"},
-  {"t0": 0.0, "t1": 2.4, "text": "SEVEN YEARS", "y": 500, "size": 90, "color": "FFFFFF"},
-  {"t0": 7.85, "t1": 10.7, "text": "DON'T TRUST HER.", "y": 700, "size": 100, "color": "FF3B3B"},
-  {"t0": 8.7, "t1": 10.7, "text": "YOU'VE DONE THIS BEFORE.", "y": 860, "size": 64, "color": "FFFFFF"},
-  {"t0": 13.62, "t1": 20.0, "text": "1  BASEMENT", "y": 280, "size": 110, "color": "FF3B3B"},
-  {"t0": 15.0, "t1": 20.0, "text": "2  LAST YEAR", "y": 480, "size": 110, "color": "FFFFFF"}
- ]}
+  {
+   "t0": 0.0,
+   "t1": 2.7,
+   "text": "PART 2",
+   "y": 1060,
+   "size": 46,
+   "color": "FFC531",
+   "pop": false
+  },
+  {
+   "t0": 0.0,
+   "t1": 2.7,
+   "text": "A STRANGER SAYS\n{\\c&H3B3BFF&}SHE'S YOUR WIFE.",
+   "y": 1230,
+   "size": 70,
+   "color": "FFFFFF"
+  },
+  {
+   "t0": 7.85,
+   "t1": 10.7,
+   "text": "DON'T TRUST HER.",
+   "y": 700,
+   "size": 100,
+   "color": "FF3B3B"
+  },
+  {
+   "t0": 8.7,
+   "t1": 10.7,
+   "text": "YOU'VE DONE THIS BEFORE.",
+   "y": 860,
+   "size": 64,
+   "color": "FFFFFF"
+  },
+  {
+   "t0": 13.62,
+   "t1": 20.0,
+   "text": "1  BASEMENT",
+   "y": 280,
+   "size": 110,
+   "color": "FF3B3B"
+  },
+  {
+   "t0": 15.0,
+   "t1": 20.0,
+   "text": "2  LAST YEAR",
+   "y": 480,
+   "size": 110,
+   "color": "FFFFFF"
+  }
+ ]
+}
