@@ -56,6 +56,12 @@ Unknown Number Part 2 -> 12-09 21:30 after the body fix (scored 89). Roommates D
 
 ## Greg Day 4 vote at 00:48 ET 12-08: tied 3-3 (1 HERO: YT Colorpinkhearts, xiaoyu4183, IMNEWGUY-V; 2 TAX: IG aspikodude25913, forever_jaden23, YT MaddoxStoll-w2q). Tie -> 2 (funnier) unless the recount changes it.
 
+## Votes counted 2026-12-10 03:30 ET (YouTube only, last 3 days, new since the 12-09 03:30 count; one per username; comments carry no video id, episode inferred from answer format + date)
+- Catch-up uploaded Our Diner Day 1 to YouTube (7INSy8BakkQ, public, 03:25 ET): no YouTube votes yet (1 BURGER / 2 FIX THE SIGN). Day 2 decides on the IG tally + any YT votes by build time.
+- Greg's Country (discontinued 12-09): 3 new "1" votes on 12-09 (Mace7837 "1 because you can still get money from casino", Annah_offical, Mardix76 "1, followed, Can I be a Gamer"); no episode will use them. MaddoxStoll-w2q is on "day 3 of asking" to be the mafia boss: if he comments on the diner, a regular-customer cameo could keep him.
+- Seven Years Part 1, Unknown Number Part 2, Myth or True #1: no YouTube votes found.
+- Situationship Day 2 (A 3 vs B 0), Unknown Number Part 1 (HIDE 2 vs RUN 0), Roommates Day 1 (KAYLA stands): no change.
+
 ## Votes counted 2026-12-09 03:30 ET (YouTube only, new since the 12-08 03:30 count; one per username; Windsor cache, comments carry no video id so the episode is inferred from the answer format + date)
 - No YouTube rows were "pending" in posts.csv, so the catch-up run uploaded nothing (pick-a-door and situationship-day2 are owner-manual-needed).
 - Greg Day 5 (1 APARTMENT TOWER / 2 TEN SMALL HOUSES), YouTube 12-09: 1 TOWER 2 (Colorpinkhearts, IronFalconWTM) vs 2 HOUSES 0. Add IG before the 15:30 close. No flag colours on YouTube yet.
