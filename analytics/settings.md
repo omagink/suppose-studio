@@ -8,3 +8,8 @@ videos_per_day: 3
 comment_replies: off
 deadline: 2026-12-27   # owner said "2-3 weeks" on 2026-12-06
 platforms: instagram (auto), youtube (1/day auto, rest owner), tiktok (owner posts manually; auto refused)
+
+# STOPPED (owner, 2026-12-10 ~18:00 ET, usage limit): the 11:00 test-lab and the 00:47 overnight-lab scheduled tasks are
+# turned off "till we figure out something that works". There is NO 11:00 post and NO overnight build until the owner
+# turns them back on. Morning report: don't plan an 11:00 slot. Remaining runs: 03:23 YouTube catch-up, 07:12 morning
+# report, 15:30 diner, 19:30 night (diner only), post-it-yourself reminders.
