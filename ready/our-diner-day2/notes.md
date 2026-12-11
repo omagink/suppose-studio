@@ -76,3 +76,22 @@ first customer glancing at EXIT on line 10. Everything else maps to existing bea
 [worried] Raise them... and that first customer might never come back.
 [energetic] Comment 1: keep Grandma's prices. 2: charge what it's worth.
 [short pause] [ominous] And the landlord just texted. [pause] Friday... [whispers] is now in four days.
+
+### v3 (owner 12-10 ~19:20 ET: "why does it still say 50 dollars, are we not adding the new followers n counting likes?")
+Register and customers are REAL and combined IG + YT. At 13:15 ET: register = $50 + 145 IG likes + 33 YT likes = $228;
+customers = new followers since the last read before Day 1 (12-09 07:20 ET: IG 40, YT 164 -> now IG 58, YT 178) = 32.
+Recount both right before the build and put the exact numbers on screen (CFG register / customers). The VO says
+"over two hundred dollars" and "over thirty of you" so it stays true as the numbers grow. Lines 2 and 4 changed:
+[curious] Most of you said... open Grandma's secret recipe. [short pause] One problem: the card is taped shut. [whispers] And it says "Emergencies only."
+[excited] Your likes put over two hundred dollars in the register. Over thirty of you became regulars. [serious] But rent is a thousand... due Friday. [pause] If this isn't an emergency... what is?
+[excited] So you rip it open. [short pause] And at the bottom, in Grandma's handwriting: [softly] "Never change the prices."
+[hopeful] Doors open. A stranger walks in. Not a regular. Someone new.
+[nervous] He takes one bite... [pause] and stops chewing.
+[laughs] Then he laughs. [short pause] Not at the burger. At the menu.
+[amused] Grandma's prices haven't changed since 1984. A burger... [dramatic] ninety-nine cents.
+[excited] He tells his friends. By noon, seven more walk in. [serious] And every plate we sell... loses us three dollars.
+[thoughtful] Keep the prices, like Grandma said... they keep coming, but the register keeps shrinking.
+[worried] Raise them... and that stranger might never come back.
+[energetic] Comment 1: keep Grandma's prices. 2: charge what it's worth.
+[short pause] [ominous] And the landlord just texted. [pause] Friday... [whispers] is now in four days.
+Visual: line 2 = register counter rolls $50 -> real total, CUSTOMERS pill rolls 0 -> real follows, then RENT $1,000 slams in.
