@@ -127,6 +127,12 @@ Viewer-run diner, the replacement for Greg's Country. One episode EVERY day, nev
   morning run (~24 h after the last day posted), then write the ONE script (winning opener + body + new vote +
   re-hook) and send it to the owner; build and post as soon as the VO arrives. The same file goes to IG and YouTube.
   Retired 12-10: preparing and recording a reveal for each option.
+- SCRIPT NUMBER CHECK (owner 12-10, after a script went out still saying "$50"): before sending ANY diner script,
+  check every number and state line against the real, current, combined IG+YT data: register = $50 + all likes,
+  customers = new follows, days left, prices, % of the vote. Never repeat Day 1's starting numbers. Use phrasing that
+  stays true as numbers grow ("over two hundred dollars") and put the exact figures on screen at build time. Check
+  continuity with every earlier day (e.g. "one customer" vs. the real follower count). The owner pays ElevenLabs
+  credits for every re-record, so a wrong line costs him money.
 
 ## DISCONTINUED (owner, 2026-12-09): Greg's Country is cancelled. Never make or post Greg again (Day 6 in ready/ stays unposted).
 ## (archive) Greg's Country direction (owner, 2026-12-07)
