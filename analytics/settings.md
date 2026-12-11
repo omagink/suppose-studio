@@ -13,3 +13,6 @@ platforms: instagram (auto), youtube (1/day auto, rest owner), tiktok (owner pos
 # turned off "till we figure out something that works". There is NO 11:00 post and NO overnight build until the owner
 # turns them back on. Morning report: don't plan an 11:00 slot. Remaining runs: 03:23 YouTube catch-up, 07:12 morning
 # report, 15:30 diner, 19:30 night (diner only), post-it-yourself reminders.
+# ALL AUTOMATION STOPPED (owner, 2026-12-10 ~19:45 ET, weekly usage at 84%): every scheduled task is turned off until the
+# owner turns them back on (planned: after Sunday's reset). The owner posts manually. Our Diner Day 2's YouTube upload is
+# owner-manual-needed (the 03:23 catch-up is off).
