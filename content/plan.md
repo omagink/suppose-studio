@@ -40,6 +40,7 @@ landlord watching raises the stakes without a side plot. Option 2 is the "funnie
   except Our Diner Day 2 = "pending" (tomorrow's 03:23 catch-up uploads it).
 - 11:00 test: Myth or True #2 (ready/tests/2026-12-10-myth-or-true-2), promised by #1. Owner: "one more" = the last Myth unless he asks for more.
 - 15:30 series: NO SEVEN YEARS (owner cancelled it 07:40 ET). Post Our Diner Day 2 here if the owner's VO is in by then; otherwise post nothing (no filler).
+- 12-10 19:30 RESULT: no VO by 19:25 ET -> nothing posted; Day 2 missed 12-10, posts at the first run after the VO lands (12-11 15:30 if pushed overnight; Day 3 then at 19:30 if its VO is in too).
 - 19:30 night: Our Diner Day 2 if the owner's VO is in episodes/2026-12-10-our-diner-day2/vo_elevenlabs.mp3 (IG vote 07:15: 1 BURGER 3 vs 2 SIGN 2;
   draft script in the morning report) and it hasn't posted at 15:30. If there's no VO, post nothing; Diner D2 goes out as soon as the VO arrives. No Fourth Plate filler.
 - Unknown Number Part 3 due 12-11 19:30 (IG vote 07:15: 2 TURN IT OFF 2 vs 1 THROW 0). Situationship D2 vote: A FLOWERS 9-0 (IG 6 + YT 3).
