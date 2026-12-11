@@ -1,6 +1,10 @@
 > 2026-12-09: GREG'S COUNTRY DISCONTINUED by the owner (low views). Do not post Greg Day 6 or make more Greg.
 > New anchor: premium first-person psychological horror (ready/premium/*-faces.mp4, Seven Years long cut).
 
+## OUR DINER Day 2 POSTED 2026-12-10 ~19:39 ET: IG 18156614083505918; YouTube pending (03:23 catch-up). Vote 1 KEEP PRICES / 2 CHARGE.
+Final Day 1 vote was a 5-5 TIE (IG 3-2 burger, YT 2-3 sign) -> burger on the tiebreak. Day 3: morning run counts the combined Day 2 vote and
+sends the owner ONE script (draft below). Register on screen next time = $50 + all likes on Day 1 + Day 2 (IG + YT).
+
 ## OUR DINER (focus series, daily) - state at 15:30 run 2026-12-10 (13:15 ET)
 - Day 2: NOT POSTED. No owner VO in the repo yet (expected: episodes/2026-12-10-our-diner-day2/vo_elevenlabs.mp3).
   Visuals pre-built (ready/our-diner-day2/, both openers). Post as soon as the VO lands (15:30 or 19:30 run, or the next run after).
