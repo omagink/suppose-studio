@@ -252,4 +252,5 @@ Before every YouTube post: titles through `python3 -I tools/yt-skills/yt-title/t
 (pick from its 30 formulas: "What Happens When X", "Why X", "X, Explained Simply", "Every X, Ranked");
 long-form descriptions through `yt-seo/seocheck.py description` (search phrase in the first 150 chars,
 chapters from 0:00, 3 hashtags) and `seocheck.py tags`; scripts and captions through `yt-human/humanizer.py`.
+Before writing ANY script (Short, diner day or long-form) read analytics/retention-notes.md and avoid every listed drop.
 Long-forms get a hook from yt-hook's three openings (result / problem / moment first).
