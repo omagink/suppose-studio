@@ -246,3 +246,10 @@ Owner reference: @paralisisaldormir (747K, first-person 3D horror, "PARTE 1/2/3"
   painted on by height in prem._dress). Faceless mannequins only for a deliberately faceless "thing".
   Scenes switch with FACES=1 (s_seven.py done; add the same switch to every scene). Hair: Hair_SimpleParted,
   Hair_Buzzed, Hair_Long, Hair_Buns, Hair_BuzzedFemale, Hair_Beard + Eyebrows_Regular/Female.
+
+## YouTube skills (pedrambuilds/youtube-agent-skill, MIT, copied to tools/yt-skills/)
+Before every YouTube post: titles through `python3 -I tools/yt-skills/yt-title/titlecheck.py check titles.txt`
+(pick from its 30 formulas: "What Happens When X", "Why X", "X, Explained Simply", "Every X, Ranked");
+long-form descriptions through `yt-seo/seocheck.py description` (search phrase in the first 150 chars,
+chapters from 0:00, 3 hashtags) and `seocheck.py tags`; scripts and captions through `yt-human/humanizer.py`.
+Long-forms get a hook from yt-hook's three openings (result / problem / moment first).
