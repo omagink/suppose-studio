@@ -232,7 +232,7 @@ class Video2(Video):
     def render(self, out, f0, f1):
         tmp = out.replace('.mp4', '.tmp.mp4')
         pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(self.fps), '-i', '-',
-                               '-c:v', 'libx264', '-crf', '23', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
+                               '-c:v', 'libx264', '-crf', os.environ.get('CRF', '23'), '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
         surf = skia.Surface(W, H); cv = surf.getCanvas()
         for f in range(f0, f1):
             self.frame(cv, f / self.fps); pr.stdin.write(surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType).tobytes())
