@@ -175,3 +175,70 @@ class Video:
         elif m == 'render': self.render(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
         elif m == 'info': print(self.DUR, int(self.DUR * FPS))
         elif m == 'shots': print(len(self.shots), 'shots /', len(self.L), 'lines')
+
+
+# ================================================================ v2: vivid + smooth (camera moves, crossfades, colour grade, 60 fps)
+def _sat_matrix(s, c=1.06, b=0.0):
+    lr, lg, lb = .2126, .7152, .0722
+    m = [lr * (1 - s) + s, lg * (1 - s), lb * (1 - s), 0, 0,
+         lr * (1 - s), lg * (1 - s) + s, lb * (1 - s), 0, 0,
+         lr * (1 - s), lg * (1 - s), lb * (1 - s) + s, 0, 0,
+         0, 0, 0, 1, 0]
+    off = (1 - c) * .5 + b
+    for r in range(3):
+        for q in range(3): m[r * 5 + q] *= c
+        m[r * 5 + 4] = off
+    return m
+
+class Video2(Video):
+    def __init__(self, *a, fps=60, sat=1.22, xf=.4, push=.05, motes=None, **k):
+        super().__init__(*a, **k)
+        self.fps = fps; self.xf = xf; self.push = push; self.motes = motes
+        self.grade = skia.Paint(ColorFilter=skia.ColorFilters.Matrix(_sat_matrix(sat)))
+        self.vig = skia.Paint(Shader=skia.GradientShader.MakeRadial((W / 2, H / 2), W * .72, [col('#000000', 0), col('#000000', 0), col('#000000', 120)], [0, .55, 1]))
+
+    def shot_info(self, k):
+        li = self.shots[k][0]; nxt = self.shots[k + 1][0] if k + 1 < len(self.shots) else len(self.L)
+        TS = self.LST[li] - (.15 if li else .2); DD = self.LST[nxt - 1] + self.D[nxt - 1] - TS
+        beats = [self.LST[j] - TS for j in range(li, nxt)]
+        return TS, DD, beats
+
+    def draw_shot(self, cv, T, k):
+        TS, DD, beats = self.shot_info(k); li, name, args = self.shots[k]
+        u = T - TS; e = eio(clamp(u / max(DD, .5)))
+        s = 1 + self.push * e; dx = (1 if k % 2 else -1) * 18 * e; dy = -8 * e
+        cv.save(); cv.translate(W / 2 + dx, H / 2 + dy); cv.scale(s, s); cv.translate(-W / 2, -H / 2)
+        self.scenes[name](cv, T, u, DD, TS, beats, **args); cv.restore()
+
+    def frame(self, cv, T):
+        cv.clear(col('#000000'))
+        k, TS, DD, i = self.shot_at(T)
+        cv.saveLayer(None, self.grade)
+        if k > 0 and T - TS < self.xf:
+            self.draw_shot(cv, T, k - 1)
+            a = eio(clamp((T - TS) / self.xf))
+            cv.saveLayerAlpha(None, int(255 * a)); self.draw_shot(cv, T, k); cv.restore()
+        else:
+            self.draw_shot(cv, T, k)
+        if self.motes:
+            for j in range(26):
+                ph = (T * (.03 + (j % 5) * .008) + j * .137) % 1
+                x = (j * 263.7 + 60 * math.sin(T * .5 + j)) % W; y = H - ph * (H + 80)
+                cv.drawCircle(x, y, 2.5 + (j % 3) * 1.5, fill(self.motes, int(150 * math.sin(ph * math.pi))))
+        cv.restore()
+        cv.drawRect(skia.Rect.MakeWH(W, H), self.vig)
+        self.chapter_tag(cv, T); self.captions(cv, T)
+
+    def render(self, out, f0, f1):
+        tmp = out.replace('.mp4', '.tmp.mp4')
+        pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(self.fps), '-i', '-',
+                               '-c:v', 'libx264', '-crf', '23', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
+        surf = skia.Surface(W, H); cv = surf.getCanvas()
+        for f in range(f0, f1):
+            self.frame(cv, f / self.fps); pr.stdin.write(surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType).tobytes())
+        pr.stdin.close()
+        if pr.wait() == 0: os.replace(tmp, out)
+
+    def main(self):
+        if sys.argv[1] == 'info': print(self.DUR, int(self.DUR * self.fps))
+        else: super().main()
