@@ -1,0 +1,1040 @@
+[
+{
+"ch": "HOOK",
+"t": "Spoiler warning. This is the whole ending of Dune: Part Three. If you haven't seen it, this is your exit.",
+"show": "Spoiler warning. This is the whole ending of Dune: Part Three. If you haven't seen it, this is your exit.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "Still here? Okay. In the next fifteen minutes you'll know who really killed Chani, because it wasn't Paul.",
+"show": "Still here? Okay. In the next fifteen minutes you'll know who really killed Chani, because it wasn't Paul.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "Why Paul walked into the desert and never came back.",
+"show": "Why Paul walked into the desert and never came back.",
+"ex": 0.8
+},
+{
+"ch": "HOOK",
+"t": "And what happens to the two kids who might be the most important people in the entire story.",
+"show": "And what happens to the two kids who might be the most important people in the entire story.",
+"ex": 0.8
+},
+{
+"ch": "HOOK",
+"t": "Let's go back to the beginning, because this movie starts in a place nobody expected.",
+"show": "Let's go back to the beginning, because this movie starts in a place nobody expected.",
+"ex": 0.95
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "The movie opens with a quiet scene. Paul, sitting with his mother, Lady Jessica, asking for advice.",
+"show": "The movie opens with a quiet scene. Paul, sitting with his mother, Lady Jessica, asking for advice.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "It's the only time we see her in the whole film.",
+"show": "It's the only time we see her in the whole film.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "And then, Princess Irulan's voice takes over, and the movie jumps forward. A lot.",
+"show": "And then, Princess Irulan's voice takes over, and the movie jumps forward. A lot.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "At the end of Part Two, Paul had just taken the throne and started a holy war.",
+"show": "At the end of Part Two, Paul had just taken the throne and started a holy war.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "Now, years later, that war has swallowed the universe.",
+"show": "Now, years later, that war has swallowed the universe.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "Paul isn't the scared kid from the first movie anymore. He's the Emperor of the Known Universe.",
+"show": "Paul isn't the scared kid from the first movie anymore. He's the Emperor of the Known Universe.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "His sister Alia is right at his side. And according to Irulan, Paul's armies have killed billions.",
+"show": "His sister Alia is right at his side. And according to Irulan, Paul's armies have killed billions.",
+"ex": 0.65
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "Not millions. Billions.",
+"show": "Not millions. Billions.",
+"ex": 0.95
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "The Fremen still call him Mwah-deeb. Stilgar still leads their armies and still believes.",
+"show": "The Fremen still call him Muad'Dib. Stilgar still leads their armies and still believes.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "Every planet has to bow to Paul, because Paul controls the one thing the whole universe needs. Spice.",
+"show": "Every planet has to bow to Paul, because Paul controls the one thing the whole universe needs. Spice.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "So on paper, Paul won everything. He got revenge on the Harkonnens. He beat the old emperor. He became a god.",
+"show": "So on paper, Paul won everything. He got revenge on the Harkonnens. He beat the old emperor. He became a god.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "But here's the thing the first two movies were quietly warning us about. Paul never wanted this.",
+"show": "But here's the thing the first two movies were quietly warning us about. Paul never wanted this.",
+"ex": 0.8
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "He saw this future coming, years ago, in his visions. The holy war. The billions of dead. And he still couldn't stop it.",
+"show": "He saw this future coming, years ago, in his visions. The holy war. The billions of dead. And he still couldn't stop it.",
+"ex": 0.65
+},
+{
+"ch": "CH1 The emperor of the universe",
+"t": "That's the tragedy at the center of Part Three. The most powerful man in the universe is completely trapped.",
+"show": "That's the tragedy at the center of Part Three. The most powerful man in the universe is completely trapped.",
+"ex": 0.65
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "Not everyone is bowing.",
+"show": "Not everyone is bowing.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "Out in the deep desert of Arrakis, there's a rebellion. War veterans who are sick of fighting Paul's endless war.",
+"show": "Out in the deep desert of Arrakis, there's a rebellion. War veterans who are sick of fighting Paul's endless war.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "And a mysterious rebel leader the Fremen call the Sand Spider.",
+"show": "And a mysterious rebel leader the Fremen call the Sand Spider.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "The twist? The Sand Spider is Chani.",
+"show": "The twist? The Sand Spider is Chani.",
+"ex": 0.95
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "Remember how Part Two ended? Chani was the one person who saw through the whole messiah thing.",
+"show": "Remember how Part Two ended? Chani was the one person who saw through the whole messiah thing.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "She watched Paul use her people's religion to start a war, and she walked away.",
+"show": "She watched Paul use her people's religion to start a war, and she walked away.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "In Part Three, she didn't just walk away. She went to war against him.",
+"show": "In Part Three, she didn't just walk away. She went to war against him.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "And she's not alone. Fighting next to her are two teenagers. A boy named Leto, and a girl named Gah-nee-ma.",
+"show": "And she's not alone. Fighting next to her are two teenagers. A boy named Leto, and a girl named Ghanima.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "They're twins. Chani is their mother. And Paul is their father.",
+"show": "They're twins. Chani is their mother. And Paul is their father.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The Sand Spider",
+"t": "They just don't know it.",
+"show": "They just don't know it.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "So how does that happen? How do the Emperor of the universe and the leader of the rebellion have secret children together?",
+"show": "So how does that happen? How do the Emperor of the universe and the leader of the rebellion have secret children together?",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "The movie explains it in pieces. At some point after Part Two, Paul and Chani made peace with each other.",
+"show": "The movie explains it in pieces. At some point after Part Two, Paul and Chani made peace with each other.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "Long enough to have twins.",
+"show": "Long enough to have twins.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "But then Paul had a vision. A future where Chani dies. And in that future, it's his hand that kills her.",
+"show": "But then Paul had a vision. A future where Chani dies. And in that future, it's his hand that kills her.",
+"ex": 0.65
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "Think about what that does to someone who sees the future. Paul believes his visions always come true.",
+"show": "Think about what that does to someone who sees the future. Paul believes his visions always come true.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "So he does the only thing he thinks can save her. He leaves.",
+"show": "So he does the only thing he thinks can save her. He leaves.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "He pushes Chani away. He stays away from his own children.",
+"show": "He pushes Chani away. He stays away from his own children.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "He lets them grow up in the desert as Fremen, with no idea who their father is.",
+"show": "He lets them grow up in the desert as Fremen, with no idea who their father is.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "He thinks distance is the only thing keeping them alive.",
+"show": "He thinks distance is the only thing keeping them alive.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Why Paul left his family",
+"t": "And that one decision, made out of love, is what sets up the entire ending.",
+"show": "And that one decision, made out of love, is what sets up the entire ending.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "Meanwhile, Paul's enemies are teaming up.",
+"show": "Meanwhile, Paul's enemies are teaming up.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "And this is the part of the movie that's easy to get lost in, so let's make it simple.",
+"show": "And this is the part of the movie that's easy to get lost in, so let's make it simple.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "There are four groups who want Paul gone.",
+"show": "There are four groups who want Paul gone.",
+"ex": 0.65
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "The Bene Gesserit, the secret sisterhood of witches, led by Reverend Mother Mohiam.",
+"show": "The Bene Gesserit, the secret sisterhood of witches, led by Reverend Mother Mohiam.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "They spent centuries trying to create Paul, and he slipped out of their control.",
+"show": "They spent centuries trying to create Paul, and he slipped out of their control.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "The Spacing Guild. They pilot every ship in the universe, and they need spice to do it. Their Navigator has a special trick.",
+"show": "The Spacing Guild. They pilot every ship in the universe, and they need spice to do it. Their Navigator has a special trick.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "He can hide things from Paul's visions.",
+"show": "He can hide things from Paul's visions.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "Princess Irulan. Paul's wife, in name only. She knows he will never love her.",
+"show": "Princess Irulan. Paul's wife, in name only. She knows he will never love her.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "And the new player. Sigh-tail. Played by Robert Pattinson. He's a Face Dancer, from a group called the Tlay-lax-oo.",
+"show": "And the new player. Scytale. Played by Robert Pattinson. He's a Face Dancer, from a group called the Tleilaxu.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "And a Face Dancer can change his face, his body, his voice. He can look like anyone.",
+"show": "And a Face Dancer can change his face, his body, his voice. He can look like anyone.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "At one point Sigh-tail even pretends to be Reverend Mother Mohiam, to test Irulan. She doesn't fall for it.",
+"show": "At one point Scytale even pretends to be Reverend Mother Mohiam, to test Irulan. She doesn't fall for it.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "But she does join the plot.",
+"show": "But she does join the plot.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The conspiracy",
+"t": "And then they bring in one more ally. Chani, and her rebels.",
+"show": "And then they bring in one more ally. Chani, and her rebels.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "So what's the plan? It's actually really clever.",
+"show": "So what's the plan? It's actually really clever.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "Here's the rule of Dune. Spice only comes from one planet. Arrakis. And it only exists because of the sandworms.",
+"show": "Here's the rule of Dune. Spice only comes from one planet. Arrakis. And it only exists because of the sandworms.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "That's Paul's whole power. Whoever controls Arrakis controls the spice. Whoever controls the spice controls the universe.",
+"show": "That's Paul's whole power. Whoever controls Arrakis controls the spice. Whoever controls the spice controls the universe.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "So the conspirators think: what if we take a sandworm off the planet?",
+"show": "So the conspirators think: what if we take a sandworm off the planet?",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "Put a worm on another world, and that world could start making spice too. Arrakis wouldn't be the only source anymore.",
+"show": "Put a worm on another world, and that world could start making spice too. Arrakis wouldn't be the only source anymore.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "And Paul's grip on the universe would start to slip.",
+"show": "And Paul's grip on the universe would start to slip.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "They don't need to kill the emperor. They just need to steal his monopoly.",
+"show": "They don't need to kill the emperor. They just need to steal his monopoly.",
+"ex": 0.65
+},
+{
+"ch": "CH5 The plan: steal a sandworm",
+"t": "And Chani's rebels are going to help them trap a worm, using worm traps that are completely outlawed.",
+"show": "And Chani's rebels are going to help them trap a worm, using worm traps that are completely outlawed.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The gift",
+"t": "To keep Paul distracted, the conspirators send him a gift.",
+"show": "To keep Paul distracted, the conspirators send him a gift.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The gift",
+"t": "Irulan sets up a meeting between Paul, the Guild Navigator, and the Bene Gesserit. And they hand Paul something impossible.",
+"show": "Irulan sets up a meeting between Paul, the Guild Navigator, and the Bene Gesserit. And they hand Paul something impossible.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The gift",
+"t": "A go-la.",
+"show": "A ghola.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The gift",
+"t": "A go-la is a person grown from the body of someone who died. Same face. Same body. Maybe even some of the same memories.",
+"show": "A ghola is a person grown from the body of someone who died. Same face. Same body. Maybe even some of the same memories.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The gift",
+"t": "This one is called Hate. And he looks exactly like Duncan Idaho. Jason Momoa. The friend who died protecting Paul in the first movie.",
+"show": "This one is called Hayt. And he looks exactly like Duncan Idaho. Jason Momoa. The friend who died protecting Paul in the first movie.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The gift",
+"t": "It's a trap, and Paul probably knows it. The meeting turns ugly. Paul uses the Voice to torture Irulan.",
+"show": "It's a trap, and Paul probably knows it. The meeting turns ugly. Paul uses the Voice to torture Irulan.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The gift",
+"t": "Alia kills most of the guests.",
+"show": "Alia kills most of the guests.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The gift",
+"t": "And Paul keeps Hate anyway.",
+"show": "And Paul keeps Hayt anyway.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The gift",
+"t": "Because even an emperor who sees the future can't say no to getting his friend back.",
+"show": "Because even an emperor who sees the future can't say no to getting his friend back.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The stone burner",
+"t": "Then the conspiracy makes its move.",
+"show": "Then the conspiracy makes its move.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The stone burner",
+"t": "Paul is pulled into a trap on Arrakis, set up through Sigh-tail. And the weapon is something called a stone burner.",
+"show": "Paul is pulled into a trap on Arrakis, set up through Scytale. And the weapon is something called a stone burner.",
+"ex": 0.65
+},
+{
+"ch": "CH7 The stone burner",
+"t": "An atomic weapon that burns so bright, it destroys the eyes of anyone who looks at it.",
+"show": "An atomic weapon that burns so bright, it destroys the eyes of anyone who looks at it.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The stone burner",
+"t": "Paul survives. But he's blinded. His eyes turn scarred and black.",
+"show": "Paul survives. But he's blinded. His eyes turn scarred and black.",
+"ex": 0.65
+},
+{
+"ch": "CH7 The stone burner",
+"t": "Normally, that's the end of a ruler. In Fremen culture, blind men are supposed to go out into the desert.",
+"show": "Normally, that's the end of a ruler. In Fremen culture, blind men are supposed to go out into the desert.",
+"ex": 0.65
+},
+{
+"ch": "CH7 The stone burner",
+"t": "But Paul doesn't need his eyes. He can still see through his visions.",
+"show": "But Paul doesn't need his eyes. He can still see through his visions.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The stone burner",
+"t": "He sees the future so clearly that he can walk around and fight like nothing happened.",
+"show": "He sees the future so clearly that he can walk around and fight like nothing happened.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The stone burner",
+"t": "Which is incredibly cool. And also kind of terrifying. Because it means Paul is now living entirely inside his own prophecy.",
+"show": "Which is incredibly cool. And also kind of terrifying. Because it means Paul is now living entirely inside his own prophecy.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "And that brings us to the biggest sequence in the whole movie.",
+"show": "And that brings us to the biggest sequence in the whole movie.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "Paul heads out into the desert to stop the worm heist. Chani has set the trap. Sigh-tail is there.",
+"show": "Paul heads out into the desert to stop the worm heist. Chani has set the trap. Scytale is there.",
+"ex": 0.65
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "A ship is waiting to carry a sandworm off the planet.",
+"show": "A ship is waiting to carry a sandworm off the planet.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "And Paul does what Paul does best. He rides a sandworm straight into battle.",
+"show": "And Paul does what Paul does best. He rides a sandworm straight into battle.",
+"ex": 0.95
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "This is the moment people are calling one of the most stunning things the whole series has ever done. Worms everywhere. Ships firing.",
+"show": "This is the moment people are calling one of the most stunning things the whole series has ever done. Worms everywhere. Ships firing.",
+"ex": 0.95
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "Blind Paul, riding a worm through the chaos.",
+"show": "Blind Paul, riding a worm through the chaos.",
+"ex": 0.65
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "The ship carrying the worm starts firing back at him. Paul's army takes it down, and the heist fails.",
+"show": "The ship carrying the worm starts firing back at him. Paul's army takes it down, and the heist fails.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "And in the middle of the fight, something small happens that matters a lot. Paul saves people.",
+"show": "And in the middle of the fight, something small happens that matters a lot. Paul saves people.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "He sends Hate to safety with a parachute.",
+"show": "He sends Hayt to safety with a parachute.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "And when Leto, Gah-nee-ma and Chani come at him, ready to fight, he does the same for them.",
+"show": "And when Leto, Ghanima and Chani come at him, ready to fight, he does the same for them.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "His own kids are trying to kill him. And he's saving their lives.",
+"show": "His own kids are trying to kill him. And he's saving their lives.",
+"ex": 0.65
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "Then he turns to Chani and tells her: it's yours now.",
+"show": "Then he turns to Chani and tells her: it's yours now.",
+"ex": 0.8
+},
+{
+"ch": "CH8 The sandworm battle",
+"t": "He's giving Arrakis back to the Fremen.",
+"show": "He's giving Arrakis back to the Fremen.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The reunion",
+"t": "For a moment, it looks like this might actually work out.",
+"show": "For a moment, it looks like this might actually work out.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The reunion",
+"t": "Paul finally tells Chani the truth. Why he left. The vision. How he believed staying away was the only way to keep her alive.",
+"show": "Paul finally tells Chani the truth. Why he left. The vision. How he believed staying away was the only way to keep her alive.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The reunion",
+"t": "And they reunite. After everything. After the war, the rebellion, the years apart. It's the most human Paul has been in the entire movie.",
+"show": "And they reunite. After everything. After the war, the rebellion, the years apart. It's the most human Paul has been in the entire movie.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The reunion",
+"t": "And right there, the movie makes you hope. Maybe the vision was wrong. Maybe he changed the future.",
+"show": "And right there, the movie makes you hope. Maybe the vision was wrong. Maybe he changed the future.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The reunion",
+"t": "He didn't.",
+"show": "He didn't.",
+"ex": 0.95
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "Chani is stabbed. And it's Paul who does it.",
+"show": "Chani is stabbed. And it's Paul who does it.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "Or at least, that's who she sees.",
+"show": "Or at least, that's who she sees.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "Remember Sigh-tail, the Face Dancer who can look like anyone? He was wearing Paul's face. He got close to Chani because she trusted him.",
+"show": "Remember Scytale, the Face Dancer who can look like anyone? He was wearing Paul's face. He got close to Chani because she trusted him.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "And he stabbed her.",
+"show": "And he stabbed her.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "So Paul's vision did come true. Chani died at Paul's hand. Just not the hand he thought.",
+"show": "So Paul's vision did come true. Chani died at Paul's hand. Just not the hand he thought.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "And this is what makes it so cruel. Everything Paul did to stop that vision is what made it happen.",
+"show": "And this is what makes it so cruel. Everything Paul did to stop that vision is what made it happen.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "He pushed her away to protect her. And that distance is exactly what let a fake Paul get close enough to kill her.",
+"show": "He pushed her away to protect her. And that distance is exactly what let a fake Paul get close enough to kill her.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "As Chani is dying, she asks to see her children one last time. And Sigh-tail grants it.",
+"show": "As Chani is dying, she asks to see her children one last time. And Scytale grants it.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "He changes his face into Leto and Gah-nee-ma.",
+"show": "He changes his face into Leto and Ghanima.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Who really killed Chani",
+"t": "She dies looking at a fake version of her kids. Made by the man who killed her.",
+"show": "She dies looking at a fake version of her kids. Made by the man who killed her.",
+"ex": 0.65
+},
+{
+"ch": "CH11 The offer",
+"t": "And then, Sigh-tail makes Paul an offer.",
+"show": "And then, Scytale makes Paul an offer.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "The Tlay-lax-oo can bring Chani back. As a go-la. Just like Hate. Same face, same body, maybe even her memories.",
+"show": "The Tleilaxu can bring Chani back. As a ghola. Just like Hayt. Same face, same body, maybe even her memories.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "All Paul has to do is give up the throne and hand power to Sigh-tail and his allies.",
+"show": "All Paul has to do is give up the throne and hand power to Scytale and his allies.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "Think about how tempting that is. Paul already has a go-la of his best friend standing right next to him.",
+"show": "Think about how tempting that is. Paul already has a ghola of his best friend standing right next to him.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "He knows it can be done.",
+"show": "He knows it can be done.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "And Sigh-tail makes the offer wearing Chani's face.",
+"show": "And Scytale makes the offer wearing Chani's face.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "Paul says no.",
+"show": "Paul says no.",
+"ex": 0.95
+},
+{
+"ch": "CH11 The offer",
+"t": "He kills Sigh-tail. And he lets Chani rest.",
+"show": "He kills Scytale. And he lets Chani rest.",
+"ex": 0.65
+},
+{
+"ch": "CH11 The offer",
+"t": "Because he knows that whatever comes back wouldn't really be her.",
+"show": "Because he knows that whatever comes back wouldn't really be her.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The offer",
+"t": "And because handing the universe to the people who just murdered her would be its own kind of disaster.",
+"show": "And because handing the universe to the people who just murdered her would be its own kind of disaster.",
+"ex": 0.65
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "Here's how it ends.",
+"show": "Here's how it ends.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "Alia, on Paul's orders, sets the Fremen free. Then she gives Leto and Gah-nee-ma the Atreides family ring.",
+"show": "Alia, on Paul's orders, sets the Fremen free. Then she gives Leto and Ghanima the Atreides family ring.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "For the first time, the twins learn who they really are. They're Atreides. They're the children of the emperor.",
+"show": "For the first time, the twins learn who they really are. They're Atreides. They're the children of the emperor.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "Stilgar receives a final message from Paul, asking him to love the children as if they were his own.",
+"show": "Stilgar receives a final message from Paul, asking him to love the children as if they were his own.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "And Paul takes Chani's blue scarf, ties it over his ruined eyes, and walks alone into the deep desert.",
+"show": "And Paul takes Chani's blue scarf, ties it over his ruined eyes, and walks alone into the deep desert.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "That's the Fremen law for the blind.",
+"show": "That's the Fremen law for the blind.",
+"ex": 0.65
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "As he walks, he calls a sandworm.",
+"show": "As he walks, he calls a sandworm.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "And he repeats the very first words he ever heard Chani say in his visions, way back in the first movie.",
+"show": "And he repeats the very first words he ever heard Chani say in his visions, way back in the first movie.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "My planet is so beautiful when the sun is low.",
+"show": "My planet is so beautiful when the sun is low.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "We never actually see him die. But Irulan's voice tells us. Paul chose to end his life as a man. Not as a god.",
+"show": "We never actually see him die. But Irulan's voice tells us. Paul chose to end his life as a man. Not as a god.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The walk into the desert",
+"t": "The last shot of the movie? Leto and Gah-nee-ma, sitting together on a dune, holding each other and crying.",
+"show": "The last shot of the movie? Leto and Ghanima, sitting together on a dune, holding each other and crying.",
+"ex": 0.65
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Before we talk about what it means, a few details that are easy to miss on the first watch.",
+"show": "Before we talk about what it means, a few details that are easy to miss on the first watch.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "One. The Guild Navigator, the one hiding the conspiracy from Paul's visions, doesn't make it. Alia kills him.",
+"show": "One. The Guild Navigator, the one hiding the conspiracy from Paul's visions, doesn't make it. Alia kills him.",
+"ex": 0.65
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Paul's sister is a lot scarier in this movie than people expected.",
+"show": "Paul's sister is a lot scarier in this movie than people expected.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Two. Hate, the Duncan Idaho go-la, wasn't just a gift. He was a distraction.",
+"show": "Two. Hayt, the Duncan Idaho ghola, wasn't just a gift. He was a distraction.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Something to keep Paul looking the wrong way while the real plan played out.",
+"show": "Something to keep Paul looking the wrong way while the real plan played out.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Three. Those parachutes.",
+"show": "Three. Those parachutes.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "In the middle of a battle, a blind emperor who sees the future takes the time to save his friend, his kids, and the woman fighting against him.",
+"show": "In the middle of a battle, a blind emperor who sees the future takes the time to save his friend, his kids, and the woman fighting against him.",
+"ex": 0.65
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "That's the moment the movie shows you Paul is still human underneath the god.",
+"show": "That's the moment the movie shows you Paul is still human underneath the god.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Four. The blue scarf. Chani wore it through the whole trilogy.",
+"show": "Four. The blue scarf. Chani wore it through the whole trilogy.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "Paul wearing it over his eyes at the end means he walks into the desert carrying her with him.",
+"show": "Paul wearing it over his eyes at the end means he walks into the desert carrying her with him.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "And five. The very first line of the very first movie was Chani's voice, talking about her planet.",
+"show": "And five. The very first line of the very first movie was Chani's voice, talking about her planet.",
+"ex": 0.8
+},
+{
+"ch": "CH12B Details you might have missed",
+"t": "The very last thing Paul says is the same line. The whole trilogy starts and ends with her.",
+"show": "The very last thing Paul says is the same line. The whole trilogy starts and ends with her.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "So, what does it all mean?",
+"show": "So, what does it all mean?",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "For three movies, people kept treating Paul like the hero. The chosen one. The messiah.",
+"show": "For three movies, people kept treating Paul like the hero. The chosen one. The messiah.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "And the director, Denis Villeneuve, has said he wanted Paul's story to be a warning, not a celebration.",
+"show": "And the director, Denis Villeneuve, has said he wanted Paul's story to be a warning, not a celebration.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "Part One showed a boy who lost everything.",
+"show": "Part One showed a boy who lost everything.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "Part Two showed that boy becoming a leader people would die for.",
+"show": "Part Two showed that boy becoming a leader people would die for.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "And Part Three shows what that actually costs. Billions of lives. His sight. The woman he loved.",
+"show": "And Part Three shows what that actually costs. Billions of lives. His sight. The woman he loved.",
+"ex": 0.65
+},
+{
+"ch": "CH13 What the ending means",
+"t": "Walking into the desert is Paul's last real choice. He finally does the one thing a god can't do. He gives it up.",
+"show": "Walking into the desert is Paul's last real choice. He finally does the one thing a god can't do. He gives it up.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "He frees the Fremen. He refuses the fake Chani. He leaves the power and the prophecy behind.",
+"show": "He frees the Fremen. He refuses the fake Chani. He leaves the power and the prophecy behind.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "And Chani was right all along.",
+"show": "And Chani was right all along.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "From the end of Part Two, she was the only one who saw the messiah story for what it was.",
+"show": "From the end of Part Two, she was the only one who saw the messiah story for what it was.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the ending means",
+"t": "The movie basically gives her the last word.",
+"show": "The movie basically gives her the last word.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "Now, here's the strange part. This movie is dividing people.",
+"show": "Now, here's the strange part. This movie is dividing people.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "It's the lowest rated Dune movie of the three with critics. Some reviewers called it messy.",
+"show": "It's the lowest rated Dune movie of the three with critics. Some reviewers called it messy.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "Some called it a stunning ending to one of the great film trilogies.",
+"show": "Some called it a stunning ending to one of the great film trilogies.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "The biggest complaint is that it feels less like a third chapter and more like an epilogue. Part Two felt like the big finish.",
+"show": "The biggest complaint is that it feels less like a third chapter and more like an epilogue. Part Two felt like the big finish.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "Part Three is quieter, sadder, and a lot more complicated.",
+"show": "Part Three is quieter, sadder, and a lot more complicated.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "The biggest praise? The visuals. That sandworm battle. And the fact that it doesn't give you a happy ending.",
+"show": "The biggest praise? The visuals. That sandworm battle. And the fact that it doesn't give you a happy ending.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "It gives you the ending the story was always heading toward.",
+"show": "It gives you the ending the story was always heading toward.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "And it came out the same weekend as Avengers: Doomsday, in what was expected to be the biggest box office weekend ever.",
+"show": "And it came out the same weekend as Avengers: Doomsday, in what was expected to be the biggest box office weekend ever.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are split",
+"t": "Two giant movies. Both with endings people are still arguing about.",
+"show": "Two giant movies. Both with endings people are still arguing about.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "So, is this the end of Dune?",
+"show": "So, is this the end of Dune?",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "For Denis Villeneuve, it probably is. This is likely his final Dune movie.",
+"show": "For Denis Villeneuve, it probably is. This is likely his final Dune movie.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "But not for the story. Frank Herbert wrote more books. And the next one is called Children of Dune.",
+"show": "But not for the story. Frank Herbert wrote more books. And the next one is called Children of Dune.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "Guess who it's about. Leto and Gah-nee-ma.",
+"show": "Guess who it's about. Leto and Ghanima.",
+"ex": 0.95
+},
+{
+"ch": "CH15 What happens next",
+"t": "In the books, those twins become even more powerful than their father.",
+"show": "In the books, those twins become even more powerful than their father.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "And Leto especially goes somewhere so strange, it makes everything Paul did look small.",
+"show": "And Leto especially goes somewhere so strange, it makes everything Paul did look small.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "Some fans are already wondering if the movie was setting him up for it.",
+"show": "Some fans are already wondering if the movie was setting him up for it.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What happens next",
+"t": "So that final shot, the two kids crying on a dune? That's not just a sad ending.",
+"show": "So that final shot, the two kids crying on a dune? That's not just a sad ending.",
+"ex": 0.65
+},
+{
+"ch": "CH15 What happens next",
+"t": "That might be the beginning of something even bigger.",
+"show": "That might be the beginning of something even bigger.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "So here's Dune: Part Three in one breath.",
+"show": "So here's Dune: Part Three in one breath.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "Paul saw a future where he killed Chani, so he left. That distance let Sigh-tail wear his face and kill her anyway.",
+"show": "Paul saw a future where he killed Chani, so he left. That distance let Scytale wear his face and kill her anyway.",
+"ex": 0.65
+},
+{
+"ch": "CH16 Before you go",
+"t": "Paul refused to bring her back, set the Fremen free, and walked into the desert as a man, not a god.",
+"show": "Paul refused to bring her back, set the Fremen free, and walked into the desert as a man, not a god.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "And his kids are left on a dune, holding the future.",
+"show": "And his kids are left on a dune, holding the future.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "Now I want to know. Was Paul a hero, a villain, or something in between? Tell me in the comments.",
+"show": "Now I want to know. Was Paul a hero, a villain, or something in between? Tell me in the comments.",
+"ex": 0.95
+},
+{
+"ch": "CH16 Before you go",
+"t": "And if you're new here, I have a video that explains the whole Dune story from the very beginning. It's on the channel.",
+"show": "And if you're new here, I have a video that explains the whole Dune story from the very beginning. It's on the channel.",
+"ex": 0.8
+}
+]

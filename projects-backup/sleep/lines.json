@@ -1,0 +1,884 @@
+[
+{
+"ch": "HOOK",
+"t": "Tonight, while you sleep, your body is going to paralyze you on purpose. Your brain is going to wash itself.",
+"show": "Tonight, while you sleep, your body is going to paralyze you on purpose. Your brain is going to wash itself.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "And at some point, you'll probably feel like you're falling off a cliff.",
+"show": "And at some point, you'll probably feel like you're falling off a cliff.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "You won't remember almost any of it.",
+"show": "You won't remember almost any of it.",
+"ex": 0.8
+},
+{
+"ch": "HOOK",
+"t": "So let's follow one night, from the moment your head hits the pillow to the second your alarm goes off.",
+"show": "So let's follow one night, from the moment your head hits the pillow to the second your alarm goes off.",
+"ex": 0.8
+},
+{
+"ch": "HOOK",
+"t": "Every weird thing your body does, in order. And the last one is the strangest.",
+"show": "Every weird thing your body does, in order. And the last one is the strangest.",
+"ex": 0.95
+},
+{
+"ch": "CH1 Lights out",
+"t": "Eleven PM. You're in bed. Lights off. Phone finally down. Mostly.",
+"show": "Eleven PM. You're in bed. Lights off. Phone finally down. Mostly.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "The first thing that happens isn't in your brain. It's your temperature.",
+"show": "The first thing that happens isn't in your brain. It's your temperature.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "To fall asleep, your body actually needs to cool down. Your core temperature starts dropping, and it keeps dropping through the night.",
+"show": "To fall asleep, your body actually needs to cool down. Your core temperature starts dropping, and it keeps dropping through the night.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "That's why a cold room helps you fall asleep faster, and why one leg out of the blanket somehow feels perfect.",
+"show": "That's why a cold room helps you fall asleep faster, and why one leg out of the blanket somehow feels perfect.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "Your body is pushing heat out through your hands and feet.",
+"show": "Your body is pushing heat out through your hands and feet.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "Which is also why your feet can feel weirdly warm right before you pass out.",
+"show": "Which is also why your feet can feel weirdly warm right before you pass out.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "Meanwhile, a chemical called melatonin has been rising since the sun went down. Think of it like a sign on your brain's door.",
+"show": "Meanwhile, a chemical called melatonin has been rising since the sun went down. Think of it like a sign on your brain's door.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "It doesn't knock you out. It just says, it's night, start closing up.",
+"show": "It doesn't knock you out. It just says, it's night, start closing up.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "And then there's a pressure building in your head you can't feel.",
+"show": "And then there's a pressure building in your head you can't feel.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "All day, a substance called a-denno-seen has been piling up in your brain. The longer you're awake, the more of it there is.",
+"show": "All day, a substance called adenosine has been piling up in your brain. The longer you're awake, the more of it there is.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "That heavy, sleepy feeling? That's the pile.",
+"show": "That heavy, sleepy feeling? That's the pile.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "Coffee works by blocking it. It doesn't remove the pile. It just hides it.",
+"show": "Coffee works by blocking it. It doesn't remove the pile. It just hides it.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Lights out",
+"t": "Which is why, when the caffeine wears off, the tiredness hits you all at once.",
+"show": "Which is why, when the caffeine wears off, the tiredness hits you all at once.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "Eleven twenty. You're drifting. Thoughts are getting strange. Random images. A conversation that makes no sense.",
+"show": "Eleven twenty. You're drifting. Thoughts are getting strange. Random images. A conversation that makes no sense.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "And then. You fall. Off a step, off a cliff, off nothing. Your whole body jolts and you're wide awake.",
+"show": "And then. You fall. Off a step, off a cliff, off nothing. Your whole body jolts and you're wide awake.",
+"ex": 0.95
+},
+{
+"ch": "CH2 The fall",
+"t": "That's called a hip-nick jerk. And you're not alone. Around seventy percent of people get them at some point.",
+"show": "That's called a hypnic jerk. And you're not alone. Around seventy percent of people get them at some point.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "About one in ten get them every day.",
+"show": "About one in ten get them every day.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "Nobody knows exactly why it happens. But here's the leading idea.",
+"show": "Nobody knows exactly why it happens. But here's the leading idea.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "As you fall asleep, your muscles relax really fast. And your brain, still half awake, notices your body going limp.",
+"show": "As you fall asleep, your muscles relax really fast. And your brain, still half awake, notices your body going limp.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "It misreads that as falling. So it panics and fires a signal to catch yourself.",
+"show": "It misreads that as falling. So it panics and fires a signal to catch yourself.",
+"ex": 0.65
+},
+{
+"ch": "CH2 The fall",
+"t": "Some scientists think it's an old leftover from our ancestors.",
+"show": "Some scientists think it's an old leftover from our ancestors.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "If you're a primate sleeping in a tree, and your body suddenly goes loose, you'd better grab on.",
+"show": "If you're a primate sleeping in a tree, and your body suddenly goes loose, you'd better grab on.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "So the next time you jolt awake at night, that's basically your brain trying to stop you from falling out of a tree that isn't there.",
+"show": "So the next time you jolt awake at night, that's basically your brain trying to stop you from falling out of a tree that isn't there.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The fall",
+"t": "Being tired, stressed, or drinking caffeine late makes it more likely. Which is why it hits hardest on the nights you most need sleep.",
+"show": "Being tired, stressed, or drinking caffeine late makes it more likely. Which is why it hits hardest on the nights you most need sleep.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "Eleven forty. This time you stay down. And now sleep comes in stages.",
+"show": "Eleven forty. This time you stay down. And now sleep comes in stages.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "First light sleep. Your heart slows down. Your breathing gets slower and more regular. Your eyes roll slowly under your lids.",
+"show": "First light sleep. Your heart slows down. Your breathing gets slower and more regular. Your eyes roll slowly under your lids.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "Then deeper. And deeper. Until you hit the deepest stage of the night. Deep sleep. Slow wave sleep.",
+"show": "Then deeper. And deeper. Until you hit the deepest stage of the night. Deep sleep. Slow wave sleep.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "If someone tried to wake you right now, it would be hard.",
+"show": "If someone tried to wake you right now, it would be hard.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "And if they managed it, you'd be groggy and confused, like your brain was rebooting. Because in a way, it is.",
+"show": "And if they managed it, you'd be groggy and confused, like your brain was rebooting. Because in a way, it is.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "Here's something wild. During this stage, your senses aren't all switched off equally.",
+"show": "Here's something wild. During this stage, your senses aren't all switched off equally.",
+"ex": 0.95
+},
+{
+"ch": "CH3 Going under",
+"t": "Sound can still wake you up. That's why alarms work.",
+"show": "Sound can still wake you up. That's why alarms work.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "But smell? Almost nothing. In a study at Brown University, researchers let sleeping people breathe in strong smells.",
+"show": "But smell? Almost nothing. In a study at Brown University, researchers let sleeping people breathe in strong smells.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "Peppermint, and a chemical that smells like smoke from a fire. Awake, everyone noticed instantly. Asleep, they slept right through it.",
+"show": "Peppermint, and a chemical that smells like smoke from a fire. Awake, everyone noticed instantly. Asleep, they slept right through it.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "A loud tone woke them up almost every time.",
+"show": "A loud tone woke them up almost every time.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Going under",
+"t": "That's one big reason smoke alarms beep instead of relying on your nose. Your nose basically clocks out when you fall asleep.",
+"show": "That's one big reason smoke alarms beep instead of relying on your nose. Your nose basically clocks out when you fall asleep.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "Midnight. You're in deep sleep. And this is when your body starts its real work.",
+"show": "Midnight. You're in deep sleep. And this is when your body starts its real work.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "First, growth. A big burst of growth hormone gets released during deep sleep. For kids that's literally growing. For adults, it's repair.",
+"show": "First, growth. A big burst of growth hormone gets released during deep sleep. For kids that's literally growing. For adults, it's repair.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "Muscles, tissues, all the small damage from the day.",
+"show": "Muscles, tissues, all the small damage from the day.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "Second, your immune system. Sleep is when a lot of your body's defense work gets done.",
+"show": "Second, your immune system. Sleep is when a lot of your body's defense work gets done.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "It's part of why you sleep so much when you're sick, and why you get sick more easily when you don't sleep.",
+"show": "It's part of why you sleep so much when you're sick, and why you get sick more easily when you don't sleep.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "Third, and this is the coolest one. Your brain washes itself.",
+"show": "Third, and this is the coolest one. Your brain washes itself.",
+"ex": 0.95
+},
+{
+"ch": "CH4 The night shift",
+"t": "Your brain is always making waste. Leftover proteins from all that thinking.",
+"show": "Your brain is always making waste. Leftover proteins from all that thinking.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "And the rest of your body has a cleaning system to carry waste away. But it doesn't really reach the brain.",
+"show": "And the rest of your body has a cleaning system to carry waste away. But it doesn't really reach the brain.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "In 2012, scientists at the University of Rochester found the brain has its own cleaning system. They called it the glimfatic system.",
+"show": "In 2012, scientists at the University of Rochester found the brain has its own cleaning system. They called it the glymphatic system.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "And the next year, they found something even bigger. In mice, it's mostly switched on during sleep.",
+"show": "And the next year, they found something even bigger. In mice, it's mostly switched on during sleep.",
+"ex": 0.65
+},
+{
+"ch": "CH4 The night shift",
+"t": "While the animals slept, the space between brain cells seemed to open up, and fluid rushed through, flushing out waste.",
+"show": "While the animals slept, the space between brain cells seemed to open up, and fluid rushed through, flushing out waste.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "Including a protein linked to Alzheimer's disease.",
+"show": "Including a protein linked to Alzheimer's disease.",
+"ex": 0.8
+},
+{
+"ch": "CH4 The night shift",
+"t": "So when people say sleep clears your head? That might be more literal than anyone realized.",
+"show": "So when people say sleep clears your head? That might be more literal than anyone realized.",
+"ex": 0.8
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "Here's a quick one that sounds fake but isn't.",
+"show": "Here's a quick one that sounds fake but isn't.",
+"ex": 0.8
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "You're taller in the morning than at night.",
+"show": "You're taller in the morning than at night.",
+"ex": 0.95
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "Your spine is a stack of bones with squishy discs in between. All day, gravity squeezes those discs as you stand and walk.",
+"show": "Your spine is a stack of bones with squishy discs in between. All day, gravity squeezes those discs as you stand and walk.",
+"ex": 0.8
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "They lose a little fluid and get thinner.",
+"show": "They lose a little fluid and get thinner.",
+"ex": 0.8
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "When you lie down, the pressure comes off. The discs soak fluid back up and expand.",
+"show": "When you lie down, the pressure comes off. The discs soak fluid back up and expand.",
+"ex": 0.8
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "So by morning, you've grown. Not by a lot, usually around a centimeter. By evening, gravity has squished you back down.",
+"show": "So by morning, you've grown. Not by a lot, usually around a centimeter. By evening, gravity has squished you back down.",
+"ex": 0.8
+},
+{
+"ch": "CH5 Your body gets taller",
+"t": "Astronauts in space, with no gravity at all, can come back noticeably taller. For a while.",
+"show": "Astronauts in space, with no gravity at all, can come back noticeably taller. For a while.",
+"ex": 0.95
+},
+{
+"ch": "CH6 The paralysis",
+"t": "One AM. And now things get strange.",
+"show": "One AM. And now things get strange.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "About ninety minutes after you fell asleep, your brain does something completely different. It wakes up. Kind of.",
+"show": "About ninety minutes after you fell asleep, your brain does something completely different. It wakes up. Kind of.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "This is rem sleep. Rapid eye movement. Your eyes start darting around under your lids, fast, like you're watching something.",
+"show": "This is REM sleep. Rapid eye movement. Your eyes start darting around under your lids, fast, like you're watching something.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "Your brain activity looks almost like you're awake. Your heart rate and breathing get irregular.",
+"show": "Your brain activity looks almost like you're awake. Your heart rate and breathing get irregular.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "This is where most of your vivid dreams happen. The flying ones. The running ones. The showing up to school with no shoes ones.",
+"show": "This is where most of your vivid dreams happen. The flying ones. The running ones. The showing up to school with no shoes ones.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "And here's the problem. In your dream, you're running. Jumping. Fighting. If your body acted all of that out, you'd hurt yourself.",
+"show": "And here's the problem. In your dream, you're running. Jumping. Fighting. If your body acted all of that out, you'd hurt yourself.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "Or whoever's next to you.",
+"show": "Or whoever's next to you.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "So your brain does something kind of terrifying. It paralyzes you.",
+"show": "So your brain does something kind of terrifying. It paralyzes you.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The paralysis",
+"t": "During rem, the brainstem sends signals that switch off almost all of your muscles. Arms, legs, everything.",
+"show": "During REM, the brainstem sends signals that switch off almost all of your muscles. Arms, legs, everything.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The paralysis",
+"t": "Only your eyes and the muscles you breathe with keep moving.",
+"show": "Only your eyes and the muscles you breathe with keep moving.",
+"ex": 0.8
+},
+{
+"ch": "CH6 The paralysis",
+"t": "Every single night, several times a night, you are basically frozen. And you never notice. Because you're asleep.",
+"show": "Every single night, several times a night, you are basically frozen. And you never notice. Because you're asleep.",
+"ex": 0.65
+},
+{
+"ch": "CH6 The paralysis",
+"t": "Unless you're not.",
+"show": "Unless you're not.",
+"ex": 0.95
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "Sometimes the timing glitches. Your mind wakes up, but the paralysis hasn't switched off yet.",
+"show": "Sometimes the timing glitches. Your mind wakes up, but the paralysis hasn't switched off yet.",
+"ex": 0.65
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "You open your eyes. You can see your room. And you can't move. Can't talk. Can't even lift a finger.",
+"show": "You open your eyes. You can see your room. And you can't move. Can't talk. Can't even lift a finger.",
+"ex": 0.8
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "That's sleep paralysis. It usually lasts seconds, maybe a couple of minutes. But it can feel like forever.",
+"show": "That's sleep paralysis. It usually lasts seconds, maybe a couple of minutes. But it can feel like forever.",
+"ex": 0.65
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "And because part of your brain is still dreaming, some people see things. A shadow in the corner. A figure at the door.",
+"show": "And because part of your brain is still dreaming, some people see things. A shadow in the corner. A figure at the door.",
+"ex": 0.65
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "A heavy weight on their chest.",
+"show": "A heavy weight on their chest.",
+"ex": 0.8
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "For centuries, people all over the world explained this with stories about demons, witches, and ghosts. Sitting on sleepers. Holding them down.",
+"show": "For centuries, people all over the world explained this with stories about demons, witches, and ghosts. Sitting on sleepers. Holding them down.",
+"ex": 0.65
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "Different cultures, different names. Same experience.",
+"show": "Different cultures, different names. Same experience.",
+"ex": 0.8
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "How common is it? Studies vary a lot. One large review estimated around eight percent of people get it repeatedly.",
+"show": "How common is it? Studies vary a lot. One large review estimated around eight percent of people get it repeatedly.",
+"ex": 0.8
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "Students and people with disrupted sleep get it far more often.",
+"show": "Students and people with disrupted sleep get it far more often.",
+"ex": 0.8
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "If it ever happens to you, the main thing to know is that it's not dangerous, and it ends.",
+"show": "If it ever happens to you, the main thing to know is that it's not dangerous, and it ends.",
+"ex": 0.65
+},
+{
+"ch": "CH7 When you wake up frozen",
+"t": "Many people say focusing on moving one small thing, like a toe or a finger, helps break it.",
+"show": "Many people say focusing on moving one small thing, like a toe or a finger, helps break it.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Two AM. You've finished your first full cycle. And now you go around again.",
+"show": "Two AM. You've finished your first full cycle. And now you go around again.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Light sleep, deep sleep, rem. One loop takes around ninety minutes. Most people go through four to six loops a night.",
+"show": "Light sleep, deep sleep, REM. One loop takes around ninety minutes. Most people go through four to six loops a night.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "But the loops change. Early in the night, you get more deep sleep. Later, closer to morning, the rem periods get longer and longer.",
+"show": "But the loops change. Early in the night, you get more deep sleep. Later, closer to morning, the REM periods get longer and longer.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Which means the longest, wildest dreams of the night usually happen right before you wake up.",
+"show": "Which means the longest, wildest dreams of the night usually happen right before you wake up.",
+"ex": 0.95
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "And yet, you'll forget almost all of them.",
+"show": "And yet, you'll forget almost all of them.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Your brain is in a different chemical state during rem. The systems that normally write things into memory aren't working the same way.",
+"show": "Your brain is in a different chemical state during REM. The systems that normally write things into memory aren't working the same way.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "So unless you wake up during or right after a dream, it usually just vanishes.",
+"show": "So unless you wake up during or right after a dream, it usually just vanishes.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "That's why you can wake up with a dream perfectly clear, and five minutes later it's gone.",
+"show": "That's why you can wake up with a dream perfectly clear, and five minutes later it's gone.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "If you want to remember them, the trick is to write them down the second you wake up. Before you move.",
+"show": "If you want to remember them, the trick is to write them down the second you wake up. Before you move.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Before you check your phone.",
+"show": "Before you check your phone.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "And while you're dreaming, your brain isn't just making random movies. Sleep seems to play a big part in sorting memories.",
+"show": "And while you're dreaming, your brain isn't just making random movies. Sleep seems to play a big part in sorting memories.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Deciding what to keep from the day, what to connect, and what to throw away.",
+"show": "Deciding what to keep from the day, what to connect, and what to throw away.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Dreams you'll never remember",
+"t": "Ever gone to bed stuck on a problem, and woken up with the answer? That's not a coincidence.",
+"show": "Ever gone to bed stuck on a problem, and woken up with the answer? That's not a coincidence.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Three AM. Now let's talk about the things you do that other people notice.",
+"show": "Three AM. Now let's talk about the things you do that other people notice.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Snoring. When you sleep, the muscles in your throat relax. The airway gets narrower. Air rushing through a narrow, floppy tube makes it vibrate.",
+"show": "Snoring. When you sleep, the muscles in your throat relax. The airway gets narrower. Air rushing through a narrow, floppy tube makes it vibrate.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "That's the sound.",
+"show": "That's the sound.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Sleeping on your back makes it worse, because your tongue and jaw fall backward. That's why rolling someone onto their side often stops it.",
+"show": "Sleeping on your back makes it worse, because your tongue and jaw fall backward. That's why rolling someone onto their side often stops it.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Sleep talking. Most people do it at some point in their lives. Sometimes it's mumbling. Sometimes it's full sentences.",
+"show": "Sleep talking. Most people do it at some point in their lives. Sometimes it's mumbling. Sometimes it's full sentences.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "And no, it usually isn't some deep secret. Most of it is nonsense.",
+"show": "And no, it usually isn't some deep secret. Most of it is nonsense.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Teeth grinding.",
+"show": "Teeth grinding.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Some people clench and grind so hard at night that they wake up with a sore jaw or headaches, and have no idea why.",
+"show": "Some people clench and grind so hard at night that they wake up with a sore jaw or headaches, and have no idea why.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "And sleepwalking. This one happens in deep sleep, not in dreams.",
+"show": "And sleepwalking. This one happens in deep sleep, not in dreams.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "Part of the brain wakes up enough to move the body, while the rest stays asleep.",
+"show": "Part of the brain wakes up enough to move the body, while the rest stays asleep.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "People have walked around, opened doors, even made food. And remembered none of it.",
+"show": "People have walked around, opened doors, even made food. And remembered none of it.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The noises you make",
+"t": "And no, waking a sleepwalker won't hurt them. They'll just be very confused. The safest thing is to gently guide them back to bed.",
+"show": "And no, waking a sleepwalker won't hurt them. They'll just be very confused. The safest thing is to gently guide them back to bed.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "Four AM. Here's why you don't usually need the bathroom all night.",
+"show": "Four AM. Here's why you don't usually need the bathroom all night.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "At night, your body releases more of a hormone that tells your kidneys to make less urine.",
+"show": "At night, your body releases more of a hormone that tells your kidneys to make less urine.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "So you can go hours and hours without needing to go.",
+"show": "So you can go hours and hours without needing to go.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "If you're waking up a lot to pee, that system isn't always working perfectly, and it can be worth asking a doctor.",
+"show": "If you're waking up a lot to pee, that system isn't always working perfectly, and it can be worth asking a doctor.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "You also swallow way less. And your mouth makes much less saliva.",
+"show": "You also swallow way less. And your mouth makes much less saliva.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "Saliva normally washes away bacteria. So all night, those bacteria in your mouth have a party. That's morning breath.",
+"show": "Saliva normally washes away bacteria. So all night, those bacteria in your mouth have a party. That's morning breath.",
+"ex": 0.95
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "It's not that you did anything wrong. It's that the cleanup crew went home.",
+"show": "It's not that you did anything wrong. It's that the cleanup crew went home.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "And while we're here, let's kill one of the most famous sleep facts of all time.",
+"show": "And while we're here, let's kill one of the most famous sleep facts of all time.",
+"ex": 0.95
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "You've probably heard that people swallow about eight spiders a year in their sleep.",
+"show": "You've probably heard that people swallow about eight spiders a year in their sleep.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "There's no evidence for that. Spiders generally avoid big, breathing, vibrating things. Like a sleeping human.",
+"show": "There's no evidence for that. Spiders generally avoid big, breathing, vibrating things. Like a sleeping human.",
+"ex": 0.95
+},
+{
+"ch": "CH10 Your body stops peeing and swallowing",
+"t": "A snoring mouth is basically a scary cave with wind coming out of it.",
+"show": "A snoring mouth is basically a scary cave with wind coming out of it.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "Five AM. Still asleep. Still busy.",
+"show": "Five AM. Still asleep. Still busy.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "Your eyes are making tears all day, plus oils and mucus to keep them healthy. When you blink, it all gets swept away.",
+"show": "Your eyes are making tears all day, plus oils and mucus to keep them healthy. When you blink, it all gets swept away.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "But when you sleep, you don't blink. So it collects in the corners. Dries out.",
+"show": "But when you sleep, you don't blink. So it collects in the corners. Dries out.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "And by morning you have that crusty stuff in your eyes.",
+"show": "And by morning you have that crusty stuff in your eyes.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "Drool, though, is the opposite situation.",
+"show": "Drool, though, is the opposite situation.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "Your mouth makes less saliva at night, but if you sleep on your side or your face, with your mouth open, gravity wins.",
+"show": "Your mouth makes less saliva at night, but if you sleep on your side or your face, with your mouth open, gravity wins.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The crust and the drool",
+"t": "That wet spot on your pillow? Gravity.",
+"show": "That wet spot on your pillow? Gravity.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "Six AM. You're not awake. But your body is already getting ready.",
+"show": "Six AM. You're not awake. But your body is already getting ready.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "In the hours before you wake up, your body temperature starts climbing back up. Melatonin drops.",
+"show": "In the hours before you wake up, your body temperature starts climbing back up. Melatonin drops.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "And your body releases a hormone called cortisol, which helps get you going. It peaks not long after you wake.",
+"show": "And your body releases a hormone called cortisol, which helps get you going. It peaks not long after you wake.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "That's why some people wake up a minute before their alarm, every time. Your body has learned the schedule.",
+"show": "That's why some people wake up a minute before their alarm, every time. Your body has learned the schedule.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "It's been counting down for you.",
+"show": "It's been counting down for you.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "And it's also why waking up in the dark, on a weird schedule, feels so terrible.",
+"show": "And it's also why waking up in the dark, on a weird schedule, feels so terrible.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "You're forcing your body awake before it finished getting ready.",
+"show": "You're forcing your body awake before it finished getting ready.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "Ever been woken up in the middle of a deep sleep stage? That heavy, drugged feeling that lasts for ages? That's called sleep inertia.",
+"show": "Ever been woken up in the middle of a deep sleep stage? That heavy, drugged feeling that lasts for ages? That's called sleep inertia.",
+"ex": 0.8
+},
+{
+"ch": "CH12 The countdown to waking",
+"t": "Your brain literally isn't fully online yet.",
+"show": "Your brain literally isn't fully online yet.",
+"ex": 0.8
+},
+{
+"ch": "CH13 The alarm",
+"t": "Seven AM. The alarm goes off.",
+"show": "Seven AM. The alarm goes off.",
+"ex": 0.8
+},
+{
+"ch": "CH13 The alarm",
+"t": "And here's the strangest thing of all.",
+"show": "And here's the strangest thing of all.",
+"ex": 0.95
+},
+{
+"ch": "CH13 The alarm",
+"t": "You're coming out of one of the longest rem periods of the night. Your brain was dreaming. Your body was paralyzed.",
+"show": "You're coming out of one of the longest REM periods of the night. Your brain was dreaming. Your body was paralyzed.",
+"ex": 0.65
+},
+{
+"ch": "CH13 The alarm",
+"t": "And in about a second, all of it shuts off.",
+"show": "And in about a second, all of it shuts off.",
+"ex": 0.8
+},
+{
+"ch": "CH13 The alarm",
+"t": "The paralysis lifts. Your eyes open. And you just, get up. Like nothing happened.",
+"show": "The paralysis lifts. Your eyes open. And you just, get up. Like nothing happened.",
+"ex": 0.65
+},
+{
+"ch": "CH13 The alarm",
+"t": "You fell off a cliff that wasn't there. Your brain washed itself. You got taller. You were frozen solid several times.",
+"show": "You fell off a cliff that wasn't there. Your brain washed itself. You got taller. You were frozen solid several times.",
+"ex": 0.95
+},
+{
+"ch": "CH13 The alarm",
+"t": "You lived through dreams you'll never remember. Your body ran an entire factory all night long.",
+"show": "You lived through dreams you'll never remember. Your body ran an entire factory all night long.",
+"ex": 0.8
+},
+{
+"ch": "CH13 The alarm",
+"t": "And you think you just slept.",
+"show": "And you think you just slept.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Before you go",
+"t": "So that's one night. Every weird thing your body does, from lights out to alarm.",
+"show": "So that's one night. Every weird thing your body does, from lights out to alarm.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Before you go",
+"t": "Now I want to know. Which one have you actually felt? The falling, the paralysis, or waking up a minute before your alarm?",
+"show": "Now I want to know. Which one have you actually felt? The falling, the paralysis, or waking up a minute before your alarm?",
+"ex": 0.95
+},
+{
+"ch": "CH14 Before you go",
+"t": "Tell me in the comments.",
+"show": "Tell me in the comments.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Before you go",
+"t": "And if you want more videos about the strange stuff your body does without asking you, you know what to do. Goodnight.",
+"show": "And if you want more videos about the strange stuff your body does without asking you, you know what to do. Goodnight.",
+"ex": 0.95
+}
+]

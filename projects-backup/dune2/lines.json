@@ -1,0 +1,432 @@
+[
+{
+"ch": "HOOK",
+"t": "One kid takes over the entire galaxy. Billions of people die in his name. And he saw all of it coming.",
+"ex": 0.8
+},
+{
+"ch": "HOOK",
+"t": "That's where Dune: Part Three starts. So if you skipped the first two movies, or you just forgot everything, stay with me.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "This is the whole story, start to finish. Let's go.",
+"ex": 0.95
+},
+{
+"ch": "CH1",
+"t": "Okay. First, forget everything you know about sci-fi.",
+"ex": 0.95
+},
+{
+"ch": "CH1",
+"t": "Dune happens thousands of years in the future. And there are no smart computers. None.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "Humans banned machines that think, a long time ago.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "So instead, people train their minds to do the impossible.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "The galaxy is ruled by an Emperor. Under him are the Great Houses.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "Think of them like rich, powerful families, each one running its own planet.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "And all of them depend on one single planet. Arrakis. A giant desert. The people who live there just call it Dune.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "Now here's why everybody cares about a pile of sand.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "Arrakis is the only place in the entire universe that has spice.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "Spice is basically the most valuable thing in existence. It lets ships fold space and travel between stars.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "It makes you live longer. And if you take enough of it, it starts showing you the future.",
+"ex": 0.8
+},
+{
+"ch": "CH1",
+"t": "No spice, no space travel. No space travel, no empire. So whoever controls the spice, controls everything.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "But Arrakis does not want you there.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "It's so hot that going outside in the day can kill you. There's almost no water.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "People wear special suits that recycle their own sweat, and even their pee, back into drinking water.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "And under the sand? Sandworms. Hundreds of meters long. They hunt anything that makes a rhythm on the sand. Even footsteps.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "Somehow, people live there anyway. The Fremen. The desert people.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "They're tough, they're proud, and to them, water is everything. Wasting it is basically a crime.",
+"ex": 0.8
+},
+{
+"ch": "CH2",
+"t": "Off-worlders treat the Fremen like they're nothing. That turns out to be a huge mistake.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "So, Part One.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "The Emperor gives Arrakis to House Atreides. The leader is Duke Leto. With him is his partner, Lady Jessica, and their son.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "Their son, Paul.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "And on paper, that's amazing. They just got the richest planet in the galaxy. But the Duke knows something is off.",
+"ex": 0.95
+},
+{
+"ch": "CH3",
+"t": "Because Arrakis used to belong to their worst enemy. House Harkonnen.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "Led by the Baron, a cruel, terrifying man who wants the Atreides dead.",
+"ex": 0.65
+},
+{
+"ch": "CH3",
+"t": "And this is where it gets dark. The Emperor is secretly scared of Duke Leto. His army is getting too good.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "People like him too much.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "So the Emperor makes a deal. He helps the Harkonnens attack in the middle of the night.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "Someone inside the Duke's own house betrays him. The defenses go down. The Duke is captured, and he dies.",
+"ex": 0.65
+},
+{
+"ch": "CH3",
+"t": "Paul and Jessica barely escape into the open desert. With nothing.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "And that's where they meet the Fremen. Including a girl Paul keeps seeing in his dreams. Chani.",
+"ex": 0.8
+},
+{
+"ch": "CH3",
+"t": "That's how Part One ends. Two survivors, a desert, and a whole galaxy that thinks they're dead.",
+"ex": 0.65
+},
+{
+"ch": "CH4",
+"t": "But wait. Paul isn't just some rich kid.",
+"ex": 0.8
+},
+{
+"ch": "CH4",
+"t": "His mom, Jessica, belongs to the Bene Gesserit. A secret sisterhood with almost unreal powers.",
+"ex": 0.8
+},
+{
+"ch": "CH4",
+"t": "They can read people, control their bodies, even make you obey with just their voice.",
+"ex": 0.65
+},
+{
+"ch": "CH4",
+"t": "And for centuries, they've been doing something wild. Quietly controlling which powerful families have kids together. Like a breeding plan.",
+"ex": 0.95
+},
+{
+"ch": "CH4",
+"t": "Their goal? To create one person who can see the past and the future. They call him the Kwisatz Haderach.",
+"ex": 0.8
+},
+{
+"ch": "CH4",
+"t": "And Paul might be him.",
+"ex": 0.8
+},
+{
+"ch": "CH4",
+"t": "On Arrakis, surrounded by spice, his powers wake up. The visions get stronger.",
+"ex": 0.8
+},
+{
+"ch": "CH4",
+"t": "And in almost every future he sees, it's the same nightmare. A holy war. Armies of Fremen marching across the universe.",
+"ex": 0.65
+},
+{
+"ch": "CH4",
+"t": "In his name.",
+"ex": 0.8
+},
+{
+"ch": "CH4",
+"t": "That's what Paul is most afraid of. And that's the whole point of Part Two.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "In Part Two, Paul lives with the Fremen. He learns how to survive the desert. And yes, he rides a sandworm.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "He falls in love with Chani. And for a while, it's actually kind of beautiful.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "But a lot of the Fremen think Paul is their messiah. A savior from an old prophecy. And here's the twist.",
+"ex": 0.95
+},
+{
+"ch": "CH5",
+"t": "That prophecy was planted there by the Bene Gesserit, a long time ago, on purpose.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "Chani doesn't buy any of it. She doesn't want a savior. She wants her people to be free.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "Meanwhile, Jessica drinks a deadly liquid called the Water of Life and survives. She becomes a Reverend Mother.",
+"ex": 0.65
+},
+{
+"ch": "CH5",
+"t": "And she's pregnant with Paul's sister, Alia.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "Then Paul does the same thing. He drinks the Water of Life. It nearly kills him.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "And when he wakes up, everything changes. Now he can see it all. The past, the future, every possible path.",
+"ex": 0.8
+},
+{
+"ch": "CH5",
+"t": "And he learns a secret that flips the whole story.",
+"ex": 0.95
+},
+{
+"ch": "CH5",
+"t": "His mother is the daughter of the Baron. Paul has Harkonnen blood. The family that killed his father is his own family.",
+"ex": 0.8
+},
+{
+"ch": "CH6",
+"t": "So Paul goes all in.",
+"ex": 0.95
+},
+{
+"ch": "CH6",
+"t": "In front of the Fremen leaders, he declares himself the messiah they've been waiting for. And the crowd goes crazy.",
+"ex": 0.95
+},
+{
+"ch": "CH6",
+"t": "He leads a massive attack during a sandstorm, riding sandworms straight into the enemy.",
+"ex": 0.8
+},
+{
+"ch": "CH6",
+"t": "He kills the Baron. Then he duels the Baron's nephew, Feyd-Rautha, a brutal fighter. And Paul wins.",
+"ex": 0.95
+},
+{
+"ch": "CH6",
+"t": "The Emperor is beaten. Defeated by a kid he tried to destroy.",
+"ex": 0.95
+},
+{
+"ch": "CH6",
+"t": "And then Paul makes the most important move in the whole story.",
+"ex": 0.8
+},
+{
+"ch": "CH6",
+"t": "He announces he'll marry the Emperor's daughter, Princess Irulan. That's how he takes the throne.",
+"ex": 0.8
+},
+{
+"ch": "CH6",
+"t": "Chani is standing right there. And her heart breaks.",
+"ex": 0.65
+},
+{
+"ch": "CH6",
+"t": "The other Great Houses refuse to accept Paul as Emperor. So Paul gives one order. Send them to paradise.",
+"ex": 0.8
+},
+{
+"ch": "CH6",
+"t": "The holy war he was so afraid of? He just started it.",
+"ex": 0.8
+},
+{
+"ch": "CH6",
+"t": "And the very last shot of Part Two is Chani. Alone. Walking away into the desert, calling a sandworm.",
+"ex": 0.65
+},
+{
+"ch": "CH7",
+"t": "Now, Dune: Part Three.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "It's based on the second book, called Dune Messiah. And it jumps way ahead. Seventeen years in the movie.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "Twelve in the book.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "Paul is now Emperor of the known universe. And the war he saw in his visions? It happened.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "Billions of people are dead in his name.",
+"ex": 0.65
+},
+{
+"ch": "CH7",
+"t": "He's the most powerful man who has ever lived. And he's trapped by it.",
+"ex": 0.65
+},
+{
+"ch": "CH7",
+"t": "Because now, people all around him are plotting to take him down.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "In the book, that includes the Bene Gesserit, and a mysterious group called the Tleilaxu.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "One of their agents is played by Robert Pattinson. Scytale. A Face Dancer. A shapeshifter who can look like anyone. Literally anyone.",
+"ex": 0.95
+},
+{
+"ch": "CH7",
+"t": "The director says this one finishes Paul's story. And that it's very different from the first two.",
+"ex": 0.8
+},
+{
+"ch": "CH7",
+"t": "And this time, the scariest thing in the movie might be what Paul has turned into.",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "So here's the whole thing, one more time.",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "A family is handed a deadly gift. The father dies. The son survives in the desert.",
+"ex": 0.65
+},
+{
+"ch": "CH8",
+"t": "He becomes a prophet. Then a warrior. Then an Emperor.",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "And the war he spent his whole life trying to stop? He's the one who started it.",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "If you only have time for two things before Part Three, watch Dune Part One and Dune Part Two.",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "That's all you need.",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "But now I want to know. Is Paul the hero of this story? Or is he the villain?",
+"ex": 0.8
+},
+{
+"ch": "CH8",
+"t": "Comment one for hero, two for villain. I'll see you in the next one.",
+"ex": 0.8
+}
+]

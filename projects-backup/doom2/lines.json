@@ -1,0 +1,938 @@
+[
+{
+"ch": "HOOK",
+"t": "Spoiler warning. This is the entire ending of Avengers: Doomsday. If you haven't seen it, leave now. Seriously.",
+"show": "Spoiler warning. This is the entire ending of Avengers: Doomsday. If you haven't seen it, leave now. Seriously.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "Still here? Okay.",
+"show": "Still here? Okay.",
+"ex": 0.95
+},
+{
+"ch": "HOOK",
+"t": "By the end of this video you'll know who Doctor Doom really is under that mask, the one scene from Endgame that started all of this, and exactly who's left to fight in Secret Wars.",
+"show": "By the end of this video you'll know who Doctor Doom really is under that mask, the one scene from Endgame that started all of this, and exactly who's left to fight in Secret Wars.",
+"ex": 0.8
+},
+{
+"ch": "HOOK",
+"t": "Because almost everyone else is gone.",
+"show": "Because almost everyone else is gone.",
+"ex": 0.65
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "The movie opens with something we've never seen this clearly. An incursion.",
+"show": "The movie opens with something we've never seen this clearly. An incursion.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "Two planets, from two different universes, drifting toward each other in the sky. Then they hit. And both universes are just gone.",
+"show": "Two planets, from two different universes, drifting toward each other in the sky. Then they hit. And both universes are just gone.",
+"ex": 0.65
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "But one tiny ship escapes. Remember that ship. It matters at the very end.",
+"show": "But one tiny ship escapes. Remember that ship. It matters at the very end.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "And then the movie shows us another one, up close. The X-Men's world is about to collide with a very familiar Earth.",
+"show": "And then the movie shows us another one, up close. The X-Men's world is about to collide with a very familiar Earth.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "The world of the original Spider-Man, from the old Sam Raimi movies.",
+"show": "The world of the original Spider-Man, from the old Sam Raimi movies.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "Two worlds. Only one can survive. So the X-Men make a horrible choice. They destroy the other planet before it destroys theirs.",
+"show": "Two worlds. Only one can survive. So the X-Men make a horrible choice. They destroy the other planet before it destroys theirs.",
+"ex": 0.65
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "And that version of Spider-Man dies with it.",
+"show": "And that version of Spider-Man dies with it.",
+"ex": 0.65
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "That's the first ten minutes. And it tells you exactly what kind of movie this is going to be. Nobody is safe.",
+"show": "That's the first ten minutes. And it tells you exactly what kind of movie this is going to be. Nobody is safe.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "By the time the main story starts, the multiverse is almost dead. Out of countless universes, only three are left.",
+"show": "By the time the main story starts, the multiverse is almost dead. Out of countless universes, only three are left.",
+"ex": 0.65
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "Earth six one six. Our world. The Avengers, or what's left of them.",
+"show": "Earth six one six. Our world. The Avengers, or what's left of them.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "Earth ten thousand and five. The X-Men's world, from the old movies.",
+"show": "Earth ten thousand and five. The X-Men's world, from the old movies.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "And Earth eight two eight. The retro world of the Fantastic Four.",
+"show": "And Earth eight two eight. The retro world of the Fantastic Four.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "And here's the problem. All three are now drifting toward each other at the same time. A three-way incursion. If they collide, that's it.",
+"show": "And here's the problem. All three are now drifting toward each other at the same time. A three-way incursion. If they collide, that's it.",
+"ex": 0.8
+},
+{
+"ch": "CH1 Only three worlds left",
+"t": "Everything ends.",
+"show": "Everything ends.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "Reed Richards, Mister Fantastic, comes up with a plan.",
+"show": "Reed Richards, Mister Fantastic, comes up with a plan.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "Build giant cannons on all three Earths. Fire them at one point in space at the same time.",
+"show": "Build giant cannons on all three Earths. Fire them at one point in space at the same time.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "And push the three worlds apart, so none of them crash.",
+"show": "And push the three worlds apart, so none of them crash.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "It's insane. But it might work. And Reed has help. His old friend from Earth eight two eight.",
+"show": "It's insane. But it might work. And Reed has help. His old friend from Earth eight two eight.",
+"ex": 0.95
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "A genius ruler of a small country called Lat-veria. Victor von Doom.",
+"show": "A genius ruler of a small country called Latveria. Victor von Doom.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "Doom is right there with the heroes, helping build the plan. Calm. Confident. Almost friendly.",
+"show": "Doom is right there with the heroes, helping build the plan. Calm. Confident. Almost friendly.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "And honestly? That should have been the first red flag.",
+"show": "And honestly? That should have been the first red flag.",
+"ex": 0.95
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "To make the cannons work, they need three huge power sources. Namor offers a vibranium core from his underwater kingdom. The X-Men use Serebro.",
+"show": "To make the cannons work, they need three huge power sources. Namor offers a vibranium core from his underwater kingdom. The X-Men use Cerebro.",
+"ex": 0.8
+},
+{
+"ch": "CH2 The plan to save everything",
+"t": "And the third one is in New York, on Earth eight two eight.",
+"show": "And the third one is in New York, on Earth eight two eight.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "Then the Fantastic Four find someone nobody expected.",
+"show": "Then the Fantastic Four find someone nobody expected.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "Steve Rogers. The original Captain America.",
+"show": "Steve Rogers. The original Captain America.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "Remember the end of Endgame? Steve goes back to return the stones, and he never comes back.",
+"show": "Remember the end of Endgame? Steve goes back to return the stones, and he never comes back.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "He stays in the past and lives a whole life with Peggy Carter.",
+"show": "He stays in the past and lives a whole life with Peggy Carter.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "Doomsday shows us what happened next. Loki tracked them down. He told them their choice had caused damage to the timeline.",
+"show": "Doomsday shows us what happened next. Loki tracked them down. He told them their choice had caused damage to the timeline.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "And to protect them, he sent them away to a quiet universe. Earth eight two eight.",
+"show": "And to protect them, he sent them away to a quiet universe. Earth eight two eight.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "So for years, Steve has been living a simple life. With Peggy. And with their son, James.",
+"show": "So for years, Steve has been living a simple life. With Peggy. And with their son, James.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "And now Doom himself shows up at his door, asking him to come back and help save the multiverse.",
+"show": "And now Doom himself shows up at his door, asking him to come back and help save the multiverse.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "Think about how that feels for Steve. He already gave everything. He fought aliens, he fought Thanos, he lost years frozen in ice.",
+"show": "Think about how that feels for Steve. He already gave everything. He fought aliens, he fought Thanos, he lost years frozen in ice.",
+"ex": 0.65
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "He finally got the dance he promised Peggy. And now the whole multiverse needs him again.",
+"show": "He finally got the dance he promised Peggy. And now the whole multiverse needs him again.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "Of course he says yes. He's Steve Rogers. He always says yes.",
+"show": "Of course he says yes. He's Steve Rogers. He always says yes.",
+"ex": 0.8
+},
+{
+"ch": "CH3 Steve Rogers was hiding",
+"t": "But this time, saying yes puts his family right in the middle of it.",
+"show": "But this time, saying yes puts his family right in the middle of it.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "So the heroes split up and recruit.",
+"show": "So the heroes split up and recruit.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "On our Earth, they bring in Thor, Sam Wilson as Captain America, and the Thunderbolts.",
+"show": "On our Earth, they bring in Thor, Sam Wilson as Captain America, and the Thunderbolts.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "Yes, the team that just got called the New Avengers.",
+"show": "Yes, the team that just got called the New Avengers.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "Another group, with Shang Chee, Yeh-lena, Sam, and Reed, ends up on the X-Men's Earth. It goes badly at first.",
+"show": "Another group, with Shang-Chi, Yelena, Sam, and Reed, ends up on the X-Men's Earth. It goes badly at first.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "But they convince the X-Men to join.",
+"show": "But they convince the X-Men to join.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "For a moment, it actually feels like the old days. Teams from different worlds, different movies, finally fighting side by side.",
+"show": "For a moment, it actually feels like the old days. Teams from different worlds, different movies, finally fighting side by side.",
+"ex": 0.8
+},
+{
+"ch": "CH4 Assembling the teams",
+"t": "And then everything falls apart.",
+"show": "And then everything falls apart.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "Steve and Thor go to check on the one person holding the whole multiverse together. Loki.",
+"show": "Steve and Thor go to check on the one person holding the whole multiverse together. Loki.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "Quick refresher, because this is the key to the whole movie.",
+"show": "Quick refresher, because this is the key to the whole movie.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "At the end of the Loki show, the timelines were breaking apart and dying.",
+"show": "At the end of the Loki show, the timelines were breaking apart and dying.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "So Loki walked into the center of time, grabbed the dying branches with his bare hands, and pulled them together.",
+"show": "So Loki walked into the center of time, grabbed the dying branches with his bare hands, and pulled them together.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "He became a giant tree. Every branch is a universe. And he sits at the heart of it, holding it all in place. Forever.",
+"show": "He became a giant tree. Every branch is a universe. And he sits at the heart of it, holding it all in place. Forever.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "That's why this matters so much. As long as Loki is there, the branches have something to hold on to.",
+"show": "That's why this matters so much. As long as Loki is there, the branches have something to hold on to.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "They find Loki dead. His heart has been torn out. And with it, the heart of the whole tree.",
+"show": "They find Loki dead. His heart has been torn out. And with it, the heart of the whole tree.",
+"ex": 0.65
+},
+{
+"ch": "CH5 The betrayal",
+"t": "There are only three branches left.",
+"show": "There are only three branches left.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "And they figure out who did it.",
+"show": "And they figure out who did it.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "Doctor Doom.",
+"show": "Doctor Doom.",
+"ex": 0.95
+},
+{
+"ch": "CH5 The betrayal",
+"t": "He was never trying to save the multiverse. He was the one crashing the universes together the entire time. Every incursion. Every dead world.",
+"show": "He was never trying to save the multiverse. He was the one crashing the universes together the entire time. Every incursion. Every dead world.",
+"ex": 0.65
+},
+{
+"ch": "CH5 The betrayal",
+"t": "That was him.",
+"show": "That was him.",
+"ex": 0.8
+},
+{
+"ch": "CH5 The betrayal",
+"t": "He only pretended to help Reed because he knew exactly what his old friend would do. So he could stay one step ahead.",
+"show": "He only pretended to help Reed because he knew exactly what his old friend would do. So he could stay one step ahead.",
+"ex": 0.8
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "And now we get the reason. And this is the part that changes everything.",
+"show": "And now we get the reason. And this is the part that changes everything.",
+"ex": 0.8
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "Years ago, on Earth eight two eight, Doom was running a huge experiment. His wife and his son were with him.",
+"show": "Years ago, on Earth eight two eight, Doom was running a huge experiment. His wife and his son were with him.",
+"ex": 0.8
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "At that exact moment, Steve and Peggy arrived in his universe to start their new life.",
+"show": "At that exact moment, Steve and Peggy arrived in his universe to start their new life.",
+"ex": 0.8
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "Their arrival set off a chain reaction. Doom's experiment failed. And his wife and son died.",
+"show": "Their arrival set off a chain reaction. Doom's experiment failed. And his wife and son died.",
+"ex": 0.65
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "Think about that. Steve's happy ending, the one we all cheered for in Endgame, cost Doom his entire family.",
+"show": "Think about that. Steve's happy ending, the one we all cheered for in Endgame, cost Doom his entire family.",
+"ex": 0.8
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "Doom calls it a stolen life. Steve got to keep his family, and Doom lost his.",
+"show": "Doom calls it a stolen life. Steve got to keep his family, and Doom lost his.",
+"ex": 0.65
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "So his plan isn't really about saving anyone. It's revenge. He wants to take away the life Steve stole. And then, rebuild everything himself.",
+"show": "So his plan isn't really about saving anyone. It's revenge. He wants to take away the life Steve stole. And then, rebuild everything himself.",
+"ex": 0.65
+},
+{
+"ch": "CH6 Why Doom did it",
+"t": "One single world. With him in charge.",
+"show": "One single world. With him in charge.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "The heroes try to save the plan anyway. And it gets brutal.",
+"show": "The heroes try to save the plan anyway. And it gets brutal.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "Shuri and Namor sink their cannon underwater so it explodes before Doom can use it.",
+"show": "Shuri and Namor sink their cannon underwater so it explodes before Doom can use it.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "On our Earth, Scott Lang, Ant-Man, sacrifices himself to destroy the cannon. That one hurts.",
+"show": "On our Earth, Scott Lang, Ant-Man, sacrifices himself to destroy the cannon. That one hurts.",
+"ex": 0.65
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "And on the X-Men's world, Doom sends Sentinels. Giant robots built to hunt mutants.",
+"show": "And on the X-Men's world, Doom sends Sentinels, giant robots built to hunt mutants.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "Then Doom turns the X-Men's own cannon against their own planet.",
+"show": "Then Doom turns the X-Men's own cannon against their own planet.",
+"ex": 0.8
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "Earth ten thousand and five is destroyed. Most of the X-Men die with it. Mystique. Cyclops. Nightcrawler. Beast.",
+"show": "Earth ten thousand and five is destroyed. Most of the X-Men die with it. Mystique. Cyclops. Nightcrawler. Beast.",
+"ex": 0.65
+},
+{
+"ch": "CH7 The cannons fall",
+"t": "Now there are only two worlds left. Ours, and the Fantastic Four's. And they're about to collide.",
+"show": "Now there are only two worlds left. Ours, and the Fantastic Four's. And they're about to collide.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Thor versus Doom",
+"t": "Thor gets one last power-up. The spirit of his father, Odin, gives him the Odin Force.",
+"show": "Thor gets one last power-up. The spirit of his father, Odin, gives him the Odin Force.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Thor versus Doom",
+"t": "And for a moment, it looks like Thor might actually win. He knocks Doom down. He rips off the mask.",
+"show": "And for a moment, it looks like Thor might actually win. He knocks Doom down. He rips off the mask.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Thor versus Doom",
+"t": "And underneath is a face we all know. Scarred. But unmistakable.",
+"show": "And underneath is a face we all know. Scarred. But unmistakable.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Thor versus Doom",
+"t": "Tony Stark.",
+"show": "Tony Stark.",
+"ex": 0.95
+},
+{
+"ch": "CH8 Thor versus Doom",
+"t": "Doctor Doom is a version of Tony. And Thor hesitates. Just for a second.",
+"show": "Doctor Doom is a version of Tony. And Thor hesitates. Just for a second.",
+"ex": 0.8
+},
+{
+"ch": "CH8 Thor versus Doom",
+"t": "That second is all Doom needs. He kills Thor.",
+"show": "That second is all Doom needs. He kills Thor.",
+"ex": 0.65
+},
+{
+"ch": "CH9 The final incursion",
+"t": "Now it's just Steve.",
+"show": "Now it's just Steve.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The final incursion",
+"t": "The last heroes try one more trick. Namor and Shang Chee build a barrier. Professor X guides the Sentry to make it even stronger.",
+"show": "The last heroes try one more trick. Namor and Shang-Chi build a barrier. Professor X guides the Sentry to make it even stronger.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The final incursion",
+"t": "But Doom has secret weapons. Witches from Lat-veria, called the Hazareth, who can look like anyone.",
+"show": "But Doom has secret weapons. Witches from Latveria called the Haazareth, who can look like anyone.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The final incursion",
+"t": "One of them disguises herself as someone the Sentry trusts. She kills Professor X. And the barrier collapses.",
+"show": "One of them disguises herself as someone the Sentry trusts. She kills Professor X. And the barrier collapses.",
+"ex": 0.65
+},
+{
+"ch": "CH9 The final incursion",
+"t": "Another witch disguises herself as Peggy. Steve falls for it, and he ends up locked away with the real Peggy and James.",
+"show": "Another witch disguises herself as Peggy. Steve falls for it, and he ends up locked away with the real Peggy and James.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The final incursion",
+"t": "Doom needs three things for his spell. The final incursion. The heart he took from Loki. And one last sacrifice.",
+"show": "Doom needs three things for his spell. The final incursion. The heart he took from Loki. And one last sacrifice.",
+"ex": 0.65
+},
+{
+"ch": "CH9 The final incursion",
+"t": "Steve begs Doom to take him instead. To spare his wife and his son.",
+"show": "Steve begs Doom to take him instead. To spare his wife and his son.",
+"ex": 0.8
+},
+{
+"ch": "CH9 The final incursion",
+"t": "Doom refuses. He has other plans for Steve. And as the last two worlds collide, Doom sacrifices James.",
+"show": "Doom refuses. He has other plans for Steve. And as the last two worlds collide, Doom sacrifices James.",
+"ex": 0.65
+},
+{
+"ch": "CH9 The final incursion",
+"t": "The multiverse ends. And something new begins.",
+"show": "The multiverse ends. And something new begins.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "The last part of the movie shows us Doom's new world. Battleworld.",
+"show": "The last part of the movie shows us Doom's new world. Battleworld.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "It's one giant planet stitched together from pieces of all the dead universes. Different lands, ruled by different groups.",
+"show": "It's one giant planet stitched together from pieces of all the dead universes. Different lands, ruled by different groups.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Battleworld",
+"t": "And all of them under Doom.",
+"show": "And all of them under Doom.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Doom sits on a throne, dressed all in white. He calls himself God Emperor Doom. And people worship him.",
+"show": "Doom sits on a throne, dressed all in white. He calls himself God Emperor Doom. And people worship him.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "And the scariest part? Nobody remembers the world before. Not even the heroes.",
+"show": "And the scariest part? Nobody remembers the world before. Not even the heroes.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Reed Richards is now Doom's herald, preaching about how Doom built this world from nothing.",
+"show": "Reed Richards is now Doom's herald, preaching about how Doom built this world from nothing.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Sue Storm is dressed in black, like her darker comic version, Malice. The Thing is made of black stone and lava.",
+"show": "Sue Storm is dressed in black, like her darker comic version, Malice. The Thing is made of black stone and lava.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Johnny Storm's fire burns sideways. None of them know who they really are.",
+"show": "Johnny Storm's fire burns sideways. None of them know who they really are.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Doom collected heroes from every Earth before the end. Scarlet Witch. Spider-Man. Hulk. Doctor Strange. Captain Marvel. Black Panther. Deadpool. Wolverine. And more.",
+"show": "Doom collected heroes from every Earth before the end. Scarlet Witch. Spider-Man. Hulk. Doctor Strange. Captain Marvel. Black Panther. Deadpool. Wolverine. And more.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Battleworld",
+"t": "All of them living new lives, with fake memories.",
+"show": "All of them living new lives, with fake memories.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Except one.",
+"show": "Except one.",
+"ex": 0.8
+},
+{
+"ch": "CH10 Battleworld",
+"t": "Steve Rogers remembers everything. Doom made sure of it. Because that's his punishment.",
+"show": "Steve Rogers remembers everything. Doom made sure of it. Because that's his punishment.",
+"ex": 0.65
+},
+{
+"ch": "CH10 Battleworld",
+"t": "He fights as a gladiator in an arena. And the crowd chants a new name. Nomad.",
+"show": "He fights as a gladiator in an arena. And the crowd chants a new name. Nomad.",
+"ex": 0.95
+},
+{
+"ch": "CH11 The final shot",
+"t": "And then, the last scene.",
+"show": "And then, the last scene.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The final shot",
+"t": "That tiny ship from the very beginning of the movie? The one that escaped the first incursion?",
+"show": "That tiny ship from the very beginning of the movie? The one that escaped the first incursion?",
+"ex": 0.8
+},
+{
+"ch": "CH11 The final shot",
+"t": "It crash-lands on Battleworld. On the side, it says Stark.",
+"show": "It crash-lands on Battleworld. On the side, it says Stark.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The final shot",
+"t": "Inside is another Tony Stark. A different version, from a world that died. He survived, and Doom never noticed him.",
+"show": "Inside is another Tony Stark. A different version, from a world that died. He survived, and Doom never noticed him.",
+"ex": 0.95
+},
+{
+"ch": "CH11 The final shot",
+"t": "So now there are exactly two people on Battleworld who remember the real world. Steve Rogers. And Tony Stark.",
+"show": "So now there are exactly two people on Battleworld who remember the real world. Steve Rogers. And Tony Stark.",
+"ex": 0.95
+},
+{
+"ch": "CH11 The final shot",
+"t": "After the credits, there's one more scene. A group of Red Hulks riding dinosaurs, in a land that may be part of Battleworld.",
+"show": "After the credits, there's one more scene. A group of Red Hulks riding dinosaurs, in a land that may be part of Battleworld.",
+"ex": 0.8
+},
+{
+"ch": "CH11 The final shot",
+"t": "And that's how Doomsday ends. Darker than Infinity War. And this time, there's no snap to undo.",
+"show": "And that's how Doomsday ends. Darker than Infinity War. And this time, there's no snap to undo.",
+"ex": 0.8
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "Okay, let's count the damage. Because this movie kills a lot of heroes. Like, a lot.",
+"show": "Okay, let's count the damage. Because this movie kills a lot of heroes. Like, a lot.",
+"ex": 0.95
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "Loki. The guy holding the whole multiverse together. Killed before the heroes even knew Doom was the villain.",
+"show": "Loki. The guy holding the whole multiverse together. Killed before the heroes even knew Doom was the villain.",
+"ex": 0.65
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "That Spider-Man, in the very first act.",
+"show": "That Spider-Man, in the very first act.",
+"ex": 0.8
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "Scott Lang, Ant-Man. Gone saving our Earth.",
+"show": "Scott Lang, Ant-Man. Gone saving our Earth.",
+"ex": 0.65
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "Mystique. Cyclops. Nightcrawler. Beast. Most of the X-Men, wiped out in a single blast.",
+"show": "Mystique. Cyclops. Nightcrawler. Beast. Most of the X-Men, wiped out in a single blast.",
+"ex": 0.65
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "Professor X. Killed by a witch wearing a face he trusted.",
+"show": "Professor X. Killed by a witch wearing a face he trusted.",
+"ex": 0.65
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "Thor. The strongest Avenger left, beaten by one second of hesitation.",
+"show": "Thor. The strongest Avenger left, beaten by one second of hesitation.",
+"ex": 0.8
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "James Rogers. Steve's son. The sacrifice that made Doom's spell work.",
+"show": "James Rogers. Steve's son. The sacrifice that made Doom's spell work.",
+"ex": 0.65
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "And then the last group at the barrier. Magneto. Namor. Shang Chee. The Sentry. Gambit. Black Widow.",
+"show": "And then the last group at the barrier. Magneto. Namor. Shang-Chi. The Sentry. Gambit. Black Widow.",
+"ex": 0.8
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "They seem to die when the final two worlds collide.",
+"show": "They seem to die when the final two worlds collide.",
+"ex": 0.8
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "I say seem, because in a world Doom rebuilt, nobody is fully sure who's really gone.",
+"show": "I say seem, because in a world Doom rebuilt, nobody is fully sure who's really gone.",
+"ex": 0.65
+},
+{
+"ch": "CH12 Every death in the movie",
+"t": "That's the thing about Battleworld. Death might not mean what it used to.",
+"show": "That's the thing about Battleworld. Death might not mean what it used to.",
+"ex": 0.65
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "And the movie leaves a lot of questions on purpose.",
+"show": "And the movie leaves a lot of questions on purpose.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "First. Why is Doom a version of Tony Stark? We see his face.",
+"show": "First. Why is Doom a version of Tony Stark? We see his face.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "We don't really get the full story of how a Tony became Victor von Doom. That's almost definitely saved for Secret Wars.",
+"show": "We don't really get the full story of how a Tony became Victor von Doom. That's almost definitely saved for Secret Wars.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "Second. What happened to Peggy? She was locked away with Steve and James. The movie never clearly shows us where she ends up.",
+"show": "Second. What happened to Peggy? She was locked away with Steve and James. The movie never clearly shows us where she ends up.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "Third. Who is the other Tony? He's from a world that died before the movie even started.",
+"show": "Third. Who is the other Tony? He's from a world that died before the movie even started.",
+"ex": 0.65
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "He had a ship, he had a suit, and he escaped. How long has he been out there?",
+"show": "He had a ship, he had a suit, and he escaped. How long has he been out there?",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "And fourth. Those Red Hulks riding dinosaurs after the credits. Are they part of Battleworld? Or something else entirely? Nobody knows yet.",
+"show": "And fourth. Those Red Hulks riding dinosaurs after the credits. Are they part of Battleworld? Or something else entirely? Nobody knows yet.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "One last detail most people missed. The credits roll over Back in Black.",
+"show": "One last detail most people missed. The credits roll over Back in Black.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "A song that's been tied to Tony Stark since the very first Iron Man. And there's a tribute to Patrick Stewart.",
+"show": "A song that's been tied to Tony Stark since the very first Iron Man. And there's a tribute to Patrick Stewart.",
+"ex": 0.8
+},
+{
+"ch": "CH13 What the movie doesn't answer",
+"t": "Make of that what you want.",
+"show": "Make of that what you want.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "Now, here's the strange part. Critics did not love this movie.",
+"show": "Now, here's the strange part. Critics did not love this movie.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "It became the lowest rated Marvel Studios film ever on Rotten Tomatoes, at forty-four percent.",
+"show": "It became the lowest rated Marvel Studios film ever on Rotten Tomatoes, at forty-four percent.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "One reviewer joked that if the last one was Endgame, this one should be called Stalemate.",
+"show": "One reviewer joked that if the last one was Endgame, this one should be called Stalemate.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "And yet, it's still on track for one of the biggest opening weekends in history. Fans showed up anyway.",
+"show": "And yet, it's still on track for one of the biggest opening weekends in history. Fans showed up anyway.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "The complaints are mostly the same. Too many characters. Too many deaths that happen too fast.",
+"show": "The complaints are mostly the same. Too many characters. Too many deaths that happen too fast.",
+"ex": 0.65
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "And an ending that feels like half a story.",
+"show": "And an ending that feels like half a story.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "The director's answer? Get angry. Argue. This was made for the fans.",
+"show": "The director's answer? Get angry. Argue. This was made for the fans.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "And honestly, I get both sides. If you watched every movie and every show, this one pays off years of setup. Steve's choice.",
+"show": "And honestly, I get both sides. If you watched every movie and every show, this one pays off years of setup. Steve's choice.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "Loki's tree. The incursions. It all connects.",
+"show": "Loki's tree. The incursions. It all connects.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "But if you didn't, it's a lot. Dozens of heroes, three Earths, witches, cannons, a tree made of time.",
+"show": "But if you didn't, it's a lot. Dozens of heroes, three Earths, witches, cannons, a tree made of time.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "That's exactly why videos like this exist.",
+"show": "That's exactly why videos like this exist.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "And here's what matters for Marvel. Infinity War also ended with the villain winning. People were shocked.",
+"show": "And here's what matters for Marvel. Infinity War also ended with the villain winning. People were shocked.",
+"ex": 0.8
+},
+{
+"ch": "CH14 Why people are so split",
+"t": "And a year later, Endgame became one of the biggest movies ever made. Doomsday is betting on the exact same thing.",
+"show": "And a year later, Endgame became one of the biggest movies ever made. Doomsday is betting on the exact same thing.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "So what happens next? Avengers: Secret Wars comes out in December 2027. And it has a huge job.",
+"show": "So what happens next? Avengers: Secret Wars comes out in December 2027. And it has a huge job.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "First, Steve and Tony have to wake everyone up. Convince heroes who don't even remember them that their whole life is fake.",
+"show": "First, Steve and Tony have to wake everyone up. Convince heroes who don't even remember them that their whole life is fake.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "Second, they have to beat someone who just won. Doom killed Thor, wiped out the multiverse, and rewrote reality.",
+"show": "Second, they have to beat someone who just won. Doom killed Thor, wiped out the multiverse, and rewrote reality.",
+"ex": 0.65
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "Doom might be the most powerful villain the MCU has ever had.",
+"show": "Doom might be the most powerful villain the MCU has ever had.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "And third, the big question. Can the multiverse even come back? Or is Battleworld all that's left?",
+"show": "And third, the big question. Can the multiverse even come back? Or is Battleworld all that's left?",
+"ex": 0.8
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "Here's my theory, and it's just a theory. Remember how this all started with one choice. Steve choosing a happy life.",
+"show": "Here's my theory, and it's just a theory. Remember how this all started with one choice. Steve choosing a happy life.",
+"ex": 0.8
+},
+{
+"ch": "CH15 What Secret Wars has to do",
+"t": "I think it ends with another choice. Someone giving theirs up.",
+"show": "I think it ends with another choice. Someone giving theirs up.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "So here's Doomsday in one breath.",
+"show": "So here's Doomsday in one breath.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "Steve got his happy ending. It cost Doom his family.",
+"show": "Steve got his happy ending. It cost Doom his family.",
+"ex": 0.8
+},
+{
+"ch": "CH16 Before you go",
+"t": "Doom crashed the multiverse to take revenge, killed Thor, sacrificed Steve's son, and built a new world where only two people remember the truth.",
+"show": "Doom crashed the multiverse to take revenge, killed Thor, sacrificed Steve's son, and built a new world where only two people remember the truth.",
+"ex": 0.65
+},
+{
+"ch": "CH16 Before you go",
+"t": "Now I want to know. Who do you think can actually beat Doom in Secret Wars? Steve? Tony? Or someone we haven't seen yet?",
+"show": "Now I want to know. Who do you think can actually beat Doom in Secret Wars? Steve? Tony? Or someone we haven't seen yet?",
+"ex": 0.95
+},
+{
+"ch": "CH16 Before you go",
+"t": "Tell me in the comments. And if you want the full story before Secret Wars drops, you know where to find me.",
+"show": "Tell me in the comments. And if you want the full story before Secret Wars drops, you know where to find me.",
+"ex": 0.8
+}
+]
