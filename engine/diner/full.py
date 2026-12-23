@@ -225,6 +225,8 @@ def character(cv, t, st, style=None):
     # torso
     fs(cv, rr(-160, -650, 160, -300, 70), S['jacket'])
     fs(cv, poly([(-55, -650), (55, -650), (30, -330), (-30, -330)]), S['shirt'], 6)
+    if S.get('tie'):
+        fs(cv, poly([(-20, -645), (20, -645), (30, -420), (0, -385), (-30, -420)]), S['tie'], 5)
     fs(cv, rr(-170, -340, 170, -298, 18), S['cuff'], 6)          # waistband
     if S['apron']:
         fs(cv, rr(-110, -560, 110, -250, 30), S['apron'], 6)
@@ -257,6 +259,15 @@ def character(cv, t, st, style=None):
         hp2 = skia.Op(hp2, rr(-178, -60, -120, 40, 30), skia.PathOp.kUnion_PathOp)
         hp2 = skia.Op(hp2, rr(120, -60, 178, 40, 30), skia.PathOp.kUnion_PathOp)
         fs(cv, hp2, S['hair_c'])
+    elif S['hair'] == 'fringe':      # bald on top, side tufts (old man)
+        for sx in (-1, 1):
+            fs(cv, oval(sx * 150, -55, 38, 66), S['hair_c'])
+    elif S['hair'] == 'slick':       # slicked-back hair with a side part (suit)
+        hp2 = skia.Path(); hp2.addArc(skia.Rect.MakeLTRB(-178, -196, 178, 30), 180, 180); hp2.close()
+        hp2 = skia.Op(hp2, rr(-178, -90, -136, 10, 20), skia.PathOp.kUnion_PathOp)
+        hp2 = skia.Op(hp2, rr(136, -90, 178, 10, 20), skia.PathOp.kUnion_PathOp)
+        fs(cv, hp2, S['hair_c'])
+        p = skia.Path(); p.moveTo(-60, -175); p.quadTo(-40, -130, -70, -88); cv.drawPath(p, stroke('#555a66', 6))
     elif S['hair'] == 'cap':
         hp2 = skia.Path(); hp2.addArc(skia.Rect.MakeLTRB(-176, -190, 176, 60), 180, 180); hp2.close()
         fs(cv, hp2, S['hair_c'])
@@ -283,6 +294,10 @@ def character(cv, t, st, style=None):
     if S['glasses']:
         for sx in (-1, 1): cv.drawPath(circ(sx * 64, 5, 58), stroke(OUT, 9))
         cv.drawLine(-8, 0, 8, 0, stroke(OUT, 9))
+    if S.get('shades'):
+        for sx in (-1, 1): fs(cv, rr(sx * 64 - 58, -32, sx * 64 + 58, 40, 22), '#15161c', 7)
+        cv.drawLine(-8, 0, 8, 0, stroke(OUT, 9))
+        for sx in (-1, 1): cv.drawLine(sx * 64 - 34, -18, sx * 64 - 10, -18, stroke('#ffffff', 6, 140))
     # nose
     p = skia.Path(); p.moveTo(-12, 62); p.quadTo(0, 80, 14, 62)
     cv.drawPath(p, stroke('#5e3a25', 6))
@@ -300,6 +315,8 @@ def character(cv, t, st, style=None):
         cv.drawPath(p, stroke(OUT, 8))
     elif m == 'o':
         fs(cv, oval(0, 122, 22, 30), '#7a2632', 7)
+    if S.get('mustache'):
+        for sx in (-1, 1): fs(cv, oval(sx * 30, 92, 38, 15), S['mustache'], 5)
     # sweat
     sw = st.get('sweat', 0)
     if sw > 0:
