@@ -1,14 +1,26 @@
 import sys,json,re,subprocess,wave,os,numpy as np
 from scipy.signal import resample_poly
-K=sys.argv[1]; J=json.load(open(f'/home/claude/rob2/{K}.json')); END=J['END']; nw=lambda x:re.sub("[^a-z0-9']",'',x.lower())
+K=sys.argv[1]; TT=len(sys.argv)>2; J=json.load(open(f"/home/claude/rob2/{K}{'_t' if TT else ''}.json")); END=J['END']
+class Dr(float):
+    def __add__(s,o): return Dr(float(s)+float(o))
+    __radd__=__add__
+    def __sub__(s,o): return Dr(float(s)-float(o))
+nw=lambda x:re.sub("[^a-z0-9']",'',x.lower())
 def L(l,w=0):
+    q=J['L'][l]
     if isinstance(w,str):
-        a,_,k=w.partition('#'); h=[x for x in J['L'][l]['w'] if nw(x[1])==a]; return h[min(int(k or 0),len(h)-1)][0]
-    return J['L'][l]['w'][w][0]
+        a,_,k=w.partition('#'); h=[i for i,x in enumerate(q['w']) if nw(x[1])==a]; w=h[min(int(k or 0),len(h)-1)]
+    t=q['w'][w][0]
+    return Dr(t) if q.get('drop') or w in q.get('cut',[]) else t
 os.chdir('/home/claude/styles'); sys.path.insert(0,'.')
 a5=open('aud5.py').read().split("if K=='plane':")[0]
 fa=open('faudio.py').read().split('# --- music')[0].replace('D=31.0','D=%f'%END)
 exec(fa); exec(a5[a5.index('def env('):])
+_add,_nz,_dr,_st=add,nz,drone,strings
+def add(b,t,x,v=1.):
+    if TT and (t>=END-.02 or len(x)<2 or (b is fx and isinstance(t,Dr))): return
+    _add(b,float(max(t,0)),x,v)
+nz=lambda d:_nz(max(float(d),.06)); drone=lambda m,d,v=1.:_dr(m,max(float(d),.25),v); strings=lambda c,d=2.,*a:_st(c,max(float(d),.25),*a)
 def creep(m,d,v=1.): t=np.arange(int(d*SR))/SR; return np.sin(2*np.pi*f(m)*t+1.5*np.sin(2*np.pi*4.6*t)*.02)*np.exp(-t*3)*np.minimum(1,t/.003)*.35*v+.12*v*np.sin(2*np.pi*f(m+12)*t)*np.exp(-t*5)
 def creak(d=.9): t=np.arange(int(d*SR))/SR; return nrm(np.sin(2*np.pi*np.cumsum(190+90*np.sin(2*np.pi*1.1*t)+25*np.random.default_rng(1).standard_normal(len(t)).cumsum()/60)/SR)*(.5+.5*np.sign(np.sin(2*np.pi*31*t))))*np.hanning(len(t))
 def knk(): x=lp(nz(.16),520); t=np.arange(len(x))/SR; return nrm(x)*np.exp(-t*30)+.8*np.sin(2*np.pi*110*t)*np.exp(-t*26)
@@ -25,7 +37,7 @@ def beat(t0,t1,ch,bpm,mel,v=1.,dr=1):   # trap-ish loop under the voice
             add(mu,t,snap(.05),v); 
         k+=1;t+=b/2
 def whoo(t,v=.35): add(fx,t-.12,M.whoosh(),v)
-def riser(t0,t1,v=1.): d=t1-t0; x=strings([57,58,64],d)[:int(d*SR)]; add(mu,t0,x*np.linspace(.1,2,len(x))**1.5,v)
+def riser(t0,t1,v=1.): d=max(float(t1-t0),.3); x=strings([57,58,64],d)[:int(d*SR)]; add(mu,t0,x*np.linspace(.1,2,len(x))**1.5,v)
 P=lambda *q:[add(fx,x,pop(),.45) for x in q]; B=lambda t,v=1.:add(fx,t,boom(),v)
 Mn=[[57,60,64],[53,57,60],[55,59,62],[52,56,59]]; Mj=[[60,64,67],[57,60,64],[65,69,72],[67,71,74]]
 if K=='lie':
@@ -52,6 +64,7 @@ if K=='words':
     beat(L(21),L(22,6),Mj,100,pluck,.8);steps(L(21)+.05,L(21)+1.3,4);B(L(22,6),.5);add(mu,L(22,6),strings([45,52,57],L(24)-L(22,6)),1.6);steps(L(24),L(25)-.3,1.5);riser(L(24),L(25,3),.9)
     B(L(25,3),1.);add(fx,L(25,3),horn(33,.9),.7);add(mu,L(25,3),drone(29,END-L(25,3)-.1),2.2);[add(fx,L(26)+i*.55,heart(),.8) for i in range(5)];B(L(26)+1.0,1.);x=strings([75,76,82,83],1.6);add(fx,L(26)+1.0,x*np.exp(-np.arange(len(x))/SR*1.5),1.6)
 if K=='knock':
+    if TT: add(fx,0,boom(),.6)
     add(fx,0,crick(3),.3);beat(0,L(4,5),Mn,96,creep,1.);steps(.1,1.3,3);add(fx,L(0,6)+.35,click(),1.);B(L(0,6)+.35,.8);B(L(1,4),.5);[add(fx,L(2)+i*.17,knk(),.6) for i in range(5)];whoo(L(2,4),.3);add(fx,L(3),horn(60,.25),.4);whoo(L(3,4),.3);P(L(3,4)+.1)
     add(fx,L(4,5),click(),1.);add(fx,L(4,6),click(),1.);B(L(4,6),1.);add(mu,L(4,5),drone(33,L(7)-L(4,5)),1.8)
     for l,w in((5,(1,2,3)),(12,(7,8,9))): [(add(fx,L(l,i),knk(),1.25),B(L(l,i),.6)) for i in w]
@@ -77,6 +90,7 @@ def hb(a,b,v=.6):
     while t<b: add(fx,t,heart(),v); t+=max(.42,.95-(t-a)*.04)
 def puff(): x=lp(nz(.5),1200); return nrm(x)*np.hanning(len(x))
 if K=='call':
+    if TT: add(fx,0,boom(),1.);add(fx,0,fire(L(0,'phone')),.4)
     beat(0,L(6)-.1,Mn,98,creep,1.);whoo(L(0,'phone'));rings(L(1),L(2),.5);P(L(2,'buy'),L(3,"don't"),L(4,'kevin#1'));add(fx,L(2,'so'),cheer_(1.2),.25);whoo(L(3),.3);whoo(L(4),.4);B(L(4,'no'),.8);add(fx,L(4,'no'),horn(46,.4),.5);[add(fx,L(5)+i*.42,click(),.5) for i in range(5)]
     add(mu,L(6),drone(33,L(11)-L(6)),1.8);rings(L(6,'the#0'),L(7),1.);B(L(7,'but'),.6);add(fx,L(7,'but'),fire(L(8)-L(7,'but')),.35);add(fx,L(8),static(L(10)-L(8)),.10);hb(L(8),L(9),.5)
     add(fx,L(9),fire(L(10)-L(9)),.4);add(fx,L(9,"don't")+.38,static(max(.2,L(9,'let')-L(9,"don't")-.38)),1.);B(L(9,"don't"),1.);B(L(9,'let'),.9);[add(fx,L(10,'dead')+i*.4,beep(480,.2),.5) for i in range(3)]
@@ -91,14 +105,15 @@ if K=='cake':
     sadp(L(17),L(21,'you'),1.);c=0
     beat(L(21,'you'),END-.25,Mj,92,piano,.75,0);[add(mu,L(21,'you')+i*.12,piano(m,2.),.7) for i,m in enumerate((72,76,79,84))];B(L(22,'really'),.7);P(L(22,'really'));add(mu,L(23),strings([60,64,67,72],END-L(23)-.2),1.3)
 if K=='nine':
+    if TT: add(fx,L(0,"nobody's")+.12,poof(),1.2);add(fx,L(0,"nobody's")+.12,boom(),1.)
     beat(0,L(6,'he')-.05,Mn,94,creep,1.);whoo(L(0,'house')-.4,.3);[whoo(L(1,x),.35) for x in(0,"there's#1",'and')];B(L(1,'just'),.8);steps(L(2),L(2,'the#1'),3.4);add(fx,L(2,'the#1'),horn(62,.12),.4);add(fx,L(2,'the#1')+.2,horn(60,.14),.4);[(P(L(a,b)),B(L(a,b),.5)) for a,b in((3,'what'),(4,'what'),(4,'what#1'))];add(fx,L(5,'except'),horn(57,.25),.4);add(fx,L(6,'stood'),nrm(bp(nz(.35),300,2500))*np.hanning(int(.35*SR)),.6)
     B(L(7),1.);add(mu,L(7),drone(33,L(10)-L(7)),2.);[add(fx,L(7)+.2+i*.35,zap(),.35) for i in range(4)];riser(L(8),L(8,'sit'),.9);B(L(8,'sit'),1.);x=strings([68,69,75],1.2);add(fx,L(8,'sit'),x*np.exp(-np.arange(len(x))/SR*2),1.);hb(L(7,'quiet'),L(9),.45);B(L(9,'gone'),.9)
     add(mu,L(10),drone(33,L(12)-L(10)),1.8);riser(L(10),L(11,"who's"),.7);B(L(11,"who's"),1.);beat(L(12),L(14)-.05,Mn,118,pluck,.9);steps(L(12),L(13),3.6);whoo(L(13),.4);whoo(L(13,'there#1'),.4);B(L(14),1.);add(mu,L(14),drone(31,L(18)-L(14)),1.8);steps(L(15),L(15)+.9,4);add(fx,L(16),thud(),.8);hb(L(16),L(21),.5);B(L(17,'teacher'),.8)
     [add(mu,L(18)+i*.62,creep(m,1.6),.95) for i,m in enumerate((69,68,64,60,69,68,64,60,57)) if L(18)+i*.62<L(21)];add(mu,L(18),strings([45,52,57],L(21)-L(18)),1.4);add(fx,L(19,'took')+.1,nrm(bp(nz(.4),400,2500))*np.hanning(int(.4*SR)),.5);riser(L(20),L(21),1.);B(L(21,'who'),1.);add(mu,L(21),drone(28,END-L(21)-.1),2.4);x=strings([75,76,82,83],1.8);add(fx,L(21,'you')+.35,x*np.exp(-np.arange(len(x))/SR*1.2),1.6)
 os.chdir('/home/claude/rob2')
-w=wave.open(f'{K}_vo.wav');v=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768.;v=resample_poly(v,SR,w.getframerate()) if SR!=w.getframerate() else v;vo=np.zeros(n);vo[:min(n,len(v))]=v[:n]
+w=wave.open(f"{K}{'_t' if TT else ''}_vo.wav");v=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768.;v=resample_poly(v,SR,w.getframerate()) if SR!=w.getframerate() else v;vo=np.zeros(n);vo[:min(n,len(v))]=v[:n]
 def wr(b,p,pk):
     b=nrm(b)*pk;k=int(.15*SR);b[-k:]*=np.linspace(1,0,k)
     with wave.open(p,'wb') as h:h.setnchannels(1);h.setsampwidth(2);h.setframerate(SR);h.writeframes((b*32767).astype('<i2').tobytes())
 wr(vo,'_v.wav',.95);wr(np.tanh(mu*1.0/np.percentile(np.abs(mu),99.5)*.8),'_m.wav',.8);wr(np.tanh(fx*1.1),'_f.wav',.8)
-subprocess.run(['ffmpeg','-v','error','-y','-i','_v.wav','-i','_m.wav','-i','_f.wav','-filter_complex','[0]acompressor=threshold=0.1:ratio=3:attack=5:release=80:makeup=1.5,asplit=2[v][k];[1]volume=0.34[m];[m][k]sidechaincompress=threshold=0.05:ratio=4:attack=15:release=220[d];[2]volume=0.36[s];[v][d][s]amix=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aformat=channel_layouts=stereo','-ar','48000','-c:a','aac','-b:a','192k',f'{K}.m4a'],check=True);print(K,'mixed',round(END,1))
+subprocess.run(['ffmpeg','-v','error','-y','-i','_v.wav','-i','_m.wav','-i','_f.wav','-filter_complex','[0]acompressor=threshold=0.1:ratio=3:attack=5:release=80:makeup=1.5,asplit=2[v][k];[1]volume=0.34[m];[m][k]sidechaincompress=threshold=0.05:ratio=4:attack=15:release=220[d];[2]volume=0.36[s];[v][d][s]amix=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aformat=channel_layouts=stereo','-ar','48000','-c:a','aac','-b:a','192k',f"{K}{'_t' if TT else ''}.m4a"],check=True);print(K,'mixed',round(END,1))
