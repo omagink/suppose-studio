@@ -94,9 +94,9 @@ if K=='rm':
     note(L(11,'bri')-.05);msg(L(11,"don't")-.05);B(L(11,"don't"),.7);msg(L(12,"wasn't")-.05);hb(L(11),L(13));add(mu,L(11),drone(32,L(13)-L(11)),1.8);riser(L(12),L(13,'twenty'),1.1)
     q=L(13,'twenty')-.04;sting(q,1.1);[add(fx,q+i*.045,coin(70+i),.35) for i in range(14)];B(q+.6,.9);add(mu,q,drone(28,L(14)-q),2.);c=end_(14);beatbed(L(14),END-.1,Mn2,92,1.05)
 if K=='sh':
-    beatbed(0,L(2),Mn2,88,.85);note(.02);P(L(0,'sharing')-.1);B(L(0,'screen'),.5);whoo(L(1),.3);typ(L(1,'and'),S(1),.4);riser(L(1,'and'),L(2,'marcus'),.6)
-    typ(L(2,'marcus')-.05,L(2,'marcus')+.45,.4);typ(L(2,'we')-.05,L(2,'we')+.45,.4);P(L(2,'marcus'),L(2,'we'));add(mu,L(2),drone(33,L(3)-L(2)),1.6);sting(S(2)-.05,.5)
-    whoo(L(3),.5);add(fx,L(3,'expelled')+.1,thud(),1.4);B(L(3,'expelled')+.1,1.);add(fx,L(3,'tomorrow'),pop(),.7);beatbed(L(4)-.2,L(6),Mn2,92,.95);dots(L(4),L(4,'he')-.1,.15);msg(L(4,'he')-.05);msg(L(4,"it's")-.05);B(L(4,"it's"),.6)
+    beatbed(0,L(2),Mn2,88,.85);note(.02);P(L(0,'sharing')-.1);B(L(0,'screen'),.5);whoo(L(1),.3);typ(L(1,'and'),S(1),.4);riser(L(1,'and'),L(2,'nora'),.6)
+    typ(L(2,'nora')-.05,L(2,'nora')+.45,.4);typ(L(2,'we')-.05,L(2,'we')+.45,.4);P(L(2,'nora'),L(2,'we'));add(mu,L(2),drone(33,L(3)-L(2)),1.6);sting(S(2)-.05,.5)
+    whoo(L(3),.5);add(fx,L(3,'expelled')+.1,thud(),1.4);B(L(3,'expelled')+.1,1.);add(fx,L(3,'tomorrow'),pop(),.7);beatbed(L(4)-.2,L(6),Mn2,92,.95);dots(L(4),L(4,'she')-.1,.15);msg(L(4,'she')-.05);msg(L(4,"it's")-.05);B(L(4,"it's"),.6)
     typ(L(5,'then')-.05,L(5,'then')+.45,.4);add(fx,S(5),send(),.5);dots(L(6)-.1,L(7)-.1,.2);hb(L(6)-.2,L(7));riser(L(6),L(7)-.05,1.);add(mu,L(6),drone(32,L(8)-L(6)),1.8);msg(L(7)-.05);sting(L(7)-.05,1.1)
     whoo(L(8),.5);P(L(8,'my'));sadp(L(8),L(10),.75);B(L(9,'reported'),.8);add(mu,L(10),drone(33,L(12)-L(10)),1.9);hb(L(10),L(12));riser(L(10),L(10,'looking')-.2,.9);sting(L(10,'looking')-.2,.8)
     note(L(11,'get')-.1);dots(L(11,'text'),L(11,'please')-.1,.15);msg(L(11,'please')-.05);add(fx,L(12)-.02,shut(),1.4);B(L(12),1.);whoo(L(12)+.12,.4);end_(13);beatbed(L(12)+.2,END-.1,Mn2,92,1.05)

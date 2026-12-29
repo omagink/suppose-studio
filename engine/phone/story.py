@@ -1,4 +1,4 @@
-S={'rm':('am_michael',1.0,1.06,[
+S={'rm':('af_heart',1.02,1.05,[
 ("Last night, me and three friends won two million dollars.",.3),
 ("This morning, they removed me from the group chat.",.4),
 ("One ticket. Four of us. Five dollars each.",.3),
@@ -14,12 +14,12 @@ S={'rm':('am_michael',1.0,1.06,[
 ("It wasn't two million.",.6),
 ("It was twenty.",.9),
 ("So, do I take the money?",3.3)]),
-'sh':('am_puck',.98,1.08,[
+'sh':('af_bella',1.0,1.05,[
 ("My teacher forgot to stop sharing his screen.",.25),
 ("There's thirty of us on this call. And he's typing about me.",.35),
-("It says, Marcus didn't cheat. We all know that.",.35),
+("It says, Nora didn't cheat. We all know that.",.35),
 ("I'm getting expelled for that test. Tomorrow.",.35),
-("The principal types back. He takes the blame. It's done.",.4),
+("The principal types back. She takes the blame. It's done.",.4),
 ("My teacher types, then who did it?",.35),
 ("Three dots.",.75),
 ("My daughter.",.6),

@@ -11,7 +11,7 @@ def seg(c,vo,sp0,up):
     best=None
     for sp in(sp0,sp0*.93,sp0*1.07,sp0*.87):
         a,sr=k.create(c,voice=vo,speed=sp,lang='en-us'); z=np.where(np.abs(a)>.012)[0]; a=a[max(z[0]-300,0):z[-1]+1100]; a=resample_poly(a,200,int(100*up)); a=a/np.sqrt((a[np.abs(a)>.02]**2).mean())*.12; f=400; a[-f:]*=np.linspace(1,0,f)
-        hw=[(w.start,w.word.strip()) for s in m.transcribe(np.concatenate([np.zeros(3200),resample_poly(a,1,3),np.zeros(3200)]).astype('float32'),beam_size=5,language='en',word_timestamps=True,initial_prompt="Kai, Jordan, Bri, Marcus, Ava, Mom.")[0] for w in s.words]
+        hw=[(w.start,w.word.strip()) for s in m.transcribe(np.concatenate([np.zeros(3200),resample_poly(a,1,3),np.zeros(3200)]).astype('float32'),beam_size=5,language='en',word_timestamps=True,initial_prompt="Kai, Jordan, Bri, Nora, Ava, Mom.")[0] for w in s.words]
         sw=c.split(); sm=difflib.SequenceMatcher(None,[norm(x) for x in sw],[norm(x[1]) for x in hw],autojunk=False); r=sm.ratio()
         if best is None or r>best[0]+.01: best=(r,a,hw,sm)
         if r>.95: break
