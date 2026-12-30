@@ -14,3 +14,10 @@ Where viewers left, why, and the fix. yt-script reads this before every script.
 - 0:03-0:25: retention falls from 100% to ~50%. Said there: "If you skipped... this is everything you need. No homework. Let's go." then "It starts in 2012..." The title promised Doomsday; the video walks back to 2012 basics. Fix: in the first 20 s name 3 specific payoffs ("who Doom is, why he wants a baby, the Endgame scene that started it"), start the story at the crack, and keep old background as a fast 20 s recap later.
 - 0:30-6:53: flat at ~45-55%, with 7 rewatch spikes. Best: Franklin/Galactus + the Fantastic Four ship (~4:05-4:20), "two teams, one name" (~4:50), incursions/the Loki tree (~2:35). Surprising, specific new info gets rewatched: more of it, earlier.
 - Ends ~38%: the closing question works.
+
+## In This Town research, 2026-12-30 (sources in chat; our own numbers from Windsor)
+- Our best two are family-heartbreak rules: Lie Once 7.1K and The Birthday 6.8K (YouTube). Phone stories sit at 1.2-1.3K.
+- What the big channels share: the rule in line 1, the hero's face readable within 1.5 s, a cut about every 1.4-2.6 s, no gap over 0.8 s, 2+ people in many shots, warm lived-in sets, 60-110 s long.
+- Shape that wins: rule as if normal > 3 funny examples > "except me" > the rule hurts someone I love > a last line that changes the first line.
+- End on something people can answer about themselves (Lie Once got viewers inventing their own lie).
+- Kokoro says "Eli" as "Elly": pass phonemes (iːlaɪ). Check names with phonemize before recording.
