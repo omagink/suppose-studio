@@ -21,3 +21,5 @@ Where viewers left, why, and the fix. yt-script reads this before every script.
 - Shape that wins: rule as if normal > 3 funny examples > "except me" > the rule hurts someone I love > a last line that changes the first line.
 - End on something people can answer about themselves (Lie Once got viewers inventing their own lie).
 - Kokoro says "Eli" as "Elly": pass phonemes (iːlaɪ). Check names with phonemize before recording.
+
+- Owner, 2026-12-30: town videos were "a tad bit too zoomed in". Default camera pull is now 1.85 (was 1.28): show whole bodies and the town.
