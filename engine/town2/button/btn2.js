@@ -7,8 +7,8 @@ const lot=c=>c.prop('bk2',PR.bike2,7.6,.25,-8.6,.1,.92,0,.03);
 const me=(c,x=0,z=-3.6,ry=.05,f='scared',a='phone',o={})=>{lot(c);const p=c.put('me',x,z,ry,a,f,{y:.35,...o});ph(c);return p};
 const mom=(c,x,z,ry,f,a='phone',o={})=>{c.put('mom',x,z,ry,a,f,o);if(a=='phone')ph(c,'mom','ME')};
 const shots=[
-S(0,'lotn',LN,[[-34,34,42],[-2,13,16],[-6,4,-12],[0,.6,-14],54],c=>{lot(c);c.put('me',0,-2.4,PI,'phone','flat',{y:.35})}),
-S([0,'and'],'void',VD,[[-15,3.5,27],[-7,4.6,22],[0,3.4,0],[0,3.6,0],52],c=>{},{b:1}),
+S(0,'void',VD,[[-10,1.5,31],[-6,4.4,22],[0,3.6,0],[0,3.8,0],54],c=>{c.F.hs.rotation.z=.14-.1*c.u;c.F.hs.position.y=1.6*(1-es(c.u));c.put('mom',-.05,4.95,0,'cheer','scared',{y:.45+c.F.hs.position.y,f:p=>{p.b.position.y=0}});return{}},{b:1,bk:.5}),
+S([0,'and'],'homev',HM,[[3.6,6.6,7],[4,6.2,5],[4.6,4.8,-6.6],[4.6,4.9,-6.6],47],c=>{c.put('mom',4.5,-6.4,2.8,'still','scared',{f:p=>{p.al.rotation.set(-2.2,0,.15);p.ar.rotation.set(-2.2,0,-.15);p.be.el=p.be.er=-.3;p.h.rotation.y=.35*Math.sin(c.t*3)}});return{vig:.5}}),
 S(1,'lotn',LN,[[-2,5.8,7],[-1.2,5.6,5],[0,4.2,-3.6],[0,4.2,-3.6],46],c=>{me(c,0,-3.6,.05,'*scared')}),
 S([1,'look'],'homev',HM,[[-3.4,7.2,6.4],[-1.8,6.8,4.2],[4.2,5,-7],[4.6,5.2,-8],50],c=>{const u=cl(c.t/1.1);mom(c,lerp(.6,4.6,es(u)),lerp(-3.4,-6.2,es(u)),lerp(2.1,2.75,u),'flat',u<1?'walk':'phone');ph(c,'mom','ME')}),
 S(2,'homev',HM,[[5.6,6,5.4],[5.2,5.8,3.6],[4,4.4,-6],[4,4.5,-6],46],c=>{mom(c,4.4,-6,.55,'shock','phone',{f:p=>{p.h.rotation.y=lerp(.2,.75,es(cl(c.t/.8)))}});return{vig:.5}}),

@@ -49,3 +49,6 @@ S['btn2']=[
 ("She said, he says his name is Max.",.4),
 ("He says he's your brother.",.7),
 ("I don't have a brother.",2.2)]
+
+S['btn1b']=[x for x in S['btn1'] if x[0] not in("My teacher pressed it, and quit.","There was a house on the left. There was a house on the right.")]
+S['btn1b']=[("My house just got deleted.",.12),("Because I pressed a button, for a thousand dollars.",.3)]+[(("Where my house used to be, there was just grass.",.6) if x[0].startswith("And in the middle") else x) for x in S['btn1b']]

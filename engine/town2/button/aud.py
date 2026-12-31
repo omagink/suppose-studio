@@ -76,7 +76,7 @@ if K=='bend':
 if K=='btn2':
     ka=lambda t,v=1.:(add(fx,t,thud(),1.1*v),add(fx,t+.02,boom(),.7*v))
     air=lambda a,d,v=.5:add(mu,a,strings([69,76,81,88],d)*.6+0,v); kn=lambda t,v=1.3:[add(fx,t+x,knk(),v) for x in(0,.2,.5,.7)]
-    B(.02,1.);whoo(.12,.8);add(mu,0,drone(33,L(0,'and')),1.6);w=L(0,'and');whoo(w,.6);air(w,L(1)-w,1.4);B(L(0,'inside'),.7);[add(fx,w+.2+i*.23,horn(84+i%3*3,.08),.10) for i in range(5)]
+    B(.02,1.3);add(fx,.02,creak(1.1),1.1);whoo(.1,.9);add(fx,.05,crack(),.8);add(mu,0,drone(31,L(0,'and')),1.9);w=L(0,'and');whoo(w,.6);air(w,L(1)-w,1.4);B(L(0,'inside'),.7);[add(fx,w+.2+i*.23,horn(84+i%3*3,.08),.10) for i in range(5)]
     add(mu,L(1),drone(33,L(2)-L(1)),1.5);steps(L(1,'look'),L(1,'look')+1.1,4);hb(L(2),L(3),.5);add(mu,L(2),strings([57,60,64],L(3)-L(2)),1.1);B(L(2,'street'),.9)
     air(L(3),L(6)-L(3),1.6);add(mu,L(3),drone(36,L(6)-L(3)),1.3);[whoo(L(3,x),.4) for x in('no','no#1','just')];[add(fx,L(4)+i*.17,horn(82+(i*5)%9,.09),.16) for i in range(14)];x=nrm(bp(nz(2.2),600,3000))*np.hanning(int(2.2*SR));add(fx,L(4),x,.35);add(fx,L(5,'bus')-.1,horn(53,.8),.35);B(L(5,'mountain'),1.)
     P(L(6,'got'));beat(L(6),L(7)-.05,Mn,104,pluck,.75);ka(L(6,'delete'));add(fx,L(6,'delete')+.12,poof(),1.);riser(L(6,'it#1'),L(6,'somewhere')+.05,.9);add(fx,L(6,'somewhere')+.05,boing(.3),.6);shine(L(6,'somewhere')+.05,.4)
@@ -97,6 +97,20 @@ if K=='ny':
     sadp(L(10),L(11)-.05,1.1)
     for w_ in('ten','nine','eight'): B(L(11,w_),.9);add(fx,L(11,w_),horn(45,.5),.35)
     add(mu,L(11),strings([45,52,57,60],END-L(11)-.2),2.0);add(mu,L(11),drone(33,END-L(11)-.2),1.5);[tk(L(11)+i*.5,.45) for i in range(int((END-L(11))/.5))];add(fx,L(11),fire(END-L(11)),.35)
+if K=='btn1b':
+    ka=lambda t,v=1.:(add(fx,t,thud(),1.1*v),add(fx,t+.02,boom(),.7*v),add(fx,t+.12,coin(76),.8*v),add(fx,t+.2,coin(81),.7*v),paper(t+.1,.7*v))
+    add(fx,.0,thud(),1.);add(fx,.16,poof(),1.3);B(.16,1.4);add(fx,.17,crack(),.9);add(mu,.1,drone(29,1.4),2.);whoo(.3,.7);ka(L(1,'pressed')+.05,1.1);shine(L(1,'thousand'),.5);whoo(L(2)+.1,.8);whoo(L(2)+.7,.5);beat(L(2),L(4)-.05,Mj,108,pluck,.95);P(L(2,'button'))
+    ka(L(3,'press')+.12);riser(L(4),L(4,'something')+.1,.9);t=L(4,'something')+.1;add(fx,t,poof(),1.2);B(t,1.1);add(mu,t,drone(33,L(6)-t),1.4);P(L(5,'never'))
+    beat(L(6),L(9)-.05,Mj,112,pluck,.9);ka(L(6,'pressed')+.05,.9);ka(L(6,'twice')+.05,.9);add(fx,L(6,'boat'),horn(46,.7),.6);
+    [ (add(fx,L(7,'kevin#1')+i/3.6,boing(.22),.5),add(fx,L(7,'kevin#1')+i/3.6+.06,coin(72+i%5*2),.55)) for i in range(int((float(L(8))-float(L(7,'kevin#1')))*3.6))]
+    add(mu,L(9),drone(31,L(10)-L(9)),1.5);x=nrm(bp(nz(2.4),200,900))*np.hanning(int(2.4*SR));add(fx,L(9,'last'),x,.35);B(L(10)+.02,.6);add(fx,L(10,'bird')+.35,boing(.4),.4)
+    sadp(L(11),L(12)-.05,.95);add(mu,L(12),drone(33,L(13)-L(12)),1.7);steps(L(12),L(13),5);hb(L(12),L(13),.5)
+    riser(L(13)-.5,L(13,'press')+.06,.8);ka(L(13,'press')+.06,1.1);hb(L(13,'i'),L(14),.45);add(mu,L(13,'i'),drone(33,L(14)-L(13,'i')),1.5)
+    ka(L(14,'two')+.05,1.1);add(fx,L(14,'two')+.15,puff(),.8);ka(L(14,'three')+.05,1.2);shine(L(14,'in'),.45);cheer2(L(14,'in'),.2)
+    beat(L(14,'three')+.1,L(15,'and')-.05,Mj,122,pluck,.85);steps(L(15),L(15,'and'),9);B(L(15,'stopped'),1.1);add(mu,L(15,'stopped'),drone(31,L(16)-L(15,'stopped')),1.7);hb(L(15,'stopped'),L(16),.5)
+    riser(L(16),L(16,'just'),1.1);B(L(16,'grass'),1.2);sadp(L(16,'grass'),L(17)-.05,1.)
+    rings(L(17)-.3,L(17,'it'),.85);add(mu,L(17),drone(33,L(18)-L(17)),1.6);creep(57,1.);[add(mu,L(18)+i*.62,creep(m,2.),.8) for i,m in enumerate((69,72,76,68)) if L(18)+i*.62<L(18,'cold')]
+    B(L(18,'cold')+.42,1.2);add(mu,L(18,'cold')+.3,strings([45,57,60,68],END-L(18,'cold')-.4),2.)
 if K=='btn1':
     ka=lambda t,v=1.:(add(fx,t,thud(),1.1*v),add(fx,t+.02,boom(),.7*v),add(fx,t+.12,coin(76),.8*v),add(fx,t+.2,coin(81),.7*v),paper(t+.1,.7*v))
     whoo(.12,.9);whoo(.7,.6);B(.02,.9);beat(0,L(2)-.05,Mj,108,pluck,.95);P(L(0,'button'))

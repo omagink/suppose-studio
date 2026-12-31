@@ -28,3 +28,10 @@ Where viewers left, why, and the fix. yt-script reads this before every script.
 - 4,490 views (stats through Dec 29): 63% engaged views, 80% average watched of 87 s, 0 shares, 6 subs. Curve drops hardest at 5-9 s, then nearly flat to the end.
 - So: shorter videos, stronger first 2 s, and end on something people send to a friend.
 - Test: Left In 2026 (33 s, New Year's Eve, "Who are you leaving in 2026? Send it to them"). Set `ny` in engine/town2/button.
+
+## First second + idea rules (owner, 2026-12-31, from "Tested for Creators" video on 3,098 AI cartoon Shorts)
+- All the energy goes into the IDEA and the FIRST SECOND. If second one doesn't raise a question or show what's going to happen, don't make it. Open on the craziest moment.
+- If a kind of idea isn't getting results, switch now. Copy the recipe (format, first second, kind of idea) but own the characters, ideas and voice.
+- Our numbers 2026-12-31, YouTube lifetime views. Town RULE that takes something from you: Illegal To Be Straight 13.6K, Birthday 10.6K, So Many Words 10.1K, Lie Once 7.5K, House 9 4.5K. Money offers: Every Press = $10,000 1.6K, Sell Your Memories 1.6K, Every Press Pays $1,000 842 after ~4 h. Phone stories (2D): 1.26K-1.7K, all four.
+- So: stop new 2D phone stories; stop money-offer ideas; make town rules that cost you something you can see. Kevin is the recurring character. Voice 1 (fenrir) is being tried as our own voice.
+- Test: The Button Part 1 is on YouTube with the old opening (flyover) and goes on Instagram with the new one (house explodes at 0.2 s). Compare.
