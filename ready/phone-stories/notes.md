@@ -12,3 +12,4 @@ PART 2s made 2026-12-30 (finales, no Part 3 promised; each ends on an opinion A/
 - Before She Finds Out Part 2: vote tied 1-1 on YouTube, went with "answer it". Twin twist, same as the long video.
 - Fifth Dot Part 2 (B) was ready before; "stay quiet" won 10-0.
 Series script "The Button" (5 parts) waiting for approval: https://claude.ai/artifact/9XPdBr7bhyDTdXWZwJBZ65
+Fifth Dot Part 2 (18103564640305906) and Still Sharing Part 2 (18494426866119462) posted to Instagram 2026-12-30 evening.
