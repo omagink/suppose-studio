@@ -25,7 +25,7 @@ def pedestal(g,gz=0):
     m=mat('marble',(.86,.84,.80),.25,.1,(1,1,1),.1,coat=.3); bx('slab',(0,0,-.28),(1.18,1.0,.11),m,.05); bx('slab2',(0,0,-.43),(1.08,.90,.05),g,.03); bx('col',(0,0,-2.9),(.98,.80,2.45),m,.05)
     bx('plq',(0,-.83,-.80),(.90,.05,.27),g,.03); bx('plq2',(0,-.885,-.80),(.84,.012,.215),mat('blk',(.012,.010,.012),.25,coat=.5),.01); f=D.fonts.load('/usr/share/fonts/opentype/inter/Inter-Black.otf'); t=D.curves.new('tx','FONT'); t.body='$6,000,000'; t.font=f; t.size=.36; t.align_x='CENTER'; t.align_y='CENTER'; t.extrude=.018; o=D.objects.new('tx',t); bpy.context.scene.collection.objects.link(o); o.location=(0,-.90,-.80); o.rotation_euler=(math.pi/2,0,0); t.materials.append(mat('ink',(1,.72,.22),.4,emit=.75))
     return m
-def cloth(n,col): return mat(n,col,.85,sheen=.5,bump=(26,.16))
+def cloth(n,col): return mat(n,col,.85,sheen=.5,bump=(26,.16,.85,.55))
 def torso(col,wrL,wrR,elL=None,elR=None,hood=True,w=1.,string=False):
     """in kid space (head centre = 0). wr* = wrist points; returns cloth solid"""
     s=S(); s.c=col; s.ell((0,.38,-2.75),(.92*w,.62,1.15),k=.2); s.cap((0,.38,-3.1),(0,.38,-7.2),.70*w,.62*w,k=.4); s.cap((-.62*w,.36,-1.92),(.62*w,.36,-1.92),.36,k=.25)
@@ -49,15 +49,15 @@ class World:
         s.gd=Kid('grd',(.62,.31,.19),1.10,(.20,.09,.03),False,1.35,(.035,.018,.010),(.035,.02,.015),dict(nc=70,per=60,L=.26,line=.85,lift=.35,seed=5,rad=.011),h=.03); s.ucl=cloth('uni',None)
         s.key=area('key',(-5.2,-5.5,6.5),(0,.5,0),3.4,1250,(1,.88,.70)); area('fill',(6,-5.5,1),(0,0,0),5,260,(.72,.85,1)); area('rim',(3.4,5.4,5),(0,1.0,.6),2.4,1100,(1,.80,.55)); area('rim2',(-4.4,4.4,2.5),(0,1,.5),2,420,(.70,.85,1))
         s.ped=None
-    def banana(s,M,pl,bite,sway=0):
-        b,f=banana(pl,bite); v,q,c=b.mesh((-1.6,-1.3,-1.3),(1.5,1.3,1.5),.0125); put('ban',v,q,c,s.bm,M)
-        if f: v,q,c=f.mesh((-.6,-.4,-.4),(1.5,.4,.9),.014); put('fl',v,q,c,s.fm,M)
-        if f: v,q,c=peel(0,sway); put('peel',v,q,c,s.bm,M)
-        hide('fl',not f); hide('peel',not f)
+    def banana(s,M,pl,bite,sway=0,n='',flesh=True):
+        b,f=banana(pl,bite); v,q,c=b.mesh((-1.6,-1.3,-1.3),(1.5,1.3,1.5),.0125); put(n+'ban',v,q,c,s.bm,M)
+        if f: v,q,c=f.mesh((-.6,-.4,-.4),(1.5,.4,.9),.014); put(n+'fl',v,q,c,s.fm,M)
+        if f: v,q,c=peel(0,sway); put(n+'peel',v,q,c,s.bm,M)
+        hide(n+'fl',not(f and flesh)); hide(n+'peel',not f); hide(n+'ban',False)
     def body(s,n,sld,m,M,h=.028,lo=-5.): v,q,c=sld.mesh((-2.9,-2.6,lo),(2.9,2.6,1.6),h); put(n,v,q,c,m,M)
     def guard(s,M,f,HM=None):
         s.gd.pose(f,M@(HM or Matrix())); u=(.018,.035,.10)
         b=torso(u,(1.28,-.10,.10),(-1.28,-.10,.10),(1.95,.1,-1.15),(-1.95,.1,-1.15),hood=False,w=1.25); b.chain([(-.30,-.28,-1.62),(0,-.42,-1.95),(.30,-.28,-1.62)],[.08]*3,k=.02,c=(.85,.86,.9)); b.cap((0,-.46,-1.95),(0,-.42,-2.8),.07,.11,k=.02,c=(.5,.02,.03)); b.ell((.45,-.36,-2.35),(.12,.06,.14),k=.01,c=(.95,.62,.12)); b.ell((-.42,-.05,-6.92),(.40,.72,.26),k=.05,c=(.012,.01,.012)); b.ell((.42,-.05,-6.92),(.40,.72,.26),k=.05,c=(.012,.01,.012)); b.box((0,.38,-6.0),(.07,1.5,1.5),.05,op=1,k=.10); b.cap((0,.38,-3.55),(0,.38,-3.62),.86,k=.02,c=(.02,.015,.012)); s.body('gbody',b,s.ucl,M,.045,-7.1)
         c=S(); c.c=u; c.ell((0,.05,1.12),(1.16,1.16,.34),k=.1); c.ell((0,.0,.88),(1.10,1.10,.17),k=.08,c=(.01,.012,.03)); c.ell((0,-.98,.80),(.62,.42,.07),R=rot(14),k=.03,c=(.01,.01,.015)); c.ell((0,-1.08,1.10),(.13,.07,.15),k=.01,c=(.95,.62,.12)); v,q,cc=c.mesh((-1.4,-1.7,.4),(1.4,1.4,1.7),.03); put('gcap',v,q,cc,s.ucl,M@(HM or Matrix()))
         k=S(); mz=-.40; k.chain([(-.36,-.90,mz-.03),(-.16,-1.04,mz+.05),(0,-1.06,mz+.03),(.16,-1.04,mz+.05),(.36,-.90,mz-.03)],[.03,.085,.07,.085,.03],k=.03); v,q,cc=k.mesh((-.6,-1.3,-.7),(.6,-.6,-.1),.02); put('gmus',v,q,None,s.gd.mb,M@(HM or Matrix()))
-        for q,nm in((-1,'gR'),(1,'gL')): puth(nm,.25,M@RT(q*1.12,-.15,.55)@RZ(q*-78)@RX(38),s.gd.sk,s.gd.ms,(.0,.7,-.35),.5,q<0)
+        for q,nm in((-1,'gR'),(1,'gL')): puth(nm,.62,M@(HM or Matrix())@RT(q*1.24,-.18,.12)@(RY(q*8))@RX(-62)@RZ(q*-34),s.gd.sk,s.gd.ms,(q*-.0,1.0,.05),.30,q<0)

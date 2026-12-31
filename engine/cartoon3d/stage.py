@@ -17,8 +17,12 @@ def mat(n,col=None,rough=.5,sss=0,rad=(1,.3,.15),sc=.1,coat=0,metal=0,sheen=0,bu
     if sss: I['Subsurface Weight'].default_value=sss; I['Subsurface Radius'].default_value=rad; I['Subsurface Scale'].default_value=sc
     if emit: I['Emission Color'].default_value=(*col,1); I['Emission Strength'].default_value=emit
     if bump:
-        co=t.nodes.new('ShaderNodeTexCoord'); no=t.nodes.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value=bump[0]; no.inputs['Detail'].default_value=3; bu=t.nodes.new('ShaderNodeBump'); bu.inputs['Strength'].default_value=bump[1]; bu.inputs['Distance'].default_value=.02
+        co=t.nodes.new('ShaderNodeTexCoord'); no=t.nodes.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value=bump[0]; no.inputs['Detail'].default_value=3; bu=t.nodes.new('ShaderNodeBump') if len(bump)>2 else None
+        if bu:
+            mp=t.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value=(1.0,1.0,2.6); mp.inputs['Rotation'].default_value=(0,.5,0); n2=t.nodes.new('ShaderNodeTexNoise'); n2.inputs['Scale'].default_value=bump[2]; n2.inputs['Detail'].default_value=1.5; n2.inputs['Distortion'].default_value=1.2; L.new(co.outputs['Object'],mp.inputs[0]); L.new(mp.outputs[0],n2.inputs['Vector']); bu.inputs['Strength'].default_value=bump[3]; bu.inputs['Distance'].default_value=.22; L.new(n2.outputs['Fac'],bu.inputs['Height'])
+        b1=bu; bu=t.nodes.new('ShaderNodeBump'); bu.inputs['Strength'].default_value=bump[1]; bu.inputs['Distance'].default_value=.02
         L.new(co.outputs['Object'],no.inputs['Vector']); L.new(no.outputs['Fac'],bu.inputs['Height']); L.new(bu.outputs['Normal'],I['Normal'])
+        if b1: L.new(b1.outputs['Normal'],bu.inputs['Normal'])
     return m
 def put(name,v,f,c=None,m=None,M=None):
     """make or replace a mesh object"""
@@ -91,7 +95,7 @@ class Kid:
         s.ms=mat(n+'skin',None,.44,.22,(1,.32,.16),.16,coat=.06,bump=(38,.05)); s.me=mat(n+'eye',None,.10,coat=1); s.mb=mat(n+'brow',bc,.6,sheen=.3); s.ml=mat(n+'lash',(.03,.015,.01),.5); s.mt=mat(n+'teeth',None,.18,.1,(1,.8,.6),.05,coat=.4)
         s.hm=hairmat(n+'hair',hc); s.hair=None
         if hairy: s.hair=hair(n+'Hair',head({},skin,wide,fr,nose)[5],Matrix(),**hk); s.hair.data.materials.append(s.hm)
-    def pose(s,f,M):
+    def pose(s,f,M,lag=None):
         n=s.n; a,E,B,T,G,b=head(f,s.sk,s.w,s.fr,s.no); f={**F0,**f}; w=s.w; v,q,c=a.mesh((-1.35*w,-1.55,-1.9),(1.35*w,1.3,1.42),s.h); put(n+'Head',v,q,tint(v,c,s.sk,s.fr),s.ms,M)
         ev_,eq,ec=eyeball(s.iris,f['pup'])
         for i,e in enumerate(E): put(n+f'Eye{i}',ev_*.352,eq,ec,s.me,M@Matrix.Translation(e)@Matrix.Rotation(f['lx']+(-1,1)[i]*-.05,4,'Z')@Matrix.Rotation(-f['lz'],4,'X'))
@@ -99,5 +103,5 @@ class Kid:
         ok=len(T.p)>0
         if ok: v,q,c=T.mesh((-.6,-1.3,-1.0),(.6,.1,-.1),.0125); put(n+'Teeth',v,q,c,s.mt,M); v,q,c=G.mesh((-.5,-1.3,-1.4),(.5,.4,-.2),.02); put(n+'Tongue',v,q,c,s.mt,M)
         hide(n+'Teeth',not ok); hide(n+'Tongue',not ok)
-        if s.hair: s.hair.matrix_world=M
+        if s.hair: s.hair.matrix_world=M@(lag or Matrix())
 def shot(p): bpy.context.scene.render.filepath=p; bpy.ops.render.render(write_still=True)
