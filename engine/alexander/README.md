@@ -4,3 +4,4 @@ Script doc: https://claude.ai/artifact/4NoDukH8fLjQCbfbVToEDi (script.md is the 
 - cold.js: opening scene (sea, Tyre, beach camp, unfinished road). Widescreen 1920x1080. `node run.mjs cold shots 0.4 t.png`.
 - Voice: t.py = Chatterbox Turbo with ref_am_fenrir / ref_bm_george / ref_am_onyx_slow (about 130 s of work per 24 s of speech, plus checks).
 - Owner wants: many rehooks, a voice that doesn't sound like AI, very clean look, strong facial expressions, best animation and storytelling.
+- Owner picked Voice 1 (fenrir) 2026-12-31. narr.py records the full narration, resumable, into n/.

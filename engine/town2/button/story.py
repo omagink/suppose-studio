@@ -31,3 +31,21 @@ S['ny']=[
 ("She was crying. She said, honey, we saw what happens in twenty twenty-seven.",.4),
 ("You're the only one we could save.",.55),
 ("Ten! Nine! Eight!",1.9)]
+S['btn2']=[
+("My house got deleted. And my mom is still inside it.",.25),
+("I said, Mom, look out the window.",.35),
+("She got really quiet. She said, honey, where's the street?",.4),
+("It's all white out there. No sky. No ground. Just random stuff, floating.",.3),
+("She said, I see birds. Hundreds of them.",.15),
+("I see a school bus. I see a whole mountain.",.3),
+("That's when I got it. The button doesn't delete things. It puts them somewhere.",.35),
+("I said, stay inside. I'm going to get you out.",.2),
+("She said, okay. And then I heard a knock. On her end.",.55),
+("I said, Mom, don't open it.",.25),
+("She said, it's just a little boy. He looks cold.",.35),
+("I heard the door open. I heard her say, hi, sweetie. What's your name?",.45),
+("And then she started crying.",.4),
+("I said, Mom? Who is it?",.45),
+("She said, he says his name is Max.",.4),
+("He says he's your brother.",.7),
+("I don't have a brother.",2.2)]
