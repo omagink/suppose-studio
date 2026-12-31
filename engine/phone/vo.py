@@ -5,13 +5,13 @@ from faster_whisper import WhisperModel
 from story import S
 SR=48000; k=Kokoro('/home/claude/tts/kokoro.onnx','/home/claude/tts/voices.bin'); m=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=2)
 norm=lambda w:re.sub('[^a-z0-9]','',w.lower())
-X={('rm',9,1):.3,('rm',2,1):.2,('rm',2,2):.2,('rm',8,2):.25,('rm',11,1):.4,('sh',4,2):.35,('sh',3,1):.35,('sh',8,1):.35,('sh',10,1):.45,('sh',11,1):.4,('al',5,1):.3,('al',5,2):.35,('al',5,3):.45,('al',8,1):.4,('al',9,1):.4,('al',2,1):.3}
-def chunks(t): return [x for x in re.split(r'(?<=[.?!])\s+|(?<=says,)\s+|(?<=called,)\s+|(?<=types,)\s+',t) if x]
+X={('rm2',4,1):.2,('rm2',5,2):.3,('rm2',8,1):.25,('rm2',8,2):.25,('rm2',11,1):.3,('rm2',13,1):.3,('sh2',0,2):.35,('sh2',2,2):.35,('sh2',3,2):.35,('sh2',5,2):.35,('sh2',9,1):.4,('sh2',11,1):.35,('al2',7,1):.4,('al2',9,2):.4,('al2',5,1):.35,('al2',13,1):.35,('rm',9,1):.3,('rm',2,1):.2,('rm',2,2):.2,('rm',8,2):.25,('rm',11,1):.4,('sh',4,2):.35,('sh',3,1):.35,('sh',8,1):.35,('sh',10,1):.45,('sh',11,1):.4,('al',5,1):.3,('al',5,2):.35,('al',5,3):.45,('al',8,1):.4,('al',9,1):.4,('al',2,1):.3}
+def chunks(t): return [x for x in re.split(r'(?<=[.?!])\s+|(?<=says,)\s+|(?<=said,)\s+|(?<=called,)\s+|(?<=types,)\s+',t) if x]
 def seg(c,vo,sp0,up):
     best=None
     for sp in(sp0,sp0*.93,sp0*1.07,sp0*.87):
         a,sr=k.create(c,voice=vo,speed=sp,lang='en-us'); z=np.where(np.abs(a)>.012)[0]; a=a[max(z[0]-300,0):z[-1]+1100]; a=resample_poly(a,200,int(100*up)); a=a/np.sqrt((a[np.abs(a)>.02]**2).mean())*.12; f=400; a[-f:]*=np.linspace(1,0,f)
-        hw=[(w.start,w.word.strip()) for s in m.transcribe(np.concatenate([np.zeros(3200),resample_poly(a,1,3),np.zeros(3200)]).astype('float32'),beam_size=5,language='en',word_timestamps=True,initial_prompt="Kai, Jordan, Bri, Nora, Ava, Mom.")[0] for w in s.words]
+        hw=[(w.start,w.word.strip()) for s in m.transcribe(np.concatenate([np.zeros(3200),resample_poly(a,1,3),np.zeros(3200)]).astype('float32'),beam_size=5,language='en',word_timestamps=True,initial_prompt="Kai, Jordan, Bri, Nora, Ava, Ellie, Mom.")[0] for w in s.words]
         sw=c.split(); sm=difflib.SequenceMatcher(None,[norm(x) for x in sw],[norm(x[1]) for x in hw],autojunk=False); r=sm.ratio()
         if best is None or r>best[0]+.01: best=(r,a,hw,sm)
         if r>.95: break

@@ -100,6 +100,26 @@ if K=='sh':
     typ(L(5,'then')-.05,L(5,'then')+.45,.4);add(fx,S(5),send(),.5);dots(L(6)-.1,L(7)-.1,.2);hb(L(6)-.2,L(7));riser(L(6),L(7)-.05,1.);add(mu,L(6),drone(32,L(8)-L(6)),1.8);msg(L(7)-.05);sting(L(7)-.05,1.1)
     whoo(L(8),.5);P(L(8,'my'));sadp(L(8),L(10),.75);B(L(9,'reported'),.8);add(mu,L(10),drone(33,L(12)-L(10)),1.9);hb(L(10),L(12));riser(L(10),L(10,'looking')-.2,.9);sting(L(10,'looking')-.2,.8)
     note(L(11,'get')-.1);dots(L(11,'text'),L(11,'please')-.1,.15);msg(L(11,'please')-.05);add(fx,L(12)-.02,shut(),1.4);B(L(12),1.);whoo(L(12)+.12,.4);end_(13);beatbed(L(12)+.2,END-.1,Mn2,92,1.05)
+def click2(t): add(fx,t,shut(),.8)
+if K=='sh2':
+    q=L(0,'sent')-.05;beatbed(0,L(1),Mn2,92,1.);typ(.05,q,.3);add(fx,q,send(),1.1);whoo(q+.1,.6);B(q,.8);msg(L(0,'to'));B(L(0,'everyone'),.7)
+    m=L(1,'buzzed')-.35;[add(fx,m+i*.03,recv(),.35) for i in range(12)];[add(fx,m+i*.2,buzz(.5),.9) for i in range(4)];add(mu,L(1),drone(33,L(3)-L(1)),1.7);riser(L(2),L(2,'he#1'),.9);sting(L(2,'he#1')-.05,1.)
+    note(L(3)+.02);beatbed(L(3),L(4),Mn2,88,.9);B(L(3,'everybody'),.9);P(L(3,'leave'));B(L(3,'now'),.8);add(mu,L(4),drone(29,L(5)-L(4)),2.);hb(L(4),L(5)+.4,.6);P(L(4))
+    add(fx,L(5,'mic')-.1,click(),1.5);sadp(L(5),L(7)-.05,.95);sting(L(6,'changed'),.6);B(L(6,'blame'),.7);add(mu,L(7),drone(33,L(9)-L(7)),1.9);hb(L(7),L(9)-.1,.5);riser(L(8),L(9)-.05,1.1)
+    sting(L(9)-.05,1.1);beatbed(L(9)+.1,L(13)-.05,Mj,96,1.05);[P(L(9)+.4*i) for i in range(1,5)];whoo(L(10),.35);msg(L(10,"don't")-.05);B(L(11,'she#1'),.8);[add(fx,L(11,'she#1')+i*.05,piano(m_,1.4),.45) for i,m_ in enumerate((72,76,79,84))]
+    whoo(L(12),.4);B(L(12,'fired'),.7);add(fx,L(12,'fixed')-.1,thud(),1.2);add(fx,L(13,'blame')-.1,nrm(bp(nz(.45),600,5000))*np.hanning(int(.45*SR)),.9);sadp(L(13),L(14),.9);end_(14);beatbed(L(14),END-.1,Mn2,92,1.05)
+if K=='rm2':
+    beatbed(0,L(3)-.05,Mn2,100,1.05);B(.02,.8);ks([L(0,"kai's")-.2+i*.17 for i in range(3)]);add(fx,L(1),creak(.7),.6);sting(L(1,'five'),.5);[add(fx,L(1,'million')+i*.05,coin(76+i*3),.4) for i in range(4)];P(L(2,'lost'))
+    B(L(3),1.1);add(mu,L(3),drone(31,L(5)-L(3)),1.9);hb(L(3),L(4,'who'),.6);riser(L(4),L(4,'who')-.05,1.);sting(L(4,'who')-.05,1.);dots(L(4,'who')+.3,L(5)-.1,.2);whoo(L(5),.4);beatbed(L(5),L(6)-.05,Mn2,96,.9);B(L(5,"phone's"),.8)
+    P(L(6),L(6)+.18);add(mu,L(6),drone(33,L(7)-L(6)),1.9);click2(L(6,'and')-.1);riser(L(6,'and'),L(7)-.08,1.2);sting(L(7)-.08,1.3);beatbed(L(8),L(10)-.05,Mn,94,1.05);P(L(8,'kai'),L(8,'jordan'));note(L(8,'warning')-.3);whoo(L(9),.4);add(fx,L(9,'cash'),coin(79),.7)
+    click2(L(10));B(L(10),.8);beatbed(L(10)+.1,L(13)-.05,Mj,104,1.05);riser(L(11),L(11,'ticket'),.6);[add(fx,L(11,'ticket')+i*.05,piano(m_,1.2),.45) for i,m_ in enumerate((72,76,79,84))];steps(L(12),L(12,'we')-.2,3);sting(L(12,'we')-.1,.8);add(fx,L(13),cheer_(2.2),.5);[add(fx,L(13)+i*.05,coin(70+i),.35) for i in range(14)]
+    beatbed(L(13),L(14),Mj,118,1.15);end_(14);beatbed(L(14),END-.1,Mn2,92,1.05)
+if K=='al2':
+    add(fx,.05,knk(),.6);add(fx,.3,coin(60),.4);add(fx,L(0,'opened')-.05,creak(1.1),.9);add(mu,0,drone(33,L(3)),1.9);hb(.2,L(1),.5);B(L(1,'you'),.7);[add(mu,L(1,'you')+i*.4,piano(m_,2.),.7) for i,m_ in enumerate((69,72,76))];riser(L(2),L(2,'is')-.05,.6);sting(L(2,'ellie'),.8)
+    pulse(L(3),L(6),.95);click2(L(3,'my'));note(L(3,'the')-.05);whoo(L(4),.4);P(L(4,'green'));B(L(4,'mole'),.7);P(L(5));riser(L(5,'and'),L(5,'mirror'),.9);sting(L(5,'mirror')-.1,.8)
+    note(L(6)+.05);msg(L(6,'cropped')-.4);riser(L(6,"here's"),L(7),.8);click2(L(7));B(L(7),.6);sadp(L(7),L(8)-.05,.9);hb(L(8)-.6,L(9),.6);sting(L(8,'baby')-.1,1.1);sadp(L(8,'too')+.2,L(9),.9)
+    add(mu,L(9),drone(33,L(10)-L(9)),1.7);add(fx,L(9)-.0,thud(),1.);add(fx,L(9,'same#1')-.05,thud(),1.);riser(L(9,"isn't"),L(10)-.03,1.2);sting(L(10)-.03,1.3);sadp(L(10)+.3,L(14),1.05);add(fx,L(11),nrm(bp(nz(.4),600,5000))*np.hanning(int(.4*SR)),.8);steps(L(12),L(12,'behind'),4);B(L(13,"i'm"),.8)
+    end_(14);sadp(L(14),END-.1,1.)
 if K=='al':
     note(.02);beatbed(0,L(1),Mj,84,.6,piano,0);B(L(0,'by'),.4);whoo(L(1),.3);typ(L(1,'before')-.05,L(1,'before')+.95,.3)
     pulse(L(1),L(5),.85);add(fx,L(2),shut(),.6);B(L(2,'hugging')+.1,.7);[(add(fx,L(q),shut(),.6),whoo(L(q),.3)) for q in(3,4)];riser(L(3,'back')-.35,L(3,'back')+.05,.5);B(L(3,'back')+.05,.8);riser(L(4,'across')-.35,L(4,'across')+.05,.5);B(L(4,'across')+.05,.8)
