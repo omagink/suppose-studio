@@ -23,3 +23,8 @@ Where viewers left, why, and the fix. yt-script reads this before every script.
 - Kokoro says "Eli" as "Elly": pass phonemes (iːlaɪ). Check names with phonemize before recording.
 
 - Owner, 2026-12-30: town videos were "a tad bit too zoomed in". Default camera pull is now 1.85 (was 1.28): show whole bodies and the town.
+
+## You Can Only Lie Once, retention pulled 2026-12-31
+- 4,490 views (stats through Dec 29): 63% engaged views, 80% average watched of 87 s, 0 shares, 6 subs. Curve drops hardest at 5-9 s, then nearly flat to the end.
+- So: shorter videos, stronger first 2 s, and end on something people send to a friend.
+- Test: Left In 2026 (33 s, New Year's Eve, "Who are you leaving in 2026? Send it to them"). Set `ny` in engine/town2/button.

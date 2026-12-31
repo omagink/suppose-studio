@@ -73,6 +73,18 @@ if K=='bend':
     add(mu,L(14),drone(31,L(15)-L(14)),1.9);steps(L(14,'he')-.5,L(14,'he')+.2,4);add(fx,L(14,'locked'),knk(),1.);add(fx,L(14,'locked')+.08,thud(),.5);whoo(L(14,'curtains')-.5,.6);riser(L(15),L(15,'straight'),1.);c=L(15,'straight');add(fx,c,crack(),1.5);B(c,1.1)
     sadp(L(16),L(17)-.05,1.1);riser(L(17),L(17,"she's"),.8);B(L(17,"she's"),1.);add(fx,L(17,"she's"),crack(),1.1);add(mu,L(17,"she's"),strings([48,55,60,64],L(18)-L(17,"she's")),2.2)
     k=L(18,'knocked');add(mu,L(18),drone(33,L(19)-L(18)),1.6);[add(fx,k+.05+i*.2,knk(),1.4) for i in range(3)];add(fx,L(19),siren_(3.2),.4);B(L(19),1.);beat(L(19),L(19,'angle')+.5,Mn,126,pluck,.9);z=L(19,'angle')+.62;add(fx,z,boing(.7),.9);add(fx,z+.12,horn(50,.45),.5);beat(z+.2,END-.15,Mj,122,pluck,.8)
+if K=='ny':
+    tk=lambda t,v=.5:(add(fx,t,coin(60),v),add(fx,t,knk(),.25*v)); fw=lambda t,v=.5:(whoo(t,.6*v),add(fx,t+.25,thud(),.8*v),add(fx,t+.27,puff(),.9*v),paper(t+.32,.7*v))
+    B(.02,1.);whoo(.1,.9);[tk(.1+i*.5,.7) for i in range(5)];add(mu,0,drone(33,L(1)),1.6);riser(.2,L(1),.9)
+    beat(L(1),L(2)-.05,Mj,120,pluck,.95);cheer2(L(1,'everybody'),.7);fw(L(1,'midnight'));fw(L(1,'goes'));shine(L(1,'2027'),.5)
+    B(L(2),1.);add(mu,L(2),drone(31,1.),1.4);beat(L(2,'and'),L(3)-.05,Mn,116,pluck,.8);[paper(L(2,'and')+i*.52,.8) for i in range(3)]
+    beat(L(3),L(5)-.05,Mj,116,pluck,.9);P(L(3,'see'),L(3,'next'));add(fx,L(3,'every')+.05,crack(),.7);add(fx,L(4,'ex')+.1,boing(.4),.5);[(paper(L(4,'kevin')+i*.16,.6),add(fx,L(4,'kevin')+i*.16,pop(),.35)) for i in range(9)]
+    add(mu,L(5),drone(33,L(6)-L(5)),1.7);hb(L(5),L(6),.6);add(fx,L(5,'opened')+.1,creak(.7),.7);riser(L(6),L(6,'had'),1.);[paper(L(6)+i*.09,.6) for i in range(12)];[P(L(6,'had')+i*.05) for i in range(9)];B(L(6,'my'),.9)
+    add(mu,L(6,'had'),drone(31,L(7)-L(6,'had')),1.5);B(L(7,"mom's"),1.2);add(mu,L(7,"mom's"),strings([45,48,52],L(8)-L(7,"mom's")+.4),1.8)
+    sadp(L(8),L(9,'saw')-.05,1.);t=L(9,'saw');B(t,1.1);add(mu,t,drone(29,L(10)-t),2.1);add(fx,t,fire(L(10)-t),.8);riser(t,L(9,'2027')+.3,.9)
+    sadp(L(10),L(11)-.05,1.1)
+    for w_ in('ten','nine','eight'): B(L(11,w_),.9);add(fx,L(11,w_),horn(45,.5),.35)
+    add(mu,L(11),strings([45,52,57,60],END-L(11)-.2),2.0);add(mu,L(11),drone(33,END-L(11)-.2),1.5);[tk(L(11)+i*.5,.45) for i in range(int((END-L(11))/.5))];add(fx,L(11),fire(END-L(11)),.35)
 if K=='btn1':
     ka=lambda t,v=1.:(add(fx,t,thud(),1.1*v),add(fx,t+.02,boom(),.7*v),add(fx,t+.12,coin(76),.8*v),add(fx,t+.2,coin(81),.7*v),paper(t+.1,.7*v))
     whoo(.12,.9);whoo(.7,.6);B(.02,.9);beat(0,L(2)-.05,Mj,108,pluck,.95);P(L(0,'button'))

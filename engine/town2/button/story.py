@@ -18,3 +18,16 @@ S={'btn1':[
 ("And in the middle, where I live, there was just grass.",.7),
 ("Then my phone rang. It was Mom.",.4),
 ("She said, where are you? Dinner's getting cold.",1.9)]}
+S['ny']=[
+("In this town, one person gets left behind in the old year.",.12),
+("At midnight, everybody goes to twenty twenty-seven.",.08),
+("Except one. And the whole town votes.",.2),
+("Last year, it was the guy who says, see you next year, every single New Year's Eve.",.2),
+("The year before, it was Kevin's ex. Kevin voted forty times.",.25),
+("So this year, I opened the box early.",.2),
+("And every single vote had my name on it.",.3),
+("Even my mom's.",.5),
+("I said, Mom, why?",.3),
+("She was crying. She said, honey, we saw what happens in twenty twenty-seven.",.4),
+("You're the only one we could save.",.55),
+("Ten! Nine! Eight!",1.9)]
