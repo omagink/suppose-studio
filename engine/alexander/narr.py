@@ -22,8 +22,10 @@ def norm(s):
     s=re.sub(r'\b\d+(st|nd|rd|th)?\b',lambda m:'#',s); s=re.sub(r"\b(a hundred and fifty|twenty-three|a hundred and twenty|two hundred|thirteen|eighteen|eighty|hundred|332|three thirty two|"+'|'.join(ones)+r")\b",'#',s); s=re.sub('[^a-z# ]','',s); return re.sub(r'(# ?)+','# ',s).split()
 say=lambda s:s.replace('332 BC','three thirty-two B.C.').replace('Admetus','Ad-meetus')
 torch.set_num_threads(2); m=ChatterboxTurboTTS.from_pretrained(device='cpu'); w=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=2); T0=time.time()
+done=0
 for i,(pi,s,_) in enumerate(C):
     f=f'n/{i:03d}'
+    if done>=14: print('BATCH',flush=True); os._exit(3)
     if os.path.exists(f+'.json'): continue
     best=None
     for k in range(4):
@@ -35,5 +37,5 @@ for i,(pi,s,_) in enumerate(C):
         if best is None or r2>best[0]: best=(r2,r,a,W)
         if r2>.93: break
     r2,r,a,W=best; a=a/np.sqrt((a[np.abs(a)>.02]**2).mean())*.1; sf.write(f+'.wav',np.clip(a,-.97,.97).astype('float32'),m.sr)
-    json.dump(dict(p=pi,t=s,r=round(r,3),d=round(len(a)/m.sr,3),w=W),open(f+'.json','w')); print(i,len(C),round(r,2),k+1,round(len(a)/m.sr,1),round(time.time()-T0),s[:50],'|' if r>.9 else '| HEARD '+' '.join(q[2] for q in W),flush=True)
+    json.dump(dict(p=pi,t=s,r=round(r,3),d=round(len(a)/m.sr,3),w=W),open(f+'.json','w')); done+=1; print(i,len(C),round(r,2),k+1,round(len(a)/m.sr,1),round(time.time()-T0),s[:50],'|' if r>.9 else '| HEARD '+' '.join(q[2] for q in W),flush=True)
 print('ALLDONE',flush=True)
