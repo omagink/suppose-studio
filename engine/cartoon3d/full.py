@@ -57,7 +57,7 @@ def scene(w,T):
     c=[x for x in 'CDEFGHIJ' if T>=CUT[x]-1e-6][-1]; t=T-CUT[c]; dur=dict(zip('CDEFGHIJ',list(CUT.values())[1:]))[c]-CUT[c]
     if w.sh!=c: w.sh=c; vis(dict(C={'grd'},D={'kid','grd','ban'},E={'own','grd','ban'},F={'kid','own','ped','nb'},G={'ped','nb'},H={'own','pap'},I={'kid','nb','oh','sl'},J={'kid','grd','nb','gb'})[c]); w.light()
     if c=='C':
-        e=smooth(t,0,.16); f=dict(lu=.95,ll=.78,lz=-.05,bi=.24,bo=.08,W=.34,u=.10+.16*e,d=.12+.46*e+.03*sin(t*70),s=-.12,jaw=.5+1.3*e,pup=.55); M=RT(3.15,7.2,1.75); hm=lambda t:RX(-10*smooth(t,0,.2))@RY(3.2*sin(t*48))@RZ(5*sin(t*31))
+        e=smooth(t,0,.16); f=dict(lu=.95,ll=.78,lz=-.05,bi=.24,bo=.08,W=.34,u=.10+.14*e,d=.12+.31*e+.02*sin(t*70),s=-.10,jaw=.7+1.25*e,pup=.55); M=RT(3.15,7.2,1.75); hm=lambda t:RX(-10*smooth(t,0,.2))@RY(3.2*sin(t*48))@RZ(5*sin(t*31))
         w.guard(M@RT(.03*sin(t*55),0,0),f,hm(t)); r=.5+.5*sin(t*13); w.light(2600*r,.35*r); a=3.15; cam((a-.5,-.6+1.1*smooth(t,0,.9),1.0),(a+.02,7.0,1.35),47,roll=3*sin(t*3),focus=(a,6.2,1.8),f=2.2); return
     if c=='D':
         hm=lambda t:RT(0,0,.0)@RZ(k1(t,[(0,-2),(.75,-2),(.95,9),(1.35,9),(1.55,-11),(2.2,-11)]))@RX(2); lx=k1(t,[(0,0),(.62,0),(.74,.40),(1.32,.40),(1.45,-.42)]); ch=CH(t-1.62,2.6) if t>1.62 else 0
