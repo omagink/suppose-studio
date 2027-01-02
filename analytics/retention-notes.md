@@ -35,3 +35,10 @@ Where viewers left, why, and the fix. yt-script reads this before every script.
 - Our numbers 2026-12-31, YouTube lifetime views. Town RULE that takes something from you: Illegal To Be Straight 13.6K, Birthday 10.6K, So Many Words 10.1K, Lie Once 7.5K, House 9 4.5K. Money offers: Every Press = $10,000 1.6K, Sell Your Memories 1.6K, Every Press Pays $1,000 842 after ~4 h. Phone stories (2D): 1.26K-1.7K, all four.
 - So: stop new 2D phone stories; stop money-offer ideas; make town rules that cost you something you can see. Kevin is the recurring character. Voice 1 (fenrir) is being tried as our own voice.
 - Test: The Button Part 1 is on YouTube with the old opening (flyover) and goes on Instagram with the new one (house explodes at 0.2 s). Compare.
+
+## He Let Him Eat It (28 s, 2027-01-02, 15 h after posting): BEST RETENTION SO FAR
+- 113.1% average viewed (0:31 of 0:28), 6,699 views and still speeding up; the channel's usual range at 15 h is about 1.1K-2.1K.
+- Graph (read by eye): starts ~180% (people loop it), falls to ~143% by 3 s, flattens ~118% from 8 s to 18 s, second small slide at ~18-23 s (the "piece of paper that says it's art" explanation), ends ~88%.
+- Keep: under 30 s, insane act in second one, calm owner twist, ending that loops.
+- Fix next time: shorter explanation near the end (show it, don't explain it), a new visual surprise around 18 s, faster first 3 s.
+- Market check (everygen.ai, counted 86 cartoons, sells a tool so be careful): three story types win: something expensive/irreplaceable ruined; a ridiculous request for a good reason; someone great nobody notices. New story every time: a 148K channel lost monetization for "generic or repetitive content".
